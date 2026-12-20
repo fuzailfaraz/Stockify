@@ -1,0 +1,16 @@
+sequence,ends_with,count,window_support
+Flat -> Drop -> BigDrop,BigDrop,11,0.1643
+Flat -> Flat -> BigDrop,BigDrop,11,0.1828
+Drop -> Drop -> BigDrop,BigDrop,9,0.1498
+Rise -> Drop -> BigDrop,BigDrop,4,0.0632
+Drop -> Rise -> BigDrop,BigDrop,4,0.0653
+Drop -> Flat -> BigDrop,BigDrop,3,0.0577
+Drop -> BigDrop -> BigDrop,BigDrop,2,0.0227
+BigDrop -> Flat -> BigDrop,BigDrop,2,0.0385
+Rise -> BigDrop -> BigDrop,BigDrop,2,0.0268
+Rise -> Flat -> BigDrop,BigDrop,2,0.0385
+BigRise -> BigRise -> BigDrop,BigDrop,2,0.0268
+Flat -> Rise -> BigDrop,BigDrop,2,0.0254
+BigRise -> Drop -> BigDrop,BigDrop,1,0.0192
+BigRise -> Flat -> BigDrop,BigDrop,1,0.0192
+Flat -> BigDrop -> BigDrop,BigDrop,1,0.0192

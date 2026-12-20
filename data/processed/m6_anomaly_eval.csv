@@ -1,0 +1,4 @@
+detector,total_flagged,tp_near_event,fp,fn,precision_vs_event
+flag_iqr_1_5,59,12,47,262,0.2034
+flag_iqr_5_0,4,4,0,270,1.0
+flag_isoforest,68,14,54,260,0.2059

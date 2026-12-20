@@ -1,0 +1,124 @@
+date,event_type,note
+2018-01-26,sbp_day,SBP MPC rate decision (+25 bps to 6.00%)
+2018-03-30,sbp_day,SBP MPC rate decision (hold 6.00%)
+2018-04-27,budget_day,Federal Budget FY19 presented
+2018-05-17,ramadan_start,Ramadan start (2018-05-17..2018-06-15)
+2018-05-25,sbp_day,SBP MPC rate decision (+50 bps to 6.50%)
+2018-06-15,ramadan_end,Ramadan end (2018-05-17..2018-06-15)
+2018-06-16,eid_holiday,Eid-ul-Fitr 2018
+2018-07-14,sbp_day,SBP MPC rate decision (+100 bps to 7.50%)
+2018-07-25,election_political,Pakistan General Election 2018
+2018-08-22,eid_holiday,Eid-ul-Azha 2018
+2018-09-29,sbp_day,SBP MPC rate decision (+100 bps to 8.50%)
+2018-11-30,sbp_day,SBP MPC rate decision (+150 bps to 10.00%)
+2019-01-31,sbp_day,SBP MPC rate decision (+25 bps to 10.25%)
+2019-03-29,sbp_day,SBP MPC rate decision (+50 bps to 10.75%)
+2019-05-07,ramadan_start,Ramadan start (2019-05-07..2019-06-04)
+2019-05-12,imf_event,IMF Staff-Level Agreement on USD 6B EFF
+2019-05-20,sbp_day,SBP MPC rate decision (+150 bps to 12.25%)
+2019-06-04,ramadan_end,Ramadan end (2019-05-07..2019-06-04)
+2019-06-05,eid_holiday,Eid-ul-Fitr 2019
+2019-06-11,budget_day,Federal Budget FY20 presented
+2019-07-03,imf_event,IMF Executive Board approves USD 6B EFF
+2019-07-16,sbp_day,SBP MPC rate decision (+100 bps to 13.25%)
+2019-08-12,eid_holiday,Eid-ul-Azha 2019
+2019-09-16,sbp_day,SBP MPC rate decision (hold 13.25%)
+2019-11-22,sbp_day,SBP MPC rate decision (hold 13.25%)
+2020-01-28,sbp_day,SBP MPC rate decision (hold 13.25%)
+2020-03-16,circuit_breaker,COVID-19 market selloff and PSX circuit halt
+2020-03-17,sbp_day,SBP emergency MPC (-75 bps to 12.50%)
+2020-03-19,circuit_breaker,COVID-19 PSX market halt triggered
+2020-03-24,sbp_day,SBP emergency MPC (-150 bps to 11.00%)
+2020-03-25,circuit_breaker,COVID-19 lockdown volatility
+2020-04-16,sbp_day,SBP emergency MPC (-200 bps to 9.00%)
+2020-04-25,ramadan_start,Ramadan start (2020-04-25..2020-05-23)
+2020-05-15,sbp_day,SBP emergency MPC (-100 bps to 8.00%)
+2020-05-23,ramadan_end,Ramadan end (2020-04-25..2020-05-23)
+2020-05-24,eid_holiday,Eid-ul-Fitr 2020
+2020-06-12,budget_day,Federal Budget FY21 presented
+2020-06-25,sbp_day,SBP emergency MPC (-100 bps to 7.00%)
+2020-07-31,eid_holiday,Eid-ul-Azha 2020
+2020-09-21,sbp_day,SBP MPC rate decision (hold 7.00%)
+2020-11-23,sbp_day,SBP MPC rate decision (hold 7.00%)
+2021-01-22,sbp_day,SBP MPC rate decision (hold 7.00%)
+2021-03-19,sbp_day,SBP MPC rate decision (hold 7.00%)
+2021-04-14,ramadan_start,Ramadan start (2021-04-14..2021-05-12)
+2021-05-12,ramadan_end,Ramadan end (2021-04-14..2021-05-12)
+2021-05-13,eid_holiday,Eid-ul-Fitr 2021
+2021-05-28,sbp_day,SBP MPC rate decision (hold 7.00%)
+2021-06-11,budget_day,Federal Budget FY22 presented
+2021-07-21,eid_holiday,Eid-ul-Azha 2021
+2021-07-27,sbp_day,SBP MPC rate decision (hold 7.00%)
+2021-09-20,sbp_day,SBP MPC rate decision (+25 bps to 7.25%)
+2021-11-19,sbp_day,SBP MPC rate decision (+150 bps to 8.75%)
+2021-12-14,sbp_day,SBP MPC rate decision (+100 bps to 9.75%)
+2022-01-24,sbp_day,SBP MPC rate decision (hold 9.75%)
+2022-03-08,sbp_day,SBP MPC rate decision (hold 9.75%)
+2022-04-03,election_political,National Assembly dissolution / constitutional crisis
+2022-04-03,ramadan_start,Ramadan start (2022-04-03..2022-05-02)
+2022-04-07,sbp_day,SBP emergency MPC (+250 bps to 12.25%)
+2022-04-10,election_political,No-confidence vote / government transition
+2022-05-02,ramadan_end,Ramadan end (2022-04-03..2022-05-02)
+2022-05-03,eid_holiday,Eid-ul-Fitr 2022
+2022-05-23,sbp_day,SBP MPC rate decision (+150 bps to 13.75%)
+2022-06-10,budget_day,Federal Budget FY23 presented
+2022-07-07,sbp_day,SBP MPC rate decision (+125 bps to 15.00%)
+2022-07-10,eid_holiday,Eid-ul-Azha 2022
+2022-07-14,imf_event,IMF Staff-Level Agreement on 7th-8th EFF review
+2022-08-22,sbp_day,SBP MPC rate decision (hold 15.00%)
+2022-08-29,imf_event,IMF Board approves EFF revival tranche
+2022-10-10,sbp_day,SBP MPC rate decision (hold 15.00%)
+2022-11-25,sbp_day,SBP MPC rate decision (+100 bps to 16.00%)
+2023-01-23,sbp_day,SBP MPC rate decision (+100 bps to 17.00%)
+2023-03-02,sbp_day,SBP MPC rate decision (+300 bps to 20.00%)
+2023-03-23,ramadan_start,Ramadan start (2023-03-23..2023-04-21)
+2023-04-04,sbp_day,SBP MPC rate decision (+100 bps to 21.00%)
+2023-04-21,ramadan_end,Ramadan end (2023-03-23..2023-04-21)
+2023-04-22,eid_holiday,Eid-ul-Fitr 2023
+2023-05-09,election_political,Major political unrest / arrest shock
+2023-06-09,budget_day,Federal Budget FY24 presented
+2023-06-12,sbp_day,SBP MPC rate decision (hold 21.00%)
+2023-06-26,sbp_day,SBP emergency MPC (+100 bps to 22.00%)
+2023-06-29,eid_holiday,Eid-ul-Azha 2023
+2023-06-29,imf_event,IMF Staff-Level Agreement on USD 3B SBA
+2023-07-12,imf_event,IMF Executive Board approves USD 3B SBA
+2023-07-31,sbp_day,SBP MPC rate decision (hold 22.00%)
+2023-09-14,sbp_day,SBP MPC rate decision (hold 22.00%)
+2023-10-30,sbp_day,SBP MPC rate decision (hold 22.00%)
+2023-12-12,sbp_day,SBP MPC rate decision (hold 22.00%)
+2024-01-29,sbp_day,SBP MPC rate decision (hold 22.00%)
+2024-02-08,election_political,Pakistan General Election 2024
+2024-03-12,ramadan_start,Ramadan start (2024-03-12..2024-04-09)
+2024-03-18,sbp_day,SBP MPC rate decision (hold 22.00%)
+2024-04-09,ramadan_end,Ramadan end (2024-03-12..2024-04-09)
+2024-04-10,eid_holiday,Eid-ul-Fitr 2024
+2024-04-29,sbp_day,SBP MPC rate decision (hold 22.00%)
+2024-06-10,sbp_day,SBP MPC rate decision (-150 bps to 20.50%)
+2024-06-12,budget_day,Federal Budget FY25 presented
+2024-06-17,eid_holiday,Eid-ul-Azha 2024
+2024-07-12,imf_event,IMF Staff-Level Agreement on USD 7B EFF
+2024-07-29,sbp_day,SBP MPC rate decision (-100 bps to 19.50%)
+2024-09-12,sbp_day,SBP MPC rate decision (-200 bps to 17.50%)
+2024-09-25,imf_event,IMF Executive Board approves USD 7B EFF
+2024-11-04,sbp_day,SBP MPC rate decision (-250 bps to 15.00%)
+2024-12-16,sbp_day,SBP MPC rate decision (-200 bps to 13.00%)
+2025-01-27,sbp_day,SBP MPC rate decision (-100 bps to 12.00%)
+2025-03-02,ramadan_start,Ramadan start (2025-03-02..2025-03-30)
+2025-03-10,sbp_day,SBP MPC rate decision (hold 12.00%)
+2025-03-25,imf_event,IMF Staff-Level Agreement on 1st EFF review
+2025-03-30,ramadan_end,Ramadan end (2025-03-02..2025-03-30)
+2025-03-31,eid_holiday,Eid-ul-Fitr 2025
+2025-05-05,sbp_day,SBP MPC rate decision (-100 bps to 11.00%)
+2025-05-09,imf_event,IMF Board review tranche approval
+2025-06-07,eid_holiday,Eid-ul-Azha 2025
+2025-06-10,budget_day,Federal Budget FY26 presented
+2025-06-16,sbp_day,SBP MPC rate decision
+2025-07-30,sbp_day,SBP MPC rate decision
+2025-09-15,sbp_day,SBP MPC rate decision
+2025-10-27,sbp_day,SBP MPC rate decision
+2025-12-15,sbp_day,SBP MPC rate decision
+2026-02-19,ramadan_start,Ramadan start (2026-02-19..2026-03-20)
+2026-03-20,ramadan_end,Ramadan end (2026-02-19..2026-03-20)
+2026-03-21,eid_holiday,Eid-ul-Fitr 2026
+2026-05-27,eid_holiday,Eid-ul-Azha 2026
+2026-06-10,budget_day,Federal Budget FY27 window

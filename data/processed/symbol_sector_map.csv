@@ -1,0 +1,1087 @@
+symbol,sector_code,sector_name,name,is_etf,is_debt,is_gem
+AKBLTFC6,,BILLS AND BONDS,Askari Bank(TFC6),False,True,False
+BAFLTFC6,,BILLS AND BONDS,Bank Al-Falah(TFC6,False,True,False
+BAFLTFC8,,BILLS AND BONDS,Bank Alfalah(TFC8),False,True,False
+BAFLTFC9,,BILLS AND BONDS,Bank Alfalah Limited,False,True,False
+BAHLTFC10,,BILLS AND BONDS,BANK AL HABIB LTD. (10TH ISSUE),False,True,False
+BAHLTFC9,,BILLS AND BONDS,Bank Al-Habib(TFC9,False,True,False
+BIPLSC,,BILLS AND BONDS,Bank IslamiSC,False,True,False
+BIPLSC2,,BILLS AND BONDS,BankIslami SC II,False,True,False
+BOPTFC2,,BILLS AND BONDS,Bank Of Punjab(TFC,False,True,False
+FABLSC,,BILLS AND BONDS,Faysal Bank Sukuk,False,True,False
+HBLTFC2,,BILLS AND BONDS,Habib Bank(TFC2),False,True,False
+HBLTFC3,,BILLS AND BONDS,Habib Bank (TFC3),False,True,False
+JSBLTFC2,,BILLS AND BONDS,JS Bank Ltd(TFC2),False,True,False
+JSBLTFC3,,BILLS AND BONDS,JS Bank(TFC),False,True,False
+JSBLTFC4,,BILLS AND BONDS,JS BANK (TFC),False,True,False
+JSBLTFC5,,BILLS AND BONDS,JS Bank TFC 2026,False,True,False
+KELSC5,,BILLS AND BONDS,K-Electric(Sukuk5),False,True,False
+KELSC6,,BILLS AND BONDS,K-Electric LtdSC6,False,True,False
+KELSTSC,,BILLS AND BONDS,KEL Short Term Sukuk,False,True,False
+KFGB1,,BILLS AND BONDS,Kashf Foundation Gender Bond,False,True,False
+MMBLTFC,,BILLS AND BONDS,Mobilink Microfinance Bank TFC,False,True,False
+MUGHALSC,,BILLS AND BONDS,Mughal Steel Sukuk,False,True,False
+MUGHALSTSC,,BILLS AND BONDS,Mughal Iron Short Term Sukuk,False,True,False
+P01GHS020927,,BILLS AND BONDS,1 Yr Dis GoP Hybrid Sukuk Mat-02-Sep-27,False,True,False
+P01GHS050827,,BILLS AND BONDS,1 Yr Dis GoP Hybrid Sukuk Mat-05-Aug-27,False,True,False
+P01GHS080727,,BILLS AND BONDS,1 Yr Dis GoP Hybrid Sukuk Mat-08-Jul-27,False,True,False
+P01GHS091227,,BILLS AND BONDS,1-Year GoP Hybrid Sukuk Mat-09-Dec-27,False,True,False
+P01GHS100627,,BILLS AND BONDS,1 Yr Dis GoP Hybrid Sukuk Mat-10-Jun-27,False,True,False
+P01GHS111127,,BILLS AND BONDS,1 Yr Dis GoP Hybrid Sukuk Mat-11-Nov-27,False,True,False
+P01GHS130527,,BILLS AND BONDS,1 Yr DIS GoP Hybrid Sukuk Mat-13-May-27,False,True,False
+P01GHS141027,,BILLS AND BONDS,1 Yr Dis GoP Hybrid Sukuk Mat-14-Oct-27,False,True,False
+P01GHS150427,,BILLS AND BONDS,1 Yr DIS GoP Hybrid Sukuk Mat-15-Apr-27,False,True,False
+P01GHS160927,,BILLS AND BONDS,1-Yr Dis GoP Hybrid Sukuk Mat-16-Sep-27,False,True,False
+P01GHS190827,,BILLS AND BONDS,1 Yr Dis GoP Hybrid Sukuk Mat-19-Aug-27,False,True,False
+P01GHS200527,,BILLS AND BONDS,1 Yr Dis GoP Hybrid Sukuk Mat -20-May-27,False,True,False
+P01GHS220727,,BILLS AND BONDS,1 Yr Dis GoP Hybrid Sukuk Mat-22-Jul-27,False,True,False
+P01GHS230627,,BILLS AND BONDS,1 Yr Dis GoP Hybrid Sukuk Mat-23-Jun-27,False,True,False
+P01GHS251127,,BILLS AND BONDS,1 Yr Dis GoP Hybrid Sukuk Mat-25-Nov-27,False,True,False
+P01GHS281027,,BILLS AND BONDS,1-Yr DIS GoP Hybrid Sukuk Mat-28-Oct-27,False,True,False
+P01GHS290427,,BILLS AND BONDS,1 Yr DIS GoP Hybrid Sukuk Mat-29-Apr-27,False,True,False
+P01GHS300927,,BILLS AND BONDS,1 Yr GoP Hybrid Sukuk Mat-30-Sep-27,False,True,False
+P01GIS080227,,BILLS AND BONDS,1 Year GIS Discounted Mat - 08-Feb-27,False,True,False
+P01GIS210127,,BILLS AND BONDS,1 Year GIS Discounted Mat - 21-Jan-27,False,True,False
+P01GIS250327,,BILLS AND BONDS,1 Year GIS Discounted Mat - 25-Mar-27,False,True,False
+P02PFL031026,,BILLS AND BONDS,2 Year PIB Floater - Mat.03-Oct-26,False,True,False
+P02PFL090127,,BILLS AND BONDS,2 Year PIB Floater - Mat.09-Jan-26,False,True,False
+P02PFL121226,,BILLS AND BONDS,2 Year PIB Floater - Mat.12-Dec-26,False,True,False
+P02PIB050828,,BILLS AND BONDS,2-Year PIB Zero Coupon Mat - 05-Aug-28,False,True,False
+P02PIB150128,,BILLS AND BONDS,2-Year PIB Fixed Mat. Date 15-Jan-28,False,True,False
+P02PIB160127,,BILLS AND BONDS,2-Year PIB Fixed Mat. Date 16-Jan-27,False,True,False
+P02PIB170727,,BILLS AND BONDS,2-Year PIB Fixed Mat.Date 17-07-27,False,True,False
+P02PIB200926,,BILLS AND BONDS,2-Year PIB Fixed Mat.Date 20-09-26,False,True,False
+P03FRR020528,,BILLS AND BONDS,3 Year Fixed Rental Rate Mat.02-05-2028,False,True,False
+P03FRR050829,,BILLS AND BONDS,3 Yr FRR GoP Hybrid Sukuk Mat- 05-Aug-29,False,True,False
+P03FRR070328,,BILLS AND BONDS,3 Year Fixed Rental Rate Mat.07-03-28,False,True,False
+P03FRR081029,,BILLS AND BONDS,3 Yr FRR GoP Hybrid Sukuk Mat- 08-Oct-29,False,True,False
+P03FRR090128,,BILLS AND BONDS,3 Year Fixed Rental Rate Mat.09-01-28,False,True,False
+P03FRR100527,,BILLS AND BONDS,3 Year Fixed Rental Rate - Mat.10-May-27,False,True,False
+P03FRR141128,,BILLS AND BONDS,3 Year Fixed Rental Rate Mat 14-11-28,False,True,False
+P03FRR171229,,BILLS AND BONDS,3 Yr FRR GoP Hybrid Sukuk Mat-17-Dec-29,False,True,False
+P03FRR180629,,BILLS AND BONDS,3 Yr FRR GoP Hybrid Sukuk Mat- 18-Jun-29,False,True,False
+P03FRR180927,,BILLS AND BONDS,3 Year Fixed Rental Rate Mat. 18-09-27,False,True,False
+P03FRR211027,,BILLS AND BONDS,3 Year Fixed Rental Rate Mat.21-10-27,False,True,False
+P03FRR220129,,BILLS AND BONDS,3 Year Fixed Rental Rate Mat - 22-Jan-29,False,True,False
+P03FRR240127,,BILLS AND BONDS,3 Year Fixed Rental Rate-Mat. 24-Jan-27,False,True,False
+P03FRR280627,,BILLS AND BONDS,3 Year Fixed Rental Rate - Mat.28-Jun-27,False,True,False
+P03FRR300528,,BILLS AND BONDS,3 Year Fixed Rental Rate Mat. 30-05-2028,False,True,False
+P03FRR300928,,BILLS AND BONDS,3 Year Fixed Rental Rate Mat.30-09-2028,False,True,False
+P03GHS040227,,BILLS AND BONDS,3-Month Dis Hybrid Sukuk Mat-04-Feb-27,False,True,False
+P03GHS040327,,BILLS AND BONDS,3-Month Dis Hybrid Sukuk Mat-04-Mar-27,False,True,False
+P03GHS070127,,BILLS AND BONDS,3-Month Dis Hybrid Sukuk Mat-07-Jan-27,False,True,False
+P03GHS180227,,BILLS AND BONDS,3-Month Dis Hybrid Sukuk Mat-18-Feb-27,False,True,False
+P03GHS210127,,BILLS AND BONDS,3-Month Dis Hybrid Sukuk Mat-21-Jan-27,False,True,False
+P03GHS241226,,BILLS AND BONDS,3-Month Dis Hybrid Sukuk Mat-24-Dec-26,False,True,False
+P03GVR190528,,BILLS AND BONDS,3 Yr Green Variable Rate - Mat.19-05-28,False,True,False
+P03PFL070227,,BILLS AND BONDS,3 Year PIB Floater - Mat.07-Feb-27,False,True,False
+P03PFL191026,,BILLS AND BONDS,P03PFL191026,False,True,False
+P03PFL210926,,BILLS AND BONDS,P03PFL210926,False,True,False
+P03PIB150129,,BILLS AND BONDS,3-Year PIB Fixed Mat. Date 15-Jan-29,False,True,False
+P03PIB150227,,BILLS AND BONDS,3 Years Fixed PIB Mat.15-Feb-27,False,True,False
+P03PIB160128,,BILLS AND BONDS,3 Year Fixed PIB - Mat.16-Jan-28,False,True,False
+P03PIB170728,,BILLS AND BONDS,3-Year PIB Fixed Mat.Date 17-07-28,False,True,False
+P03PIB190529,,BILLS AND BONDS,3 Year PIB Fixed -Mat 19-May-29,False,True,False
+P03PIB200927,,BILLS AND BONDS,3 Years Fixed PIB - Mat.20-Sep-27,False,True,False
+P03VRR090128,,BILLS AND BONDS,3 Yr Variable Rental Rate -Mat.09-01-28,False,True,False
+P03VRR100527,,BILLS AND BONDS,3 Yr Variable Rental Rate -Mat.10-May-27,False,True,False
+P03VRR180927,,BILLS AND BONDS,3 Yr Variable Rental Rate Mat 18-09-27,False,True,False
+P03VRR211027,,BILLS AND BONDS,3 Yr Variable Rental Rate -Mat.21-Oct-27,False,True,False
+P03VRR240127,,BILLS AND BONDS,3 Yr Variable Rental Rate -Mat.24-Jan-27,False,True,False
+P03VRR280627,,BILLS AND BONDS,3 Yr Variable Rental Rate -Mat.28-Jun-27,False,True,False
+P05FRR050831,,BILLS AND BONDS,5 Yr FRR GoP Hybrid Sukuk Mat- 05-Aug-31,False,True,False
+P05FRR070330,,BILLS AND BONDS,5 Yr Fixed Rental Rate - Mat. 07-Mar-30,False,True,False
+P05FRR081031,,BILLS AND BONDS,5 Yr FRR GoP Hybrid Sukuk Mat- 08-Oct-31,False,True,False
+P05FRR090130,,BILLS AND BONDS,5 Yr Fixed Rental Rate - Mat. 09-Jan-30,False,True,False
+P05FRR100529,,BILLS AND BONDS,5 Yr Fixed Rental Rate -Mat. 10-May-29,False,True,False
+P05FRR141130,,BILLS AND BONDS,5 Year Fixed Rental Rate Mat 14-11-30,False,True,False
+P05FRR171231,,BILLS AND BONDS,5 Yr FRR GoP Hybrid Sukuk Mat-17-Dec-31,False,True,False
+P05FRR180631,,BILLS AND BONDS,5 Yr FRR GoP Hybrid Sukuk Mat- 18-Jun-31,False,True,False
+P05FRR180929,,BILLS AND BONDS,5 Yr Fixed Rental Rate Mat. 18-09-29,False,True,False
+P05FRR211029,,BILLS AND BONDS,5 Yr Fixed Rental Rate - Mat. 21-Oct-29,False,True,False
+P05FRR220131,,BILLS AND BONDS,5 Year Fixed Rental Rate Mat - 22-Jan-31,False,True,False
+P05FRR240129,,BILLS AND BONDS,5 Yr Fixed Rental Rate -Mat. 24-Jan-29,False,True,False
+P05FRR280629,,BILLS AND BONDS,5 Yr Fixed Rental Rate - Mat.28-Jun-29,False,True,False
+P05FRR300530,,BILLS AND BONDS,5 Yr Fixed Rental Rate - Mat. 30-May-30,False,True,False
+P05FRR300930,,BILLS AND BONDS,5 Year Fixed Rental Rate Mat.30-09-2030,False,True,False
+P05PFL031029,,BILLS AND BONDS,5 Year PIB Floater - Mat.03-Oct-29,False,True,False
+P05PFL050929,,BILLS AND BONDS,5 Year PIB Floater - Mat.05-Sep-29,False,True,False
+P05PFL060428,,BILLS AND BONDS,P05PFL060428,False,True,False
+P05PFL070229,,BILLS AND BONDS,5 Year PIB Floater - Mat.07-Feb-29,False,True,False
+P05PFL090130,,BILLS AND BONDS,5 Year PIB Floater - Mat.09-Jan-30,False,True,False
+P05PFL100828,,BILLS AND BONDS,5 Year PIB Floater - Mat.10-Aug-28,False,True,False
+P05PFL121229,,BILLS AND BONDS,5 Year PIB Floater - Mat.12-Dec-29,False,True,False
+P05PFL141129,,BILLS AND BONDS,5 Year PIB Floater - Mat.14-Nov-29,False,True,False
+P05PFL141228,,BILLS AND BONDS,5 Year PIB Floater - Mat.14-Dec-28,False,True,False
+P05PFL161127,,BILLS AND BONDS,P05PFL161127,False,True,False
+P05PFL170430,,BILLS AND BONDS,5 Year PIB Floater - Mat.17-Apr-30,False,True,False
+P05PFL171127,,BILLS AND BONDS,5 Year PIB Floater - Mat.17-Nov-27,False,True,False
+P05PFL180429,,BILLS AND BONDS,5 Year PIB Floater - Mat.18-Apr-29,False,True,False
+P05PFL191028,,BILLS AND BONDS,P05PFL191028,False,True,False
+P05PFL210928,,BILLS AND BONDS,P05PFL210928,False,True,False
+P05PFL270629,,BILLS AND BONDS,5 Year PIB Floater - Mat.27-Jun-29,False,True,False
+P05PIB131027,,BILLS AND BONDS,P05PIB131027,False,True,False
+P05PIB150131,,BILLS AND BONDS,5-Year PIB Fixed Mat. Date 15-Jan-31,False,True,False
+P05PIB160130,,BILLS AND BONDS,5 Years Fixed PIB - Mat.16-Jan-30,False,True,False
+P05PIB170129,,BILLS AND BONDS,5 Years Fixed PIB - Mat.17-Jan-29,False,True,False
+P05PIB170730,,BILLS AND BONDS,5-Year PIB Fixed Mat. Date 17-07-30,False,True,False
+P05PIB190531,,BILLS AND BONDS,5 Year PIB Fixed - Mat 19-May-31,False,True,False
+P05PIB200929,,BILLS AND BONDS,5 Years Fixed PIB - Mat. 20-Sep-29,False,True,False
+P05PIB290427,,BILLS AND BONDS,P05PIB290427,False,True,False
+P05VRR020530,,BILLS AND BONDS,5 Yr Variable Rental Rate -Mat.02-05-30,False,True,False
+P05VRR090130,,BILLS AND BONDS,5 Yr Variable Rental Rate -Mat.09-01-30,False,True,False
+P05VRR100529,,BILLS AND BONDS,5 Yr Variable Rental Rate -Mat.10-May-29,False,True,False
+P05VRR180929,,BILLS AND BONDS,5 Yr Variable Rental Rate - Mat.18-09-29,False,True,False
+P05VRR211029,,BILLS AND BONDS,5 Yr Variable Rental Rate -Mat.21-Oct-29,False,True,False
+P05VRR240129,,BILLS AND BONDS,5 Yr Variable Rental Rate -Mat.24-Jan-29,False,True,False
+P05VRR280629,,BILLS AND BONDS,5 Yr Variable Rental Rate -Mat.28-06-29,False,True,False
+P05VRR300530,,BILLS AND BONDS,5 Yr Variable Rental Rate - Mat.30-05-30,False,True,False
+P06GHS010427,,BILLS AND BONDS,6-Month Dis Hybrid Sukuk Mat-01-Apr-27,False,True,False
+P06GHS040227,,BILLS AND BONDS,6 Month Dis Hybrid Sukuk Mat-04-Feb-27,False,True,False
+P06GHS040327,,BILLS AND BONDS,6-Month Dis Hybrid Sukuk Mat-04-Mar-27,False,True,False
+P06GHS100627,,BILLS AND BONDS,6-Month Dis Hybrid Sukuk Mat-10-Jun-27,False,True,False
+P06GHS130527,,BILLS AND BONDS,6-Month Dis Hybrid Sukuk Mat-13-May-27,False,True,False
+P06GHS150427,,BILLS AND BONDS,6-Month Dis Hybrid Sukuk Mat-15-Apr-27,False,True,False
+P06GHS180227,,BILLS AND BONDS,6 Month Dis Hybrid Sukuk Mat-18-Feb-27,False,True,False
+P06GHS210127,,BILLS AND BONDS,6 Month Dis Hybrid Sukuk Mat-21-Jan-27,False,True,False
+P06GHS270527,,BILLS AND BONDS,6-Month Dis Hybrid Sukuk Mat-27-May-27,False,True,False
+P06GHS290427,,BILLS AND BONDS,6-Month Dis Hybrid Sukuk Mat-29-Apr-27,False,True,False
+P07FRR171233,,BILLS AND BONDS,7 Yr FRR GoP Hybrid Sukuk Mat-17-Dec-33,False,True,False
+P10FRR090135,,BILLS AND BONDS,10 Year Fixed Rental Rate Mat. 09-01-35,False,True,False
+P10FRR171236,,BILLS AND BONDS,10 Yr FRR GoP Hybrid Sukuk Mat-17-Dec-36,False,True,False
+P10FRR180934,,BILLS AND BONDS,10 Year Fixed Rental Rate Mat. 18-09-34,False,True,False
+P10FRR211034,,BILLS AND BONDS,10 Year Fixed Rental Rate Mat. 21-10-34,False,True,False
+P10FRZ050836,,BILLS AND BONDS,10 Year FRR Zero Coupon Mat 05-Aug-36,False,True,False
+P10FRZ141135,,BILLS AND BONDS,10 Year FRR Zero Coupon Mat 14-11-35,False,True,False
+P10FRZ151035,,BILLS AND BONDS,10 YEAR FRR ZERO COUPON MAT. 15-OCT-35,False,True,False
+P10FRZ220136,,BILLS AND BONDS,10 Year FRR Zero Coupon Mat - 22-Jan-36,False,True,False
+P10FRZ240735,,BILLS AND BONDS,10 Year FRR Zero Coupon Mat.24-Jul-35,False,True,False
+P10FRZ300535,,BILLS AND BONDS,10 Year FRR  Zero Coupon Mat.30-May-35,False,True,False
+P10PFA221030,,BILLS AND BONDS,10 Year PIB Floater - Mat.22-Oct-30,False,True,False
+P10PFL031034,,BILLS AND BONDS,10 Year PIB Floater - Mat.03-Oct-34,False,True,False
+P10PFL041131,,BILLS AND BONDS,10 Year PIB Floater - Mat.14-Nov-31,False,True,False
+P10PFL050934,,BILLS AND BONDS,10 Year PIB Floater - Mat.05-Sep-34,False,True,False
+P10PFL070234,,BILLS AND BONDS,10 Year PIB Floater - Mat.07-Feb-34,False,True,False
+P10PFL080136,,BILLS AND BONDS,10 Year PIB Floater Mat - 08-Jan-36,False,True,False
+P10PFL090135,,BILLS AND BONDS,10 Year PIB Floater - Mat.09-Jan-35,False,True,False
+P10PFL090828,,BILLS AND BONDS,10 Year PIB Floater - Mat.09-Aug-28,False,True,False
+P10PFL100735,,BILLS AND BONDS,10-Year PIB Floating Rate Mat.Date100735,False,True,False
+P10PFL121234,,BILLS AND BONDS,10 Year PIB Floater - Mat.12-Dec-34,False,True,False
+P10PFL141134,,BILLS AND BONDS,10 Year PIB Floater - Mat.14-Nov-34,False,True,False
+P10PFL141233,,BILLS AND BONDS,10 Year PIB Floater - Mat.14-Dec-33,False,True,False
+P10PFL170435,,BILLS AND BONDS,10 Year PIB Floater - Mat.17-Apr-35,False,True,False
+P10PFL180429,,BILLS AND BONDS,10 Year PIB Floater - Mat.18-Apr-29,False,True,False
+P10PFL180434,,BILLS AND BONDS,10 Year PIB Floater - Mat.18-Apr-34,False,True,False
+P10PFL180630,,BILLS AND BONDS,10 Year PIB Floater - Mat.18-Jun-30,False,True,False
+P10PFL210229,,BILLS AND BONDS,10 Year PIB Floater - Mat.21-Feb-29,False,True,False
+P10PFL210329,,BILLS AND BONDS,10 Year PIB Floater - Mat.21-Mar-29,False,True,False
+P10PFL220829,,BILLS AND BONDS,P10PFL220829,False,True,False
+P10PFL250729,,BILLS AND BONDS,10 Year PIB Floater - Mat.25-Jul-29,False,True,False
+P10PFL270629,,BILLS AND BONDS,10 Year PIB Floater - Mat.27-Jun-29,False,True,False
+P10PFL280628,,BILLS AND BONDS,10 Year PIB Floater - Mat.28-Jun-28,False,True,False
+P10PFL290535,,BILLS AND BONDS,10 Year PIB Floater - Mat.29-May-35,False,True,False
+P10PFL300529,,BILLS AND BONDS,10 Year PIB Floater - Mat.30-May-29,False,True,False
+P10PFL310528,,BILLS AND BONDS,10 Year PIB Floater - Mat.31-May-28,False,True,False
+P10PIB101133,,BILLS AND BONDS,10 Years Fixed PIB - Mat.10-Nov-33,False,True,False
+P10PIB101230,,BILLS AND BONDS,P10PIB101230,False,True,False
+P10PIB120728,,BILLS AND BONDS,P10PIB120728,False,True,False
+P10PIB150136,,BILLS AND BONDS,10-Year PIB Fixed Mat. Date 15-Jan-36,False,True,False
+P10PIB160135,,BILLS AND BONDS,10 Years Fixed PIB - Mat.16-Jan-35,False,True,False
+P10PIB170735,,BILLS AND BONDS,10-Year PIB Fixed Mat. Date 17-07-35,False,True,False
+P10PIB190536,,BILLS AND BONDS,10 Year PIB Fixed Mat - 19-May-36,False,True,False
+P10PIB190929,,BILLS AND BONDS,P10PIB190929,False,True,False
+P10PIB200934,,BILLS AND BONDS,10 Years Fixed PIB - Mat. 20-Sep-34,False,True,False
+P10PIB291226,,BILLS AND BONDS,10 Years Fixed PIB - Mat.29-Dec-26,False,True,False
+P10PIB301132,,BILLS AND BONDS,10 Year Fixed PIB - Mat.30-Nov-32,False,True,False
+P10VRR020535,,BILLS AND BONDS,10 Yr Variable Rental Rate -Mat.02-05-35,False,True,False
+P10VRR070335,,BILLS AND BONDS,10 Yr Variable Rental Rate -Mat.07-03-35,False,True,False
+P10VRR090135,,BILLS AND BONDS,10 Yr Variable Rental Rate -Mat.09-01-35,False,True,False
+P10VRR111235,,BILLS AND BONDS,10 Yr Variable Rental Rate Mat 11-Dec-35,False,True,False
+P10VRR151036,,BILLS AND BONDS,10 Yr VRR GoP Hybrid Sukuk Mat-15-Oct-36,False,True,False
+P10VRR160436,,BILLS AND BONDS,10 Yr VRR GoP Hybrid Sukuk Mat-16-Apr-36,False,True,False
+P10VRR180934,,BILLS AND BONDS,10 Yr Variable Rental Rate -Mat.18-09-34,False,True,False
+P10VRR211034,,BILLS AND BONDS,10 Yr Variable Rental Rate -Mat.21-10-34,False,True,False
+P10VRR220136,,BILLS AND BONDS,10 Yr Variable Rental Rate Mat-22-Jan-36,False,True,False
+P10VRR230736,,BILLS AND BONDS,10 Yr VRR GoP Hybrid Sukuk Mat-23-Jul-36,False,True,False
+P10VRR300535,,BILLS AND BONDS,10 Yr Variable Rental Rate-Mat.30-05-35,False,True,False
+P10VRR300935,,BILLS AND BONDS,10Year Variable Rental Rate Mat.30-09-35,False,True,False
+P12TB251127,,BILLS AND BONDS,12-Month Treasury Bill Mat - 25-Nov-27,False,True,False
+P15PIB050841,,BILLS AND BONDS,15 Year FRR zero Coupon Mat -05-Aug-41,False,True,False
+P15PIB150141,,BILLS AND BONDS,15 Year FRR Zero Coupon Mat 15-Jan-41,False,True,False
+P15PIB160435,,BILLS AND BONDS,15 Year PIB Fixed - Mat.16-Apr-35,False,True,False
+P15PIB190640,,BILLS AND BONDS,15 Year PIB Fixed - Mat.19-June-40,False,True,False
+P20PIB180831,,BILLS AND BONDS,20 Year PIB Fixed - Mat.18-Aug-31,False,True,False
+P20PIB190939,,BILLS AND BONDS,20 Year PIB Fixed - Mat.19-Sep-39,False,True,False
+P20PIB300828,,BILLS AND BONDS,20 Year PIB Fixed - Mat.30-Aug-28,False,True,False
+P20PIB311026,,BILLS AND BONDS,20 Year PIB Fixed - Mat.31-Oct-26,False,True,False
+PFSLTFC,,BILLS AND BONDS,Parwaz Green Bond TFC,False,True,False
+PK01TB011026,,BILLS AND BONDS,1-Month Treasury Bill Mat - 01-Oct-26,False,True,False
+PK01TB030926,,BILLS AND BONDS,1-Month Treasury Bills - 03-Sep-26,False,True,False
+PK01TB060826,,BILLS AND BONDS,1 Month Treasury Bill Mat - 06-Aug-26,False,True,False
+PK01TB070127,,BILLS AND BONDS,1-Month Treasury Bill Mat - 07-Jan-27,False,True,False
+PK01TB101226,,BILLS AND BONDS,1-Month Treasury Bill Mat - 10-Dec-26,False,True,False
+PK01TB121126,,BILLS AND BONDS,1-Month Treasury Bills - 12-Nov-26,False,True,False
+PK01TB170926,,BILLS AND BONDS,1-Month Treasury Bills- 17-Sep-26,False,True,False
+PK01TB200826,,BILLS AND BONDS,1 Month Treasury Bill Mat - 20-Aug-26,False,True,False
+PK01TB241226,,BILLS AND BONDS,1-Month Treasury Bill Mat 24-Nov-26,False,True,False
+PK01TB261126,,BILLS AND BONDS,1-Month Treasury Bill Mat - 26-Nov-26,False,True,False
+PK01TB291026,,BILLS AND BONDS,1 Month Treasury Bills - 29-Oct-26,False,True,False
+PK03TB011026,,BILLS AND BONDS,3 Month Treasury Bill Mat 01-Oct-26,False,True,False
+PK03TB030926,,BILLS AND BONDS,3 Month Treasury Bill Mat - 03-Sep-26,False,True,False
+PK03TB040227,,BILLS AND BONDS,3-Month Treasury Bill Mat - 04-Feb-27,False,True,False
+PK03TB040327,,BILLS AND BONDS,3-Month Treasury Bill Mat - 04-Mar-27,False,True,False
+PK03TB060826,,BILLS AND BONDS,3 Month Treasury Bill Mat - 06-Aug-26,False,True,False
+PK03TB070127,,BILLS AND BONDS,3-Month Treasury Bills - 07-Jan-27,False,True,False
+PK03TB101226,,BILLS AND BONDS,3-Month Treasury Bills - 10-Dec-26,False,True,False
+PK03TB121126,,BILLS AND BONDS,3-Month Treasury Bills- 12-Nov-26,False,True,False
+PK03TB151026,,BILLS AND BONDS,3 Month Treasury Bill Mat - 15-Oct-26,False,True,False
+PK03TB170926,,BILLS AND BONDS,3 MOnth Treasury Bill - Mat - 17-Sep-26,False,True,False
+PK03TB180227,,BILLS AND BONDS,3-Month Treasury Bill Mat - 18-Feb-27,False,True,False
+PK03TB200826,,BILLS AND BONDS,3 Month Treasury Bill Mat - 20-Aug-26,False,True,False
+PK03TB210127,,BILLS AND BONDS,-Month Treasury Bill Mat - 21-Jan-27,False,True,False
+PK03TB241226,,BILLS AND BONDS,3 Month Treasury Bills - 24-Dec-26,False,True,False
+PK03TB261126,,BILLS AND BONDS,3-Month Treasury Bill Mat - 04-Sep-26,False,True,False
+PK03TB291026,,BILLS AND BONDS,3-Month Treasury Bills - 29-Oct-26,False,True,False
+PK06TB010427,,BILLS AND BONDS,6 Month Treasury Bills - 1-Apr-26,False,True,False
+PK06TB011026,,BILLS AND BONDS,6-Month Treasury Bills Mat 1-Oct-26,False,True,False
+PK06TB030926,,BILLS AND BONDS,6 Month Treasury Bills mat - 03-Sep-26,False,True,False
+PK06TB040227,,BILLS AND BONDS,6-Month Treasury Bills - 04-Feb-27,False,True,False
+PK06TB040327,,BILLS AND BONDS,6-Month Treasury Bill Mat - 04-Mar-27,False,True,False
+PK06TB060826,,BILLS AND BONDS,6 Months Treasury Bills Mat - 06-Aug-26,False,True,False
+PK06TB070127,,BILLS AND BONDS,6 Month Treasury Bill Mat 07-Jan-27,False,True,False
+PK06TB100627,,BILLS AND BONDS,6-Month Treasury Bill Mat - 10-Jun-27,False,True,False
+PK06TB101226,,BILLS AND BONDS,6 Month Treasury Bill Mat - 10-Dec-26,False,True,False
+PK06TB121126,,BILLS AND BONDS,6 Month Treasury Bill Mat - 12-Nov-26,False,True,False
+PK06TB130527,,BILLS AND BONDS,6-Month Treasury Bill Mat - 13-May-27,False,True,False
+PK06TB150427,,BILLS AND BONDS,6-Month Treasury Bills - 15-Apr-27,False,True,False
+PK06TB151026,,BILLS AND BONDS,6-Month Treasury Bills - 15-Oct-26,False,True,False
+PK06TB180227,,BILLS AND BONDS,6-Month Treasury Bills- 18-Feb-27,False,True,False
+PK06TB180327,,BILLS AND BONDS,6-Month Treasury Bills - 18-Mar-27,False,True,False
+PK06TB200826,,BILLS AND BONDS,6 Month Treasury Bills Mat - 20-Aug-26,False,True,False
+PK06TB241226,,BILLS AND BONDS,6 Month Treasury Bill - Mat - 24-Dec-26,False,True,False
+PK06TB261126,,BILLS AND BONDS,6 Month Treasury Bill Mat - 26-Nov-26,False,True,False
+PK06TB270527,,BILLS AND BONDS,6-Month Treasury Bill Mat - 27-May-27,False,True,False
+PK06TB290427,,BILLS AND BONDS,6-Month Treasury Bill Mat - 29-Apr-27,False,True,False
+PK06TB291026,,BILLS AND BONDS,6 Month Treasury Bills Mat - 29-Oct-26,False,True,False
+PK12TB010427,,BILLS AND BONDS,12-Month Treasury Bills Mat 1-Apr-27,False,True,False
+PK12TB011026,,BILLS AND BONDS,12-Month Treasury Bill Mat - 01-10-26,False,True,False
+PK12TB020927,,BILLS AND BONDS,12-Month Treasury Bill Mat - 02-Sep-27,False,True,False
+PK12TB030926,,BILLS AND BONDS,12 Month Treasury Bills -03-Sep-26,False,True,False
+PK12TB040227,,BILLS AND BONDS,12 Month Treasury Bills Mat - 04-Feb-27,False,True,False
+PK12TB040327,,BILLS AND BONDS,12 Month Treasury Bills Mat - 04-Mar-27,False,True,False
+PK12TB050827,,BILLS AND BONDS,12-Month Treasury Bills - 05-Aug-27,False,True,False
+PK12TB060826,,BILLS AND BONDS,12 Month Treasury Bills -06-Aug-26,False,True,False
+PK12TB070127,,BILLS AND BONDS,12 Month Treasury Bills Mat - 07-Jan-27,False,True,False
+PK12TB080727,,BILLS AND BONDS,12 Month Treasury Bill Mat 08-Jul-27,False,True,False
+PK12TB091227,,BILLS AND BONDS,12-Month Treasury Bill Mat - 09-Dec-27,False,True,False
+PK12TB100627,,BILLS AND BONDS,12 Month Treasury Bill Mat - 10-Jun-27,False,True,False
+PK12TB101226,,BILLS AND BONDS,12 Months Treasury Bills Mat - 11-Dec-26,False,True,False
+PK12TB111127,,BILLS AND BONDS,12-Month Treasury Bill Mat - 11-Nov-27,False,True,False
+PK12TB121126,,BILLS AND BONDS,12 Month Treasury Bills Mat - 12-Nov-26,False,True,False
+PK12TB130527,,BILLS AND BONDS,12 Month Treasury Bill Mat - 13-May-27,False,True,False
+PK12TB141027,,BILLS AND BONDS,12-Month Treasury Bills - 14-Oct-27,False,True,False
+PK12TB150427,,BILLS AND BONDS,12 Month Treasury Bills - 15-Apr-27,False,True,False
+PK12TB151026,,BILLS AND BONDS,12 Month Treasury Bills Mat- 15-10-26,False,True,False
+PK12TB160927,,BILLS AND BONDS,12-Month Treasury Bills - 16-Sep-27,False,True,False
+PK12TB170926,,BILLS AND BONDS,12-Month Treasury Bills Mat - 17-09-26,False,True,False
+PK12TB180227,,BILLS AND BONDS,12-Month Treasury Bills- 18-Feb-27,False,True,False
+PK12TB190827,,BILLS AND BONDS,12-Month Treasury Bills- 19-Aug-27,False,True,False
+PK12TB200826,,BILLS AND BONDS,12 Month Treasury Bills Mat -20-Aug-26,False,True,False
+PK12TB210127,,BILLS AND BONDS,12 Month Treasury Bills - 21-Jan-27,False,True,False
+PK12TB220727,,BILLS AND BONDS,12 Month Treasury Bill Mat - 22-Jul-27,False,True,False
+PK12TB240627,,BILLS AND BONDS,12 Month Treasury Bill - Mat - 24-Jun-27,False,True,False
+PK12TB241226,,BILLS AND BONDS,12 Month Treasuy Bills Mat 24-Dec-26,False,True,False
+PK12TB261126,,BILLS AND BONDS,12 Months Treasury Bills Mat - 26-nov-26,False,True,False
+PK12TB270527,,BILLS AND BONDS,12 Month Treasury Bill Mat - 27-May-27,False,True,False
+PK12TB281027,,BILLS AND BONDS,12-Month Treasury Bill Mat - 28-Oct-27,False,True,False
+PK12TB290427,,BILLS AND BONDS,12 Month Treasury Bills Mat - 29-Apr-27,False,True,False
+PK12TB291026,,BILLS AND BONDS,12 Month Treasury Bills Mat - 29-Oct-26,False,True,False
+PK12TB300927,,BILLS AND BONDS,12 Month Treasury Bills - 30-Sep-27,False,True,False
+PREMASTSC,,BILLS AND BONDS,At-Tahur Limited,False,True,False
+SBLTFC,,BILLS AND BONDS,Samba Bank Ltd.(TF,False,True,False
+SITCSC4,,BILLS AND BONDS,Sitara Chemical Ind. Ltd Sukuk,False,True,False
+SNBLTFC3,,BILLS AND BONDS,Soneri Bank(TFC3),False,True,False
+SNBLTFC4,,BILLS AND BONDS,SONERI BANK LIMITED (4TH ISSUE),False,True,False
+THCCLSC,,BILLS AND BONDS,Thatta Cement Company Limited - Sukuk,False,True,False
+TPLPTFC2,,BILLS AND BONDS,TPL Properties Limited,False,True,False
+TPLSC,,BILLS AND BONDS,TPL Corp Ltd.(SC),False,True,False
+TPLTFC3,,BILLS AND BONDS,TPLCorp(TFC3),False,True,False
+UBLTFC5,,BILLS AND BONDS,United Bank(TFC5),False,True,False
+786,0813,INV. BANKS / INV. COS. / SECURITIES COS.,786 Investments Limited,False,False,False
+786R,0813,INV. BANKS / INV. COS. / SECURITIES COS.,786 Investment (Right),False,False,False
+AABS,0826,SUGAR & ALLIED INDUSTRIES,Al-Abbas Sugar Mills Limited,False,False,False
+AAL,0830,TEXTILE SPINNING,Agro Allianz Limited,False,False,False
+AASM,0827,SYNTHETIC & RAYON,Al-Abid Silk Mills Limited,False,False,False
+AATM,0830,TEXTILE SPINNING,Ali Asghar Textile Mills Limited,False,False,False
+ABHI,0813,INV. BANKS / INV. COS. / SECURITIES COS.,ABHI Microfinance Bank Limited,False,False,False
+ABL,0807,COMMERCIAL BANKS,Allied Bank Limited,False,False,False
+ABOT,0823,PHARMACEUTICALS,Abbott Laboratories (Pakistan) Limited,False,False,False
+ABSON,0822,"PAPER, BOARD & PACKAGING",Abson Industries Limited,False,False,False
+ACIETF,0837,EXCHANGE TRADED FUNDS,Alfalah Consumer Index (ETF),True,False,False
+ACPL,0804,CEMENT,Attock Cement Pakistan Limited,False,False,False
+ADAMS,0826,SUGAR & ALLIED INDUSTRIES,Adam Sugar Mills Limited,False,False,False
+ADMM,0829,TEXTILE COMPOSITE,Artistic Denim Mills Limited,False,False,False
+ADOS,0808,ENGINEERING,Ados Pakistan Limited,False,False,False
+ADTM,0830,TEXTILE SPINNING,Adil Textile Mills Limited,False,False,False
+AEL,,,AEL Textile Limited,False,False,False
+AGHA,0808,ENGINEERING,Agha Steel Ind.Ltd,False,False,False
+AGIC,0812,INSURANCE,Askari General Insurance Company Limited,False,False,False
+AGICR2,0812,INSURANCE,Askari General Insurance Co.Ltd.(Right),False,False,False
+AGIL,0802,AUTOMOBILE PARTS & ACCESSORIES,Agriauto Industries Limited,False,False,False
+AGL,0809,FERTILIZER,Agritech Limited,False,False,False
+AGLNCPS,0809,FERTILIZER,Agritech Non-Voting (Pref) Class A,False,False,False
+AGP,0823,PHARMACEUTICALS,AGP Limited,False,False,False
+AGSML,0826,SUGAR & ALLIED INDUSTRIES,Abdullah Shah Ghazi Sugar Mills Limited,False,False,False
+AGTL,0801,AUTOMOBILE ASSEMBLER,Al-Ghazi Tractors Limited,False,False,False
+AHCL,0809,FERTILIZER,Arif Habib Corporation Limited,False,False,False
+AHL,0813,INV. BANKS / INV. COS. / SECURITIES COS.,Arif Habib Limited,False,False,False
+AHTM,0829,TEXTILE COMPOSITE,Ahmad Hassan Textile Mills Limited,False,False,False
+AICL,0812,INSURANCE,Adamjee Insurance Company Limited,False,False,False
+AIRLINK,0828,TECHNOLOGY & COMMUNICATION,Air Link Communication Limited,False,False,False
+AKBL,0807,COMMERCIAL BANKS,Askari Bank Limited,False,False,False
+AKDCL,,,AKD Capital Limited,False,False,False
+AKDHL,0818,MISCELLANEOUS,AKD Hospitality Limited,False,False,False
+AKDSL,0813,INV. BANKS / INV. COS. / SECURITIES COS.,AKD Securities Limited,False,False,False
+AKGL,0818,MISCELLANEOUS,Al-Khair Gadoon Limited,False,False,False
+AKZO,,,Akzo Nobel Pakistan Limited,False,False,False
+ALAC,0812,INSURANCE,Askari Life Assurance Company Limited,False,False,False
+ALIFE,0812,INSURANCE,Adamjee Life Assurance Company Limited,False,False,False
+ALNRS,0826,SUGAR & ALLIED INDUSTRIES,Al-Noor Sugar Mills Limited,False,False,False
+ALQT,0830,TEXTILE SPINNING,Al-Qadir Textile Mills Limited,False,False,False
+ALTN,0824,POWER GENERATION & DISTRIBUTION,Altern Energy Limited,False,False,False
+AMBL,0813,INV. BANKS / INV. COS. / SECURITIES COS.,Apna Microfinance Bank Limited,False,False,False
+AMSL,0813,INV. BANKS / INV. COS. / SECURITIES COS.,Al-Mal Securities & Services Limited,False,False,False
+AMTEX,0830,TEXTILE SPINNING,Amtex Limited,False,False,False
+ANL,0829,TEXTILE COMPOSITE,Azgard Nine Limited,False,False,False
+ANNT,0830,TEXTILE SPINNING,Annoor Textile Mills Limited,False,False,False
+ANSM,0826,SUGAR & ALLIED INDUSTRIES,Ansari Sugar Mills Limited,False,False,False
+ANTM,0829,TEXTILE COMPOSITE,AN Textile Mills Limited,False,False,False
+APL,0821,OIL & GAS MARKETING COMPANIES,Attock Petroleum Limited,False,False,False
+APOT,0830,TEXTILE SPINNING,Apollo Textile Mills Limited,False,False,False
+AQTM,0830,TEXTILE SPINNING,Al-Qaim Textile Mills Limited,False,False,False
+ARCTM,0830,TEXTILE SPINNING,Arctic Textile Mills Limited,False,False,False
+ARM,,,Allied Rental Modaraba,False,False,False
+ARMG,0813,INV. BANKS / INV. COS. / SECURITIES COS.,ARM Green Industries Limited,False,False,False
+ARPAK,0818,MISCELLANEOUS,Arpak International Investments Ltd.,False,False,False
+ARPL,0805,CHEMICAL,Archroma Pakistan Limited,False,False,False
+ARUJ,0829,TEXTILE COMPOSITE,Aruj Industries Limited,False,False,False
+ASC,0810,FOOD & PERSONAL CARE PRODUCTS,Al Shaheer Corporation Limited,False,False,False
+ASCR1,,,AL-Shaheer (R),False,False,False
+ASHT,0831,TEXTILE WEAVING,Ashfaq Textile Mills Limited,False,False,False
+ASIC,0812,INSURANCE,Asia Insurance Company Limited,False,False,False
+ASICR2,0812,INSURANCE,Asia Insurance Company Limited Right,False,False,False
+ASL,0808,ENGINEERING,Aisha Steel Mills Limited,False,False,False
+ASLCPS,0808,ENGINEERING,Aisha Steel Convt (Pref) Right,False,False,False
+ASLPS,0808,ENGINEERING,Aisha Steel Convertible (Pref),False,False,False
+ASRL,0814,JUTE,Associated Services Limited,False,False,False
+ASTL,0808,ENGINEERING,Amreli Steels Limited,False,False,False
+ASTM,0830,TEXTILE SPINNING,Asim Textile Mills Limited,False,False,False
+ATBA,0802,AUTOMOBILE PARTS & ACCESSORIES,Atlas Battery Limited,False,False,False
+ATIL,0812,INSURANCE,Atlas Insurance Limited,False,False,False
+ATLH,0801,AUTOMOBILE ASSEMBLER,Atlas Honda Limited,False,False,False
+ATRL,0825,REFINERY,Attock Refinery Limited,False,False,False
+AVN,0828,TECHNOLOGY & COMMUNICATION,Avanceon Limited,False,False,False
+AWTX,0830,TEXTILE SPINNING,Allawasaya Tex. & Finishing Mills Ltd,False,False,False
+AWWAL,,,Awwal Modaraba,False,False,False
+AYTM,,,Ayesha Textile Mills Limited,False,False,False
+AYZT,0831,TEXTILE WEAVING,Ayaz Textile Mills Limited,False,False,False
+AZMT,0830,TEXTILE SPINNING,Azmat Textile Mills Limited,False,False,False
+AZTM,0830,TEXTILE SPINNING,Al-Azhar Textile Mills Limited,False,False,False
+BAFL,0807,COMMERCIAL BANKS,Bank Alfalah Limited,False,False,False
+BAFS,0826,SUGAR & ALLIED INDUSTRIES,Baba Farid Sugar Mills Limited,False,False,False
+BAHL,0807,COMMERCIAL BANKS,Bank AL Habib Limited,False,False,False
+BAPL,0805,CHEMICAL,Bawany Air Products Limited,False,False,False
+BAPLR1,0805,CHEMICAL,Bawany Air Products LimitedRight,False,False,False
+BATA,0816,LEATHER & TANNERIES,Bata Pakistan Limited,False,False,False
+BBFL,0810,FOOD & PERSONAL CARE PRODUCTS,Big Bird Foods Limited,False,False,False
+BCL,0808,ENGINEERING,Bolan Castings Limited,False,False,False
+BCML,0830,TEXTILE SPINNING,Babri Cotton Mills Limited,False,False,False
+BECO,0808,ENGINEERING,Beco Steel Limited,False,False,False
+BEEM,0812,INSURANCE,Beema-Pakistan Company Limited,False,False,False
+BELA,0802,AUTOMOBILE PARTS & ACCESSORIES,Bela Automotives Limited,False,False,False
+BERG,0805,CHEMICAL,Berger Paints Pakistan Limited,False,False,False
+BFAGRO,0810,FOOD & PERSONAL CARE PRODUCTS,Barkat Frisian Agro Limited,False,False,False
+BFBIO,0823,PHARMACEUTICALS,BF Biosciences Limited,False,False,False
+BFMOD,0819,MODARABAS,B.F. Modaraba,False,False,False
+BGL,0811,GLASS & CERAMICS,Baluchistan Glass Limited,False,False,False
+BHAT,0829,TEXTILE COMPOSITE,Bhanero Textile Mills Limited,False,False,False
+BIFO,0805,CHEMICAL,Biafo Industries Limited,False,False,False
+BIIC,0812,INSURANCE,Business & Industrial Insurance Company,False,False,False
+BILF,0830,TEXTILE SPINNING,Bilal Fibres Limited,False,False,False
+BIPL,0807,COMMERCIAL BANKS,BankIslami Pakistan Limited,False,False,False
+BIPLS,0813,INV. BANKS / INV. COS. / SECURITIES COS.,BIPL Securities Limited,False,False,False
+BLUEX,0833,TRANSPORT,Blue-Ex Limited,False,False,False
+BML,0807,COMMERCIAL BANKS,Bank Makramah Limited,False,False,False
+BNL,0810,FOOD & PERSONAL CARE PRODUCTS,Bunnys Limited,False,False,False
+BNWM,0835,WOOLLEN,Bannu Woollen Mills Limited,False,False,False
+BOK,0807,COMMERCIAL BANKS,The Bank of Khyber,False,False,False
+BOP,0807,COMMERCIAL BANKS,The Bank of Punjab,False,False,False
+BPBL,,,Balochistan Particle Board Limited,False,False,False
+BPL,0821,OIL & GAS MARKETING COMPANIES,Burshane LPG (Pakistan) Limited,False,False,False
+BROT,0830,TEXTILE SPINNING,Brothers Textile Mills Limited,False,False,False
+BRR,,,B.R.R. Guardian Modaraba,False,False,False
+BRRG,0838,PROPERTY,B.R.R Guardian Limited,False,False,False
+BTL,0829,TEXTILE COMPOSITE,Blessed Textiles Limited,False,False,False
+BUXL,0805,CHEMICAL,Buxly Paints Limited,False,False,False
+BWCL,0804,CEMENT,Bestway Cement Limited,False,False,False
+BWHL,0802,AUTOMOBILE PARTS & ACCESSORIES,Baluchistan Wheels Limited,False,False,False
+BYCO,0825,REFINERY,Byco Petroleum Pakistan Limited,False,False,False
+CASH,0813,INV. BANKS / INV. COS. / SECURITIES COS.,Calcorp Limited,False,False,False
+CCM,0830,TEXTILE SPINNING,Crescent Cotton Mills Limited,False,False,False
+CECL,0803,CABLE & ELECTRICAL GOODS,Climax Engineering Company Limited,False,False,False
+CENI,0812,INSURANCE,Century Insurance Company Limited,False,False,False
+CENIR,0812,INSURANCE,Century Insurance Company Limited Right,False,False,False
+CEPB,0822,"PAPER, BOARD & PACKAGING",Century Paper & Board Mills Limited,False,False,False
+CFL,0830,TEXTILE SPINNING,Crescent Fibres Limited,False,False,False
+CHAS,0826,SUGAR & ALLIED INDUSTRIES,Chashma Sugar Mills Limited,False,False,False
+CHBL,0829,TEXTILE COMPOSITE,Chenab Limited,False,False,False
+CHCC,0804,CEMENT,Cherat Cement Company Limited,False,False,False
+CJPL,0814,JUTE,Crescent Jute Products Limited,False,False,False
+CLCPS,0829,TEXTILE COMPOSITE,Chenab Limited (Pref),False,False,False
+CLOUD,0830,TEXTILE SPINNING,Chakwal Spinning Mills Limited,False,False,False
+CLOV,0810,FOOD & PERSONAL CARE PRODUCTS,Clover Pakistan Limited,False,False,False
+CLVL,0833,TRANSPORT,Cordoba Logistics & Ventures Limited,False,False,False
+CNERGY,0825,REFINERY,Cnergyico PK  Limited,False,False,False
+COLG,0810,FOOD & PERSONAL CARE PRODUCTS,Colgate-Palmolive (Pakistan) Limited,False,False,False
+COST,,,(Colony) Sarhad Textile Mills Limited,False,False,False
+COTT,0829,TEXTILE COMPOSITE,,False,False,False
+CPAL,0815,LEASING COMPANIES,Capital Assets Leasing Corporation,False,False,False
+CPHL,0823,PHARMACEUTICALS,Citi Pharma Ltd.,False,False,False
+CPPL,0822,"PAPER, BOARD & PACKAGING",Cherat Packaging Limited,False,False,False
+CRTM,0829,TEXTILE COMPOSITE,The Crescent Textile Mills Limited,False,False,False
+CSAP,0808,ENGINEERING,Crescent Steel & Allied Products Limited,False,False,False
+CSIL,0812,INSURANCE,Crescent Star Insurance Limited,False,False,False
+CSILR3,0812,INSURANCE,Crescent Star Insurance Limited (Right),False,False,False
+CSM,0819,MODARABAS,Cresent Standard Modaraba,False,False,False
+CTM,0830,TEXTILE SPINNING,Colony Textile Mills Limited,False,False,False
+CWHC,0823,PHARMACEUTICALS,Crestwell Healthcare Limited,False,False,False
+CWSM,0830,TEXTILE SPINNING,Chakwal Spinning Mills Limited,False,False,False
+CYAN,0813,INV. BANKS / INV. COS. / SECURITIES COS.,Cyan Limited,False,False,False
+DAAG,0805,CHEMICAL,Data Agro Limited,False,False,False
+DADX,0808,ENGINEERING,Dadex Eternit Limited,False,False,False
+DATM,,,Data Textiles Limited,False,False,False
+DAWH,0813,INV. BANKS / INV. COS. / SECURITIES COS.,Dawood Hercules Corporation Limited,False,False,False
+DBCI,0804,CEMENT,Dadabhoy Cement Industries Limited,False,False,False
+DBSL,0822,"PAPER, BOARD & PACKAGING",Dadabhoy Sack Limited,False,False,False
+DCL,0804,CEMENT,Dewan Cement Limited,False,False,False
+DCM,0813,INV. BANKS / INV. COS. / SECURITIES COS.,Dawood Capital Management Limited,False,False,False
+DCR,0836,REAL ESTATE INVESTMENT TRUST,Dolmen City REIT,False,False,False
+DCTL,0818,MISCELLANEOUS,Dadabhoy Construction Technology Limited,False,False,False
+DEL,0813,INV. BANKS / INV. COS. / SECURITIES COS.,Dawood Equities Limited,False,False,False
+DFML,0801,AUTOMOBILE ASSEMBLER,Dewan Farooque Motors Limited,False,False,False
+DFSM,0830,TEXTILE SPINNING,Dewan Farooque Spinning Mills Limited,False,False,False
+DGKC,0804,CEMENT,D.G. Khan Cement Company Limited,False,False,False
+DHPL,0813,INV. BANKS / INV. COS. / SECURITIES COS.,DH Partners Limited,False,False,False
+DIIL,0818,MISCELLANEOUS,Diamond Industries Limited,False,False,False
+DINT,0830,TEXTILE SPINNING,Din Textile Mills Limited,False,False,False
+DKL,0808,ENGINEERING,Drekkar Kingsway Limited,False,False,False
+DKTM,0830,TEXTILE SPINNING,Dewan Khalid Textile Mills Limited,False,False,False
+DLL,0813,INV. BANKS / INV. COS. / SECURITIES COS.,Dawood Lawrencepur Limited,False,False,False
+DMC,0830,TEXTILE SPINNING,D.M. Corporation Limited.,False,False,False
+DMIL,0830,TEXTILE SPINNING,D.M. Industries Limited,False,False,False
+DMTM,0830,TEXTILE SPINNING,Dewan Mushtaq Textile Mills Limited,False,False,False
+DMTX,0830,TEXTILE SPINNING,D.M. Textile Mills Limited,False,False,False
+DNCC,0804,CEMENT,Dandot Cement Company Limited,False,False,False
+DOL,0805,CHEMICAL,Descon Oxychem Limited,False,False,False
+DOLCPS,0805,CHEMICAL,Descon Oxychem Limited (12%Non-Voting Pref),False,False,False
+DOMF,,,Dominion Stock Fund Limited,False,False,False
+DSFL,0827,SYNTHETIC & RAYON,Dewan Salman Fibre Limited,False,False,False
+DSIL,0830,TEXTILE SPINNING,D.S. Industries Limited,False,False,False
+DSL,0808,ENGINEERING,Dost Steels Limited,False,False,False
+DSML,0830,TEXTILE SPINNING,Dar-es-Salaam Textile Mills Limited,False,False,False
+DWAE,0802,AUTOMOBILE PARTS & ACCESSORIES,Dewan Automotive Engineering Limited,False,False,False
+DWSM,0826,SUGAR & ALLIED INDUSTRIES,Dewan Sugar Mills Limited,False,False,False
+DWTM,0830,TEXTILE SPINNING,Dewan Textile Mills Limited,False,False,False
+DYNO,0805,CHEMICAL,Dynea Pakistan Limited,False,False,False
+ECOP,0818,MISCELLANEOUS,Ecopack Limited,False,False,False
+EFERT,0809,FERTILIZER,Engro Fertilizers Limited,False,False,False
+EFGH,0813,INV. BANKS / INV. COS. / SECURITIES COS.,EFG Hermes Pakistan Limited,False,False,False
+EFOODS,,,Engro Foods Limited,False,False,False
+EFUG,0812,INSURANCE,EFU General Insurance Limited,False,False,False
+EFUL,0812,INSURANCE,EFU Life Assurance Limited,False,False,False
+EFULR,0812,INSURANCE,EFU Life Assurance Limited Right,False,False,False
+ELCM,0830,TEXTILE SPINNING,Elahi Cotton Mills Limited,False,False,False
+ELSM,0830,TEXTILE SPINNING,Ellcot Spinning Mills Limited,False,False,False
+EMCO,0803,CABLE & ELECTRICAL GOODS,Emco Industries Limited,False,False,False
+ENGL,0815,LEASING COMPANIES,English Leasing Limited,False,False,False
+ENGRO,0809,FERTILIZER,Engro Corporation Limited,False,False,False
+ENGROH,0813,INV. BANKS / INV. COS. / SECURITIES COS.,Engro Holdings Limited,False,False,False
+EPCL,0805,CHEMICAL,Engro Polymer & Chemicals Limited,False,False,False
+EPCLPS,0805,CHEMICAL,Engro Poly(Pref),False,False,False
+EPCLR1,0805,CHEMICAL,,False,False,False
+EPQL,0824,POWER GENERATION & DISTRIBUTION,Engro Powergen Qadirpur Limited,False,False,False
+ESBL,0813,INV. BANKS / INV. COS. / SECURITIES COS.,Escorts Investment Bank Limited,False,False,False
+EWIC,0812,INSURANCE,East West Insurance Company Limited,False,False,False
+EWICR1,,,East West (R),False,False,False
+EWLA,0812,INSURANCE,East West Life Assurance Company Limited,False,False,False
+EXIDE,0802,AUTOMOBILE PARTS & ACCESSORIES,Exide Pakistan Limited,False,False,False
+EXTR,,,Extraction (Pakistan) Limited,False,False,False
+FABL,0807,COMMERCIAL BANKS,Faysal Bank Limited,False,False,False
+FAEL,0830,TEXTILE SPINNING,Fatima Enterprises Limited,False,False,False
+FANM,0819,MODARABAS,First Al-Noor Modaraba,False,False,False
+FASM,0829,TEXTILE COMPOSITE,Faisal Spinning Mills Limited,False,False,False
+FATIMA,0809,FERTILIZER,Fatima Fertilizer Company Limited,False,False,False
+FCCL,0804,CEMENT,Fauji Cement Company Limited,False,False,False
+FCEL,0813,INV. BANKS / INV. COS. / SECURITIES COS.,First Capital Equities Limited,False,False,False
+FCEPL,0810,FOOD & PERSONAL CARE PRODUCTS,Frieslandcampina Engro Pakistan Limited,False,False,False
+FCIBL,0813,INV. BANKS / INV. COS. / SECURITIES COS.,First Credit and Investment Bank Limited,False,False,False
+FCL,0803,CABLE & ELECTRICAL GOODS,Fast Cables Limited,False,False,False
+FCONM,0819,MODARABAS,First Constellation Modaraba,False,False,False
+FCSC,0813,INV. BANKS / INV. COS. / SECURITIES COS.,First Capital Securities Corporation,False,False,False
+FDIBL,0813,INV. BANKS / INV. COS. / SECURITIES COS.,First Dawood Investment Bank Limited,False,False,False
+FDMF,0806,CLOSE - END MUTUAL FUND,First Dawood Mutual Fund,False,False,False
+FDPL,0813,INV. BANKS / INV. COS. / SECURITIES COS.,First Dawood Properties Limited,False,False,False
+FECM,0819,MODARABAS,First Elite Capital Modaraba,False,False,False
+FECTC,0804,CEMENT,Fecto Cement Limited,False,False,False
+FEM,0819,MODARABAS,First Equity Modaraba,False,False,False
+FEROZ,0823,PHARMACEUTICALS,Ferozsons Laboratories Limited,False,False,False
+FFBL,0809,FERTILIZER,Fauji Fertilizer Bin Qasim Limited,False,False,False
+FFC,0809,FERTILIZER,Fauji Fertilizer Company Limited,False,False,False
+FFL,0810,FOOD & PERSONAL CARE PRODUCTS,Fauji Foods Limited,False,False,False
+FFLM,0819,MODARABAS,First Fidelity Leasing Modaraba,False,False,False
+FFLNV,0810,FOOD & PERSONAL CARE PRODUCTS,,False,False,False
+FFLR1,,,Fauji Foods Ltd(R),False,False,False
+FHAM,0819,MODARABAS,First Habib Modaraba,False,False,False
+FIBLM,0819,MODARABAS,First IBL Modaraba,False,False,False
+FIL,0816,LEATHER & TANNERIES,Fateh Industries Limited,False,False,False
+FIM,0819,MODARABAS,First Investec Modaraba,False,False,False
+FIMM,0819,MODARABAS,First Imrooz Modaraba,False,False,False
+FLYNG,0804,CEMENT,Flying Cement Company Limited,False,False,False
+FLYNGR1,0804,CEMENT,Flying Cement(R),False,False,False
+FML,0829,TEXTILE COMPOSITE,Feroze1888 Mills Limited,False,False,False
+FNBM,0819,MODARABAS,First National Bank Modaraba,False,False,False
+FNEL,0813,INV. BANKS / INV. COS. / SECURITIES COS.,First National Equities Limited,False,False,False
+FPJM,0819,MODARABAS,First Punjab Modaraba,False,False,False
+FPRM,0819,MODARABAS,First Paramount Modaraba,False,False,False
+FPRMR2,0819,MODARABAS,First Paramount Modaraba(Right),False,False,False
+FRCL,0811,GLASS & CERAMICS,Frontier Ceramics Limited,False,False,False
+FRSM,0826,SUGAR & ALLIED INDUSTRIES,Faran Sugar Mills Limited,False,False,False
+FSWL,0829,TEXTILE COMPOSITE,Fateh Sports Wear Limited,False,False,False
+FTHM,0829,TEXTILE COMPOSITE,Fateh Textile Mills Limited,False,False,False
+FTMM,0819,MODARABAS,First Treet Manufacturing Modaraba,False,False,False
+FTSM,0819,MODARABAS,First Tri-Star Modaraba,False,False,False
+FUDLM,,,First UDL Modaraba,False,False,False
+FZCM,0829,TEXTILE COMPOSITE,Fazal Cloth Mills Limited,False,False,False
+GADT,0830,TEXTILE SPINNING,Gadoon Textile Mills Limited,False,False,False
+GAIL,0801,AUTOMOBILE ASSEMBLER,Ghani Automobile Industries Limited,False,False,False
+GAILR1,,,,False,False,False
+GAL,0801,AUTOMOBILE ASSEMBLER,Ghandhara Automobiles Limited,False,False,False
+GAMON,0818,MISCELLANEOUS,Gammon Pakistan Limited,False,False,False
+GASF,0806,CLOSE - END MUTUAL FUND,Golden Arrow Selected Stocks,False,False,False
+GATI,0827,SYNTHETIC & RAYON,Gatron (Industries) Limited,False,False,False
+GATM,0829,TEXTILE COMPOSITE,Gul Ahmed Textile Mills Limited,False,False,False
+GCIL,0805,CHEMICAL,Ghani Chemical Industries Limited,False,False,False
+GCILB,,,Ghani Chemical Industries Limited (B),False,False,False
+GCWL,0805,CHEMICAL,Ghani Chemworld Limited,False,False,False
+GCWLPRS,0805,CHEMICAL,Ghani Chemworld Limited(PRS),False,False,False
+GCWLR,0805,CHEMICAL,Ghani Chemworld Limited Right,False,False,False
+GDL,0810,FOOD & PERSONAL CARE PRODUCTS,Ghani Dairies Limited,False,False,False
+GEMBCEM,0819,MODARABAS,Burj Clean Energy Modaraba(GEM),False,False,True
+GEMBLUEX,0833,TRANSPORT,Blue-Ex Limited (GEM),False,False,True
+GEMMEL,0824,POWER GENERATION & DISTRIBUTION,Mughal Energy Limited(GEM),False,False,True
+GEMNETS,0828,TECHNOLOGY & COMMUNICATION,Nets International Communication Limited,False,False,True
+GEMPACRA,0818,MISCELLANEOUS,The Pakistan Credit Rating Agency Ltd,False,False,True
+GEMPAPL,0822,"PAPER, BOARD & PACKAGING",Pak Agro Packaging Limited(GEM),False,False,True
+GEMSPNL,0828,TECHNOLOGY & COMMUNICATION,Supernet Limited,False,False,True
+GEMUNSL,,,Universal Network Systems Limited(GEM),False,False,True
+GENP,0824,POWER GENERATION & DISTRIBUTION,Genertech Pakistan Limited,False,False,False
+GFIL,0829,TEXTILE COMPOSITE,Ghazi Fabrics International Limited,False,False,False
+GGGL,0811,GLASS & CERAMICS,Ghani Global Glass Limited,False,False,False
+GGGLR1,,,Ghani Global(R),False,False,False
+GGL,0805,CHEMICAL,Ghani Global Holdings Limited,False,False,False
+GGLR1,,,Ghani Global(R),False,False,False
+GHGL,0811,GLASS & CERAMICS,Ghani Glass Limited,False,False,False
+GHGLR1,0811,GLASS & CERAMICS,,False,False,False
+GHNI,0801,AUTOMOBILE ASSEMBLER,Ghandhara Industries Limited,False,False,False
+GHNL,0801,AUTOMOBILE ASSEMBLER,Ghandhara Nissan Limited,False,False,False
+GIL,0810,FOOD & PERSONAL CARE PRODUCTS,Good Luck Industries Ltd.,False,False,False
+GLAT,0830,TEXTILE SPINNING,Glamour Textile Mills Limited,False,False,False
+GLAXO,0823,PHARMACEUTICALS,GlaxoSmithKline Pakistan Limited,False,False,False
+GLOT,0830,TEXTILE SPINNING,Globe Textile Mills Limited,False,False,False
+GLPL,0810,FOOD & PERSONAL CARE PRODUCTS,Gillette Pakistan Limited,False,False,False
+GOC,0818,MISCELLANEOUS,GOC (Pak) Limited.,False,False,False
+GOEM,0830,TEXTILE SPINNING,Globe Textile Mills (OE) Limited,False,False,False
+GRR,0836,REAL ESTATE INVESTMENT TRUST,Globe Residency REIT,False,False,False
+GRYL,0815,LEASING COMPANIES,Grays Leasing Limited,False,False,False
+GSKCH,0823,PHARMACEUTICALS,GlaxoSmithKline Consumer Healthcare,False,False,False
+GSPM,0830,TEXTILE SPINNING,Gulshan Spinning Mills Limited,False,False,False
+GTECH,,,G3 Technologies Limited,False,False,False
+GTECHBR,,,G3 Technologies Ltd.CLASS B,False,False,False
+GTYR,0802,AUTOMOBILE PARTS & ACCESSORIES,Ghandhara Tyre & Rubber Company Limited,False,False,False
+GUSM,0830,TEXTILE SPINNING,Gulistan Spinning Mills Limited,False,False,False
+GUTM,0830,TEXTILE SPINNING,Gulistan Textile Mills Limited,False,False,False
+GVGL,0811,GLASS & CERAMICS,Ghani Value Glass Limited,False,False,False
+GWLC,0804,CEMENT,Gharibwal Cement Limited,False,False,False
+HABSM,0826,SUGAR & ALLIED INDUSTRIES,Habib Sugar Mills Limited,False,False,False
+HACC,0818,MISCELLANEOUS,Hashimi Can Company Limited,False,False,False
+HADC,0818,MISCELLANEOUS,Haydari Construction Company Limited,False,False,False
+HAEL,0829,TEXTILE COMPOSITE,Hala Enterprises Limited,False,False,False
+HAFL,0829,TEXTILE COMPOSITE,Hafiz Limited,False,False,False
+HAJT,0830,TEXTILE SPINNING,Hajra Textile Mills Limited,False,False,False
+HAL,0826,SUGAR & ALLIED INDUSTRIES,Habib-ADM Limited,False,False,False
+HALEON,0823,PHARMACEUTICALS,Haleon Pakistan Limited,False,False,False
+HASCOL,0821,OIL & GAS MARKETING COMPANIES,Hascol Petroleum Limited,False,False,False
+HASCOLR1,0821,OIL & GAS MARKETING COMPANIES,Hascol Petre(R),False,False,False
+HATM,0829,TEXTILE COMPOSITE,Hamid Textile Mills Limited,False,False,False
+HBL,0807,COMMERCIAL BANKS,Habib Bank Limited,False,False,False
+HBLTETF,0837,EXCHANGE TRADED FUNDS,HBL Total Treasury (ETF),True,False,False
+HCAR,0801,AUTOMOBILE ASSEMBLER,Honda Atlas Cars (Pakistan) Limited,False,False,False
+HCL,0828,TECHNOLOGY & COMMUNICATION,Hallmark Company Limited,False,False,False
+HGFA,0806,CLOSE - END MUTUAL FUND,HBL Growth Fund,False,False,False
+HICL,0812,INSURANCE,Habib Insurance Company Limited,False,False,False
+HIFA,0806,CLOSE - END MUTUAL FUND,HBL Investment Fund,False,False,False
+HINO,0801,AUTOMOBILE ASSEMBLER,Hinopak Motors Limited,False,False,False
+HINOON,0823,PHARMACEUTICALS,Highnoon Laboratories Limited,False,False,False
+HIRAT,0830,TEXTILE SPINNING,Hira Textile Mills Limited,False,False,False
+HKKT,0831,TEXTILE WEAVING,Hakkim Textile Mills Limited,False,False,False
+HMB,0807,COMMERCIAL BANKS,Habib Metropolitan Bank Limited,False,False,False
+HMICL,0812,INSURANCE,Hallmark Insurance Company Limited,False,False,False
+HMIM,0830,TEXTILE SPINNING,Haji Mohammad Ismail Mills Limited,False,False,False
+HMM,,,Habib Metro Mod,False,False,False
+HPL,0823,PHARMACEUTICALS,Hoechst Pakistan Limited,False,False,False
+HRPL,0826,SUGAR & ALLIED INDUSTRIES,Habib Rice Product Limited.,False,False,False
+HSM,0826,SUGAR & ALLIED INDUSTRIES,Husein Sugar Mills Limited,False,False,False
+HSMCPS,0826,SUGAR & ALLIED INDUSTRIES,Husein Sugar(Pref),False,False,False
+HSMPSR,,,Husein Sugar(R),False,False,False
+HSMR1,0826,SUGAR & ALLIED INDUSTRIES,,False,False,False
+HSPI,0808,ENGINEERING,Huffaz Seamless Pipe Industries Limited,False,False,False
+HTL,0821,OIL & GAS MARKETING COMPANIES,Hi-Tech Lubricants Limited,False,False,False
+HUBC,0824,POWER GENERATION & DISTRIBUTION,The Hub Power Company Limited,False,False,False
+HUMNL,0828,TECHNOLOGY & COMMUNICATION,Hum Network Limited,False,False,False
+HUSI,0838,PROPERTY,Husein Industries Limited,False,False,False
+HWQS,0826,SUGAR & ALLIED INDUSTRIES,Haseeb Waqas Sugar Mills Limited,False,False,False
+IBFL,0827,SYNTHETIC & RAYON,Ibrahim Fibres Limited,False,False,False
+IBLHL,0823,PHARMACEUTICALS,IBL HealthCare Limited,False,False,False
+ICCI,0831,TEXTILE WEAVING,ICC Industries Limited,False,False,False
+ICCT,0831,TEXTILE WEAVING,ICC Textiles Limited,False,False,False
+ICI,0805,CHEMICAL,ICI Pakistan Limited,False,False,False
+ICIBL,0813,INV. BANKS / INV. COS. / SECURITIES COS.,Invest Capital Investment Bank Limited,False,False,False
+ICL,0805,CHEMICAL,Ittehad Chemicals Limted,False,False,False
+ICLR1,0805,CHEMICAL,,False,False,False
+IDEAL,0830,TEXTILE SPINNING,Ideal Dynamics Limited,False,False,False
+IDRT,0830,TEXTILE SPINNING,Idrees Textile Mills Limited,False,False,False
+IDSM,0830,TEXTILE SPINNING,Ideal Spinning Mills Limited,False,False,False
+IDYM,0830,TEXTILE SPINNING,Indus Dyeing & Manufacturing Co. Limited,False,False,False
+IFSL,0813,INV. BANKS / INV. COS. / SECURITIES COS.,Invest & Finance Securities Limited,False,False,False
+IGIBL,0813,INV. BANKS / INV. COS. / SECURITIES COS.,IGI Investment Bank Limited,False,False,False
+IGIHL,0812,INSURANCE,IGI Holdings Limited,False,False,False
+IGIIL,0812,INSURANCE,IGI Insurance Limited,False,False,False
+IGIL,0812,INSURANCE,IGI Life Insurance Limited,False,False,False
+ILP,0829,TEXTILE COMPOSITE,Interloop Limited,False,False,False
+ILTM,,,Island Textile Mills Limited,False,False,False
+IMAGE,0839,APPAREL,Image Pakistan Limited,False,False,False
+IMAGER1,,,Image Pak Ltd(R),False,False,False
+IML,0813,INV. BANKS / INV. COS. / SECURITIES COS.,Imperial  Limited,False,False,False
+IMS,0813,INV. BANKS / INV. COS. / SECURITIES COS.,Intermarket Securities Limited,False,False,False
+IMSL,0826,SUGAR & ALLIED INDUSTRIES,Imperial Sugar Limited,False,False,False
+INDU,0801,AUTOMOBILE ASSEMBLER,Indus Motor Company Limited,False,False,False
+INIL,0808,ENGINEERING,International Industries Limited,False,False,False
+INKL,0839,APPAREL,International Knitwear Limited,False,False,False
+INL,0813,INV. BANKS / INV. COS. / SECURITIES COS.,,False,False,False
+INMF,0806,CLOSE - END MUTUAL FUND,Investec Mutual Fund Limited,False,False,False
+IPAK,0822,"PAPER, BOARD & PACKAGING",International Packaging Films Limited,False,False,False
+IREIT,0836,REAL ESTATE INVESTMENT TRUST,Image REIT,False,False,False
+ISHT,0830,TEXTILE SPINNING,Ishtiaq Textile Mills Limited,False,False,False
+ISIL,0810,FOOD & PERSONAL CARE PRODUCTS,Ismail Industries Limited,False,False,False
+ISL,0808,ENGINEERING,International Steels Limited,False,False,False
+ISTM,0829,TEXTILE COMPOSITE,Ishaq Textile Mills Limited,False,False,False
+ITANZ,0828,TECHNOLOGY & COMMUNICATION,iTANZ Technologies Limited,False,False,False
+ITSL,0813,INV. BANKS / INV. COS. / SECURITIES COS.,Investec Securities Limited,False,False,False
+ITTEFAQ,0808,ENGINEERING,Ittefaq Iron Industries Limited,False,False,False
+JATM,0830,TEXTILE SPINNING,J.A. Textile Mills Limited,False,False,False
+JAZZSURE,0812,INSURANCE,JazzSure Insurance Limited,False,False,False
+JDMT,0830,TEXTILE SPINNING,Janana De Malucho Textile Mills Limited,False,False,False
+JDWS,0826,SUGAR & ALLIED INDUSTRIES,JDW Sugar Mills Limited,False,False,False
+JGICL,0812,INSURANCE,Jubilee General Insurance Company Ltd.,False,False,False
+JKSM,0830,TEXTILE SPINNING,J.K. Spinning Mills Limited,False,False,False
+JLICL,0812,INSURANCE,Jubilee Life Insurance Company Limited,False,False,False
+JOPP,0803,CABLE & ELECTRICAL GOODS,Johnson & Phillips (Pakistan) Limited,False,False,False
+JOVC,,,Javed Omer Vohra & Company Limited,False,False,False
+JPGL,,,Japan Power Generation Limited,False,False,False
+JSBL,0807,COMMERCIAL BANKS,JS Bank Limited,False,False,False
+JSBLR1,,,JS Bank Limited Right (R),False,False,False
+JSCL,0813,INV. BANKS / INV. COS. / SECURITIES COS.,Jahangir Siddiqui & Co. Ltd.,False,False,False
+JSCLR1,,,Jahangi Sidd(R),False,False,False
+JSGBETF,0837,EXCHANGE TRADED FUNDS,JS Global Banking Sector(ETF),True,False,False
+JSGCL,0813,INV. BANKS / INV. COS. / SECURITIES COS.,JS Global Capital Limited,False,False,False
+JSIL,0813,INV. BANKS / INV. COS. / SECURITIES COS.,JS Investments Limited,False,False,False
+JSKSE100ETF,0837,EXCHANGE TRADED FUNDS,JS KSE100 Exchange Traded Fund,True,False,False
+JSMFETF,0837,EXCHANGE TRADED FUNDS,JS Momentum Factor Exchange Traded Fund,True,False,False
+JSML,0826,SUGAR & ALLIED INDUSTRIES,Jauharabad Sugar Mills Limited,False,False,False
+JSRR,0836,REAL ESTATE INVESTMENT TRUST,JS Rental REIT,False,False,False
+JUBS,0829,TEXTILE COMPOSITE,Jubilee Spinning & Weaving Mills Ltd.,False,False,False
+JVDC,0838,PROPERTY,Javedan Corporation Limited,False,False,False
+JVDCPS,0838,PROPERTY,Javedan Corporation (Pref),False,False,False
+JVDCR1,0804,CEMENT,,False,False,False
+KACM,0830,TEXTILE SPINNING,Karim Cotton Mills Limited,False,False,False
+KAKL,0829,TEXTILE COMPOSITE,Kaiser Arts & Krafts Limited,False,False,False
+KAPCO,0824,POWER GENERATION & DISTRIBUTION,Kot Addu Power Company Limited,False,False,False
+KASBM,,,KASB Modaraba,False,False,False
+KCL,0811,GLASS & CERAMICS,Karam Ceramics Limited,False,False,False
+KEL,0824,POWER GENERATION & DISTRIBUTION,K-Electric Limited,False,False,False
+KHSM,0830,TEXTILE SPINNING,Khurshid Spinning Mills Limited,False,False,False
+KHTC,0832,TOBACCO,Khyber Tobacco Company Limited,False,False,False
+KHYT,0829,TEXTILE COMPOSITE,Khyber Textile Mills Limited,False,False,False
+KML,0829,TEXTILE COMPOSITE,Kohinoor Mills Limited,False,False,False
+KOHC,0804,CEMENT,Kohat Cement Company Limited,False,False,False
+KOHE,0824,POWER GENERATION & DISTRIBUTION,Kohinoor Energy Limited,False,False,False
+KOHP,0824,POWER GENERATION & DISTRIBUTION,Kohinoor Power Company Limited,False,False,False
+KOHTM,0830,TEXTILE SPINNING,Kohat Textile Mills Limited,False,False,False
+KOIL,0829,TEXTILE COMPOSITE,Kohinoor Industries Limited,False,False,False
+KOSM,0830,TEXTILE SPINNING,Kohinoor Spinning Mills Limited,False,False,False
+KPUS,0826,SUGAR & ALLIED INDUSTRIES,Khairpur Sugar Mills Limited,False,False,False
+KSBP,0808,ENGINEERING,KSB Pumps Company Limited,False,False,False
+KSTM,0830,TEXTILE SPINNING,Khalid Siraj Textile Mills Limited,False,False,False
+KTML,0829,TEXTILE COMPOSITE,Kohinoor Textile Mills Limited,False,False,False
+LCI,0805,CHEMICAL,Lucky Core Industries Limited,False,False,False
+LEUL,0816,LEATHER & TANNERIES,Leather Up Limited,False,False,False
+LINDE,0805,CHEMICAL,Linde Pakistan Limited,False,False,False
+LIVEN,0823,PHARMACEUTICALS,Liven Pharma Limited,False,False,False
+LIVENR,0823,PHARMACEUTICALS,Liven Pharma Limited(Right),False,False,False
+LMSM,0830,TEXTILE SPINNING,Landmark Spinning Industries Limited,False,False,False
+LOADS,0802,AUTOMOBILE PARTS & ACCESSORIES,Loads Limited,False,False,False
+LOADSR1,0802,AUTOMOBILE PARTS & ACCESSORIES,LOADS Limited (Right),False,False,False
+LOTCHEM,0805,CHEMICAL,Lotte Chemical Pakistan Limited,False,False,False
+LPCL,0804,CEMENT,Lafarge Pakistan Cement Limited,False,False,False
+LPGL,0805,CHEMICAL,Leiner Pak Gelatine Limited,False,False,False
+LPL,0824,POWER GENERATION & DISTRIBUTION,Lalpir Power Limited,False,False,False
+LSECL,0813,INV. BANKS / INV. COS. / SECURITIES COS.,LSE Capital Limited.,False,False,False
+LSECLR,0813,INV. BANKS / INV. COS. / SECURITIES COS.,LSE Capital Limited.(Right),False,False,False
+LSEFSL,0813,INV. BANKS / INV. COS. / SECURITIES COS.,LSE Financial Services Limited.,False,False,False
+LSEFSLR,0813,INV. BANKS / INV. COS. / SECURITIES COS.,LSE Financial Services Limited Right,False,False,False
+LSEPL,,,LSE Proptech Limited,False,False,False
+LSEVL,0813,INV. BANKS / INV. COS. / SECURITIES COS.,LSE Ventures Limited,False,False,False
+LSEVLR,0813,INV. BANKS / INV. COS. / SECURITIES COS.,LSE Ventures Limited(RIGHT),False,False,False
+LUCK,0804,CEMENT,Lucky Cement Limited,False,False,False
+MACFL,0822,"PAPER, BOARD & PACKAGING",MACPAC Films Limited,False,False,False
+MACTER,0823,PHARMACEUTICALS,Macter International Limited,False,False,False
+MARI,0820,OIL & GAS EXPLORATION COMPANIES,Mari Energies Limited,False,False,False
+MCB,0807,COMMERCIAL BANKS,MCB Bank Limited,False,False,False
+MCBAH,0813,INV. BANKS / INV. COS. / SECURITIES COS.,MCB-Arif Habib Savings and Invest,False,False,False
+MCBIM,0813,INV. BANKS / INV. COS. / SECURITIES COS.,MCB Investment Management Limited.,False,False,False
+MDTL,0828,TECHNOLOGY & COMMUNICATION,Media Times Limited,False,False,False
+MDTM,0830,TEXTILE SPINNING,Mehr Dastgir Textile Mills Limited,False,False,False
+MEBL,0807,COMMERCIAL BANKS,Meezan Bank Limited,False,False,False
+MEHT,0829,TEXTILE COMPOSITE,Mehmood Textile Mills Limited,False,False,False
+MERIT,0822,"PAPER, BOARD & PACKAGING",Merit Packaging Limited,False,False,False
+MERITR1,0822,"PAPER, BOARD & PACKAGING",,False,False,False
+META,,,MetaTech Trading Limited,False,False,False
+MFFL,0810,FOOD & PERSONAL CARE PRODUCTS,Mitchells Fruit Farms Limited,False,False,False
+MFFLR1,0810,FOOD & PERSONAL CARE PRODUCTS,Mitchells Fruit Farms Limited(Right),False,False,False
+MFL,0810,FOOD & PERSONAL CARE PRODUCTS,Matco Foods Limited,False,False,False
+MFTM,0829,TEXTILE COMPOSITE,Mohammad Farooq Textile Mills Limited,False,False,False
+MIIETF,0837,EXCHANGE TRADED FUNDS,Mahaana Islamic Index ETF,True,False,False
+MIRKS,0826,SUGAR & ALLIED INDUSTRIES,Mirpurkhas Sugar Mills Limited,False,False,False
+MLCF,0804,CEMENT,Maple Leaf Cement Factory Limited,False,False,False
+MLCFR1,,,Maple Leaf (R),False,False,False
+MODAM,,,Modaraba Al-Mali,False,False,False
+MODAMR1,0819,MODARABAS,MODARABA AL-MALI (R),False,False,False
+MOHE,0831,TEXTILE WEAVING,Mohib Exports Limited,False,False,False
+MOIL,,,Morafco Industries Limited,False,False,False
+MOON,0835,WOOLLEN,Moonlite (Pak) Limited,False,False,False
+MQTM,0830,TEXTILE SPINNING,Maqbool Textile Mills Limited,False,False,False
+MRNS,0826,SUGAR & ALLIED INDUSTRIES,Mehran Sugar Mills Limited,False,False,False
+MSCL,0808,ENGINEERING,Metropolitan Steel Corporation Limited,False,False,False
+MSOT,0839,APPAREL,Masood Textile Mills Limited,False,False,False
+MSOTPS,0839,APPAREL,Masood Textile (Pref),False,False,False
+MTIL,0829,TEXTILE COMPOSITE,Mian Textile Industries Limited,False,False,False
+MTL,0801,AUTOMOBILE ASSEMBLER,Millat Tractors Limited,False,False,False
+MUBT,0829,TEXTILE COMPOSITE,Mubarak Textile Mills Limited,False,False,False
+MUGHAL,0808,ENGINEERING,Mughal Iron & Steel Industries Limited,False,False,False
+MUGHALC,0808,ENGINEERING,Mughal Iron & Steel Industries Ltd(C),False,False,False
+MUGHALR1,,,Mughal Iron (R),False,False,False
+MUKT,0830,TEXTILE SPINNING,Mukhtar Textile Mills Limited,False,False,False
+MUREB,0810,FOOD & PERSONAL CARE PRODUCTS,Murree Brewery Company Limited,False,False,False
+MWMP,0818,MISCELLANEOUS,Mandviwala Mauser Plastic Industries,False,False,False
+MZNPETF,0837,EXCHANGE TRADED FUNDS,Meezan Pakistan ETF,True,False,False
+MZSM,0826,SUGAR & ALLIED INDUSTRIES,Mirza Sugar Mills Limited,False,False,False
+NAFL,0827,SYNTHETIC & RAYON,National Fibres Limited,False,False,False
+NAGC,0830,TEXTILE SPINNING,Nagina Cotton Mills Limited,False,False,False
+NATF,0810,FOOD & PERSONAL CARE PRODUCTS,National Foods Limited,False,False,False
+NATM,0830,TEXTILE SPINNING,Nadeem Textile Mills Limited,False,False,False
+NBP,0807,COMMERCIAL BANKS,National Bank of Pakistan,False,False,False
+NBPGETF,0837,EXCHANGE TRADED FUNDS,NBP Pakistan  Growth ETF,True,False,False
+NCL,0829,TEXTILE COMPOSITE,Nishat Chunian Limited,False,False,False
+NCML,0830,TEXTILE SPINNING,Nazir Cotton Mills Limited,False,False,False
+NCPL,0824,POWER GENERATION & DISTRIBUTION,Nishat Chunian Power Limited,False,False,False
+NESTLE,0810,FOOD & PERSONAL CARE PRODUCTS,Nestle Pakistan Limited,False,False,False
+NETSOL,0828,TECHNOLOGY & COMMUNICATION,NetSol Technologies Limited,False,False,False
+NEXT,0813,INV. BANKS / INV. COS. / SECURITIES COS.,Next Capital Limited,False,False,False
+NGLEL,0824,POWER GENERATION & DISTRIBUTION,Ningbo Green Light Energy Limited,False,False,False
+NIB,0807,COMMERCIAL BANKS,NIB Bank Limited,False,False,False
+NICL,0805,CHEMICAL,Nimir Industrial Chemicals Limited,False,False,False
+NINA,0829,TEXTILE COMPOSITE,Nina Industries Limited,False,False,False
+NITGETF,0837,EXCHANGE TRADED FUNDS,NIT Pakistan Gateway ETF,True,False,False
+NMFL,0810,FOOD & PERSONAL CARE PRODUCTS,Nirala MSR Foods Limited,False,False,False
+NML,0829,TEXTILE COMPOSITE,Nishat Mills Limited,False,False,False
+NNAR,0836,REAL ESTATE INVESTMENT TRUST,Naya Nazimabad Apartment REIT,False,False,False
+NONS,0826,SUGAR & ALLIED INDUSTRIES,Noon Sugar Mills Limited,False,False,False
+NORS,0827,SYNTHETIC & RAYON,Noor Silk Mills Limited,False,False,False
+NOVENTRA,0805,CHEMICAL,Noventra Limited,False,False,False
+NPL,0824,POWER GENERATION & DISTRIBUTION,Nishat Power Limited,False,False,False
+NPSM,0830,TEXTILE SPINNING,N. P. Spinning Mills Limited,False,False,False
+NRL,0825,REFINERY,National Refinery Limited,False,False,False
+NRSL,0805,CHEMICAL,Nimir Resins Limited,False,False,False
+NSRM,0827,SYNTHETIC & RAYON,The National Silk & Rayon Mills Limited,False,False,False
+OBOY,0821,OIL & GAS MARKETING COMPANIES,Oilboy Energy Limited,False,False,False
+OBOYR1,0821,OIL & GAS MARKETING COMPANIES,Oilboy Energy(R),False,False,False
+OCTOPUS,0828,TECHNOLOGY & COMMUNICATION,Octopus Digital Limited,False,False,False
+OGDC,0820,OIL & GAS EXPLORATION COMPANIES,Oil & Gas Development Company Limited,False,False,False
+OLPL,0813,INV. BANKS / INV. COS. / SECURITIES COS.,OLP Financial Services Pakistan Limited,False,False,False
+OLPM,0819,MODARABAS,OLP Modaraba,False,False,False
+OLSM,0830,TEXTILE SPINNING,Olympia Spinning and Weaving Mills Limited,False,False,False
+OML,0818,MISCELLANEOUS,Olympia Mills Limited,False,False,False
+ORIXM,0819,MODARABAS,Orix Modaraba,False,False,False
+ORM,0819,MODARABAS,Orient Rental Mod,False,False,False
+OTSU,0823,PHARMACEUTICALS,Otsuka Pakistan Limited,False,False,False
+PABC,0818,MISCELLANEOUS,Pakistan Aluminium Beverage Cans Limited,False,False,False
+PACE,0838,PROPERTY,Pace (Pakistan) Limited,False,False,False
+PAEL,0803,CABLE & ELECTRICAL GOODS,Pak Elektron Limited,False,False,False
+PAKCEM,0804,CEMENT,Pakcem Limited,False,False,False
+PAKD,0828,TECHNOLOGY & COMMUNICATION,Pak Datacom Limited,False,False,False
+PAKL,0816,LEATHER & TANNERIES,Pak Leather Crafts Limited,False,False,False
+PAKMI,,,First Pak Modaraba,False,False,False
+PAKOXY,0805,CHEMICAL,Pakistan Oxygen Limited,False,False,False
+PAKQATAR,0812,INSURANCE,Pak Qatar Family Takaful Limited,False,False,False
+PAKRI,0812,INSURANCE,Pakistan Reinsurance Company Limited,False,False,False
+PAKT,0832,TOBACCO,Pakistan Tobacco Company Limited,False,False,False
+PASL,0813,INV. BANKS / INV. COS. / SECURITIES COS.,Pervez Ahmed Consultancy Services Ltd.,False,False,False
+PASM,0829,TEXTILE COMPOSITE,Paramount Spinning Mills Limited,False,False,False
+PCAL,0803,CABLE & ELECTRICAL GOODS,Pakistan Cables Limited,False,False,False
+PCML,0831,TEXTILE WEAVING,Punjab Cotton Mill,False,False,False
+PDGH,,,Prudential Discourt & Guarantee House Lt,False,False,False
+PECO,0808,ENGINEERING,Pakistan Engineering Company Limited,False,False,False
+PGCL,0805,CHEMICAL,Pakistan Gum & Chemicals Limited,False,False,False
+PGF,0806,CLOSE - END MUTUAL FUND,PICIC Growth Fund,False,False,False
+PGIC,0812,INSURANCE,Pakistan Guarantee Insurance Company Limited,False,False,False
+PGLC,0815,LEASING COMPANIES,Pak-Gulf Leasing Company Limited,False,False,False
+PHDL,0818,MISCELLANEOUS,Pakistan Hotels Developers Limited,False,False,False
+PIAA,,,Pakistan International Airlines Corp,False,False,False
+PIAB,,,Pakistan International Airlines Corporat,False,False,False
+PIAHCLA,0813,INV. BANKS / INV. COS. / SECURITIES COS.,PIA Holding Company Limited,False,False,False
+PIAHCLB,0813,INV. BANKS / INV. COS. / SECURITIES COS.,PIA Holding Company LimitedB,False,False,False
+PIBTL,0833,TRANSPORT,Pakistan International Bulk Terminal,False,False,False
+PICL,0815,LEASING COMPANIES,Pakistan Industrial & Commercial Leasing,False,False,False
+PICT,0833,TRANSPORT,Pakistan International Container,False,False,False
+PIF,0806,CLOSE - END MUTUAL FUND,PICIC Investment Fund,False,False,False
+PIL,0812,INSURANCE,PICIC Insurance Limited,False,False,False
+PIM,0819,MODARABAS,Popular Islamic Modaraba,False,False,False
+PINL,0812,INSURANCE,Premier Insurance Limited,False,False,False
+PINLR,0812,INSURANCE,Premier Insurance Limited (RIGHT),False,False,False
+PIOC,0804,CEMENT,Pioneer Cement Limited,False,False,False
+PKGI,0812,INSURANCE,The Pakistan General Insurance Co. Ltd.,False,False,False
+PKGP,0824,POWER GENERATION & DISTRIBUTION,Pakgen Power Limited,False,False,False
+PKGS,0822,"PAPER, BOARD & PACKAGING",Packages Limited,False,False,False
+PMI,0819,MODARABAS,First Prudential Modaraba,False,False,False
+PMPK,0832,TOBACCO,Philip Morris (Pakistan) Limited,False,False,False
+PMRS,0826,SUGAR & ALLIED INDUSTRIES,The Premier Sugar Mills,False,False,False
+PNGRS,0826,SUGAR & ALLIED INDUSTRIES,Pangrio Sugar Mills Limited,False,False,False
+PNSC,0833,TRANSPORT,Pakistan National Shipping Corporation,False,False,False
+POL,0820,OIL & GAS EXPLORATION COMPANIES,Pakistan Oilfields Limited,False,False,False
+POML,0834,VANASPATI & ALLIED INDUSTRIES,Punjab Oil Mills Limited,False,False,False
+POWER,0804,CEMENT,Power Cement Limited,False,False,False
+POWERPS,0804,CEMENT,Power Cement (Pref),False,False,False
+POWERR1,,,Power Cement (R),False,False,False
+PPL,0820,OIL & GAS EXPLORATION COMPANIES,Pakistan Petroleum Limited,False,False,False
+PPP,0822,"PAPER, BOARD & PACKAGING",Pakistan Paper Products Limited,False,False,False
+PPVC,0805,CHEMICAL,Pakistan PVC Limited,False,False,False
+PQGTL,0812,INSURANCE,Pak Qatar General Takaful Limited,False,False,False
+PREMA,0810,FOOD & PERSONAL CARE PRODUCTS,At-Tahur Limited,False,False,False
+PRET,0830,TEXTILE SPINNING,Premium Textile Mills Limited,False,False,False
+PRIB,0813,INV. BANKS / INV. COS. / SECURITIES COS.,Prudential Investment Bank Limited,False,False,False
+PRIC,0812,INSURANCE,Progressive Insurance Company Limited,False,False,False
+PRL,0825,REFINERY,Pakistan Refinery Limited,False,False,False
+PRLR1,,,Pak Refinery (R),False,False,False
+PRWM,0831,TEXTILE WEAVING,Prosperity Weaving Mills Limited,False,False,False
+PSEL,0818,MISCELLANEOUS,Pakistan Services Limited,False,False,False
+PSMC,0801,AUTOMOBILE ASSEMBLER,Pak Suzuki Motor Company Limited,False,False,False
+PSO,0821,OIL & GAS MARKETING COMPANIES,Pakistan State Oil Company Limited,False,False,False
+PSX,0813,INV. BANKS / INV. COS. / SECURITIES COS.,Pakistan Stock Exchange Limited,False,False,False
+PSYL,0827,SYNTHETIC & RAYON,Pakistan Synthetics Limited,False,False,False
+PTC,0828,TECHNOLOGY & COMMUNICATION,Pakistan Telecommunication Company Ltd,False,False,False
+PTL,0802,AUTOMOBILE PARTS & ACCESSORIES,Panther Tyres Ltd.,False,False,False
+PUDF,0806,CLOSE - END MUTUAL FUND,Prudential Stocks Fund Limited,False,False,False
+QTECH,0828,TECHNOLOGY & COMMUNICATION,Quantum Data Technologies Limited,False,False,False
+QUET,0829,TEXTILE COMPOSITE,Quetta Textile Mills Limited,False,False,False
+QUICE,0810,FOOD & PERSONAL CARE PRODUCTS,Quice Food Industries Limited,False,False,False
+QUSW,,,Quality Steel Works Limited,False,False,False
+RAVT,0830,TEXTILE SPINNING,Ravi Textile Mills Limited,False,False,False
+RCML,0830,TEXTILE SPINNING,Reliance Cotton Spinning Mills Limited,False,False,False
+REDCO,0829,TEXTILE COMPOSITE,Redco Textiles Limited,False,False,False
+REGAL,0811,GLASS & CERAMICS,Regal Ceramics Limited,False,False,False
+REWM,0829,TEXTILE COMPOSITE,Reliance Weaving Mills Limited,False,False,False
+RICL,0812,INSURANCE,Reliance Insurance Company Limited,False,False,False
+RMPL,0810,FOOD & PERSONAL CARE PRODUCTS,Rafhan Maize Products Company Limited,False,False,False
+RPL,0822,"PAPER, BOARD & PACKAGING",Roshan Packages Limited,False,False,False
+RUBY,0830,TEXTILE SPINNING,Ruby Textile Mills Limited,False,False,False
+RUPL,0827,SYNTHETIC & RAYON,Rupali Polyester Limited,False,False,False
+SAIF,0830,TEXTILE SPINNING,Saif Textile Mills Limited,False,False,False
+SALT,,,Salfi Textile Mills Limited,False,False,False
+SANE,0830,TEXTILE SPINNING,Salman Noman Enterprises Limited,False,False,False
+SANSM,0826,SUGAR & ALLIED INDUSTRIES,Sanghar Sugar Mills Limited,False,False,False
+SAPL,0823,PHARMACEUTICALS,Sanofi-Aventis Pakistan Limited,False,False,False
+SAPT,0829,TEXTILE COMPOSITE,Sapphire Textile Mills Limited,False,False,False
+SARC,0805,CHEMICAL,Sardar Chemical Industries Limited,False,False,False
+SASML,0826,SUGAR & ALLIED INDUSTRIES,Sindh Abadgars Sugar Mills Limited,False,False,False
+SAZEW,0801,AUTOMOBILE ASSEMBLER,Sazgar Engineering Works Limited,False,False,False
+SBL,0807,COMMERCIAL BANKS,Samba Bank Limited,False,False,False
+SCBPL,0807,COMMERCIAL BANKS,Standard Chartered Bank (Pak) Ltd,False,False,False
+SCHT,0829,TEXTILE COMPOSITE,Schon Textiles Limited,False,False,False
+SCL,0810,FOOD & PERSONAL CARE PRODUCTS,Shield Corporation Limited,False,False,False
+SDIL,0831,TEXTILE WEAVING,Saleem Denim Industries Limited,False,False,False
+SDOT,0831,TEXTILE WEAVING,Sadoon Textile Industries Limited,False,False,False
+SEARL,0823,PHARMACEUTICALS,The Searle Company Limited,False,False,False
+SEARLR1,,,Searl Company(R),False,False,False
+SEL,0824,POWER GENERATION & DISTRIBUTION,Sitara Energy Limited,False,False,False
+SELECT,0828,TECHNOLOGY & COMMUNICATION,Select Technologies Limited,False,False,False
+SEPCO,0824,POWER GENERATION & DISTRIBUTION,Southern Electric Power Company Limited,False,False,False
+SEPL,0822,"PAPER, BOARD & PACKAGING",Security Papers Limited,False,False,False
+SERF,0831,TEXTILE WEAVING,Service Fabrics Limited,False,False,False
+SERT,0830,TEXTILE SPINNING,Service Industries Textiles Limited,False,False,False
+SFAT,0829,TEXTILE COMPOSITE,Safa Textiles Limited,False,False,False
+SFL,0829,TEXTILE COMPOSITE,Sapphire Fibres Limited,False,False,False
+SFLL,0829,TEXTILE COMPOSITE,SFL Limited,False,False,False
+SGABL,0827,SYNTHETIC & RAYON,SG.Allied Businesses Limited,False,False,False
+SGF,0816,LEATHER & TANNERIES,Service GlobalFootwear Limited,False,False,False
+SGFL,0827,SYNTHETIC & RAYON,S.G.Fiber Limited,False,False,False
+SGPL,0824,POWER GENERATION & DISTRIBUTION,S.G. Power Limited,False,False,False
+SGPLR,0824,POWER GENERATION & DISTRIBUTION,S.G.Power Limited(RIGHT),False,False,False
+SHCI,0805,CHEMICAL,Shaffi Chemical Industries Limited,False,False,False
+SHCM,0830,TEXTILE SPINNING,Shadman Cotton Mills Limited,False,False,False
+SHDT,0830,TEXTILE SPINNING,Shadab Textile Mills Limited,False,False,False
+SHDTR1,0830,TEXTILE SPINNING,Shadab Textile Mills Limited(Right),False,False,False
+SHEL,0821,OIL & GAS MARKETING COMPANIES,Shell Pakistan Limited,False,False,False
+SHEZ,0810,FOOD & PERSONAL CARE PRODUCTS,Shezan International Limited,False,False,False
+SHFA,0818,MISCELLANEOUS,Shifa International Hospitals Limited,False,False,False
+SHJS,0826,SUGAR & ALLIED INDUSTRIES,Shahtaj Sugar Mills Limited,False,False,False
+SHNI,0812,INSURANCE,Shaheen Insurance Company Limited,False,False,False
+SHSML,0826,SUGAR & ALLIED INDUSTRIES,Shahmurad Sugar Mills Limited,False,False,False
+SIBL,0813,INV. BANKS / INV. COS. / SECURITIES COS.,Security Investment Bank Limited,False,False,False
+SICL,0812,INSURANCE,Standard Insurance Company Limited,False,False,False
+SIEM,0803,CABLE & ELECTRICAL GOODS,Siemens (Pakistan) Engineering,False,False,False
+SILK,0807,COMMERCIAL BANKS,Silkbank Limited,False,False,False
+SINDM,0819,MODARABAS,Sindh Modaraba,False,False,False
+SING,0803,CABLE & ELECTRICAL GOODS,Singer Pakistan ,False,False,False
+SITC,0805,CHEMICAL,Sitara Chemical Industries Limited,False,False,False
+SJTM,,,Sajjad Textile Mills Limited,False,False,False
+SKRS,0826,SUGAR & ALLIED INDUSTRIES,Sakrand Sugar Mills Limited,False,False,False
+SLCL,0815,LEASING COMPANIES,Security Leasing Corporation Limited,False,False,False
+SLGL,0833,TRANSPORT,Secure Logistics-Trax Group Limited,False,False,False
+SLL,0815,LEASING COMPANIES,SME Leasing Limited,False,False,False
+SLM,0802,AUTOMOBILE PARTS & ACCESSORIES,Service Long March Tyres Limited,False,False,False
+SLSO,0826,SUGAR & ALLIED INDUSTRIES,Saleem Sugar Mills Limited,False,False,False
+SLSOPP,0826,SUGAR & ALLIED INDUSTRIES,,False,False,False
+SLSOPVI,0826,SUGAR & ALLIED INDUSTRIES,,False,False,False
+SLYT,0830,TEXTILE SPINNING,Sally Textile Mills Limited,False,False,False
+SMBL,0807,COMMERCIAL BANKS,Summit Bank Limited,False,False,False
+SMBLCPSA,0807,COMMERCIAL BANKS,Summit Bank,False,False,False
+SMBLCPSB,0807,COMMERCIAL BANKS,Summit Bank B,False,False,False
+SMCPL,0804,CEMENT,Safe Mix Concrete Limited,False,False,False
+SML,0826,SUGAR & ALLIED INDUSTRIES,Shakarganj Limited,False,False,False
+SMLR1,0826,SUGAR & ALLIED INDUSTRIES,,False,False,False
+SMTM,0831,TEXTILE WEAVING,Samin Textiles Limited,False,False,False
+SNAI,0830,TEXTILE SPINNING,Sana Industries Limited,False,False,False
+SNBL,0807,COMMERCIAL BANKS,Soneri Bank Limited,False,False,False
+SNGP,0821,OIL & GAS MARKETING COMPANIES,Sui Northern Gas Pipelines Limited,False,False,False
+SOYASUP,0810,FOOD & PERSONAL CARE PRODUCTS,Agro Processors & Atmospheric Gases Ltd,False,False,False
+SPAC1,0813,INV. BANKS / INV. COS. / SECURITIES COS.,LSE SPAC-I Limited,False,False,False
+SPAC2,0813,INV. BANKS / INV. COS. / SECURITIES COS.,LSE SPAC-II Limited,False,False,False
+SPCL,0815,LEASING COMPANIES,Saudi Pak Consultancy Company Limited,False,False,False
+SPEL,0822,"PAPER, BOARD & PACKAGING",SPEL Limited,False,False,False
+SPL,0805,CHEMICAL,Sitara Peroxide Limited,False,False,False
+SPLC,0815,LEASING COMPANIES,Saudi Pak Leasing Company Limited,False,False,False
+SPLCTFC3,0815,LEASING COMPANIES,,False,False,False
+SPSL,0821,OIL & GAS MARKETING COMPANIES,Sitara Petroleum Service Limited,False,False,False
+SPWL,0824,POWER GENERATION & DISTRIBUTION,Saif Power Limited,False,False,False
+SRR,0836,REAL ESTATE INVESTMENT TRUST,Signature Residency REIT,False,False,False
+SRSM,0830,TEXTILE SPINNING,Sargodha Spinning Mills Limited,False,False,False
+SRVI,0816,LEATHER & TANNERIES,Service Industries Limited,False,False,False
+SSGC,0821,OIL & GAS MARKETING COMPANIES,Sui Southern Gas Company Limited,False,False,False
+SSIC,0812,INSURANCE,Silver Star Insurance Company Limited,False,False,False
+SSML,0830,TEXTILE SPINNING,Saritow Spinning Mills Limited,False,False,False
+SSOM,0834,VANASPATI & ALLIED INDUSTRIES,S.S.Oil Mills Limited,False,False,False
+STCL,0811,GLASS & CERAMICS,Shabbir Tiles & Ceramics Limited,False,False,False
+STJT,0831,TEXTILE WEAVING,Shahtaj Textile Limited,False,False,False
+STL,0828,TECHNOLOGY & COMMUNICATION,Supernet Technologies Limited,False,False,False
+STLR,0828,TECHNOLOGY & COMMUNICATION,Supernet Technologies Limited.(Right),False,False,False
+STML,0829,TEXTILE COMPOSITE,Shams Textile Mills Limited,False,False,False
+STPL,0818,MISCELLANEOUS,Siddiqsons Tin Plate Limited,False,False,False
+STYLERS,0839,APPAREL,Stylers International Limited,False,False,False
+SUCM,0830,TEXTILE SPINNING,Sunshine Cotton Mills Limited,False,False,False
+SUHJ,0814,JUTE,Suhail Jute Mills Limited,False,False,False
+SURAJ,0834,VANASPATI & ALLIED INDUSTRIES,Suraj Ghee Industries Limited,False,False,False
+SURC,0829,TEXTILE COMPOSITE,Suraj Cotton Mills Limited,False,False,False
+SUTM,0830,TEXTILE SPINNING,Sunrays Textile Mills Limited,False,False,False
+SWL,0812,INSURANCE,Standard Worldwide Limited,False,False,False
+SYM,0828,TECHNOLOGY & COMMUNICATION,Symmetry Group Limited,False,False,False
+SYS,0828,TECHNOLOGY & COMMUNICATION,Systems Limited,False,False,False
+SZTM,0830,TEXTILE SPINNING,Shahzad Textile Mills Limited,False,False,False
+TAJT,0829,TEXTILE COMPOSITE,Taj Textile Mills Limited,False,False,False
+TATM,0830,TEXTILE SPINNING,Tata Textile Mills Limited,False,False,False
+TBL,0802,AUTOMOBILE PARTS & ACCESSORIES,Treet Battery Limited.,False,False,False
+TCLTC,0810,FOOD & PERSONAL CARE PRODUCTS,Treet Corporation (Ptc),False,False,False
+TCORP,0826,SUGAR & ALLIED INDUSTRIES,Tariq Corporation Limited,False,False,False
+TCORPR1,,,Tariq Corporation (Pvt) Ltd (R),False,False,False
+TCORPR2,0826,SUGAR & ALLIED INDUSTRIES,Tariq Corporation Limited(Right),False,False,False
+TDIL,0812,INSURANCE,TPL Direct Insurance Limited,False,False,False
+TELE,0828,TECHNOLOGY & COMMUNICATION,Telecard Limited,False,False,False
+TGL,0811,GLASS & CERAMICS,Tariq Glass Industries Limited,False,False,False
+THALL,0802,AUTOMOBILE PARTS & ACCESSORIES,Thal Limited,False,False,False
+THAS,0830,TEXTILE SPINNING,Taha Spinning Mills Limited,False,False,False
+THCCL,0804,CEMENT,Thatta Cement Company Limited,False,False,False
+TICL,0826,SUGAR & ALLIED INDUSTRIES,The Thal Industries Corporation Limited,False,False,False
+TISL,0818,MISCELLANEOUS,Tasdeeq Information Services Limited,False,False,False
+TOMCL,0810,FOOD & PERSONAL CARE PRODUCTS,The Organic Meat Company Limited,False,False,False
+TOWL,0829,TEXTILE COMPOSITE,Towellers Limited,False,False,False
+TPL,0828,TECHNOLOGY & COMMUNICATION,TPL Corp Limited,False,False,False
+TPLI,0812,INSURANCE,TPL Insurance Limited,False,False,False
+TPLL,0812,INSURANCE,TPL Life Insurance Limited,False,False,False
+TPLP,0838,PROPERTY,TPL Properties Limited,False,False,False
+TPLRF1,0836,REAL ESTATE INVESTMENT TRUST,TPL REIT Fund I,False,False,False
+TPLT,0828,TECHNOLOGY & COMMUNICATION,TPL Trakker Limited,False,False,False
+TREET,0810,FOOD & PERSONAL CARE PRODUCTS,Treet Corporation Limited,False,False,False
+TREI,0802,AUTOMOBILE PARTS & ACCESSORIES,Transmission Engineering Industries Limited,False,False,False
+TRG,0828,TECHNOLOGY & COMMUNICATION,TRG Pakistan Limited,False,False,False
+TRIBL,0813,INV. BANKS / INV. COS. / SECURITIES COS.,Trust Investment Bank Limited,False,False,False
+TRIPF,0818,MISCELLANEOUS,Tri-Pack Films Limited,False,False,False
+TRPOL,0827,SYNTHETIC & RAYON,Tri-Star Polyester Limited,False,False,False
+TRSM,0819,MODARABAS,Trust Modaraba,False,False,False
+TSBL,0813,INV. BANKS / INV. COS. / SECURITIES COS.,Trust Securities & Brokerage Limited,False,False,False
+TSMF,0806,CLOSE - END MUTUAL FUND,Tri-Star Mutual Fund Limited,False,False,False
+TSML,0826,SUGAR & ALLIED INDUSTRIES,Tandlianwala Sugar Mills Limited,False,False,False
+TSPL,0824,POWER GENERATION & DISTRIBUTION,Tri-Star Power Limited,False,False,False
+UBDL,0818,MISCELLANEOUS,United Brands Limited,False,False,False
+UBL,0807,COMMERCIAL BANKS,United Bank Limited,False,False,False
+UBLGSFO,,,,False,False,False
+UBLPETF,0837,EXCHANGE TRADED FUNDS,UBLPakistan Enterprise ETF,True,False,False
+UCAPM,0819,MODARABAS,Unicap Modaraba,False,False,False
+UDLI,0818,MISCELLANEOUS,UDL International Limited,False,False,False
+UDPL,0818,MISCELLANEOUS,United Distributors Pakistan Limited,False,False,False
+UNIC,0812,INSURANCE,The United Insurance Company,False,False,False
+UNITY,0810,FOOD & PERSONAL CARE PRODUCTS,Unity Foods Limited,False,False,False
+UNITYR1,,,Unity Foods(R),False,False,False
+UPFL,0810,FOOD & PERSONAL CARE PRODUCTS,Unilever Pakistan Foods Limited,False,False,False
+USMT,0829,TEXTILE COMPOSITE,Usman Textile Mills Limited,False,False,False
+UVIC,0812,INSURANCE,The Universal Insurance Company Limited,False,False,False
+UVICR1,0812,INSURANCE,The Universal Insurance Co. Ltd Right,False,False,False
+WAFI,0821,OIL & GAS MARKETING COMPANIES,Wafi Energy Pakistan Limited,False,False,False
+WAHDAT,0810,FOOD & PERSONAL CARE PRODUCTS,Wahdat Poultry Farm Limited,False,False,False
+WAHN,0805,CHEMICAL,Wah Noble Chemicals Limited,False,False,False
+WASL,0819,MODARABAS,Wasl Mobility Modaraba,False,False,False
+WASLR,0819,MODARABAS,Wasl Mobility Modaraba(Right),False,False,False
+WAVES,0803,CABLE & ELECTRICAL GOODS,Waves Corporation Limited,False,False,False
+WAVESAPP,0803,CABLE & ELECTRICAL GOODS,Waves Home Appliances Limited,False,False,False
+WAVESAPPR,0803,CABLE & ELECTRICAL GOODS,Waves Home Appliances Limited(Right),False,False,False
+WAVESR1,,,Waves Singer Pakistan Limited (R),False,False,False
+WHALE,0803,CABLE & ELECTRICAL GOODS,Waves Home Appliances Limited,False,False,False
+WTL,0828,TECHNOLOGY & COMMUNICATION,Worldcall Telecom Limited,False,False,False
+WYETH,0823,PHARMACEUTICALS,Wyeth Pakistan Limited,False,False,False
+YOUW,0831,TEXTILE WEAVING,Yousaf Weaving Mills Limited,False,False,False
+ZAHID,0829,TEXTILE COMPOSITE,Zahidjee Textile Mills Limited,False,False,False
+ZAL,0828,TECHNOLOGY & COMMUNICATION,Zarea Limited,False,False,False
+ZALR,0828,TECHNOLOGY & COMMUNICATION,Zarea Limited Right,False,False,False
+ZELP,0804,CEMENT,Zeal Pak Cement Factory Limited,False,False,False
+ZHCM,0829,TEXTILE COMPOSITE,Zahur Cotton Mills Limited,False,False,False
+ZIL,0810,FOOD & PERSONAL CARE PRODUCTS,ZIL Limited,False,False,False
+ZTL,0831,TEXTILE WEAVING,Zephyr Textiles Limited,False,False,False
+ZUMA,0828,TECHNOLOGY & COMMUNICATION,Zuma Resources Limited,False,False,False

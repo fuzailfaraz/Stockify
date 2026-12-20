@@ -1,0 +1,114 @@
+"""M7: Historical Twin Days with KNN (PRD Section 10)."""
+
+import pandas as pd
+from sklearn.impute import SimpleImputer
+from sklearn.neighbors import KNeighborsClassifier, NearestNeighbors
+from sklearn.pipeline import Pipeline
+from sklearn.preprocessing import StandardScaler
+
+from src.config import PROCESSED_DIR, TEST_START
+from src.metrics import classification_report_dict
+from src.splits import chronological_split
+
+KNN_FEATURES = [
+    "ret", "ret2", "ret5", "vol5", "vol_chg",
+    "sec_ret_Bank", "sec_ret_Oil&Gas", "regime_code",
+]
+
+
+def find_twin_days_for_date(
+    mkt: pd.DataFrame,
+    target_date: pd.Timestamp,
+    k: int = 20,
+    features: list[str] = KNN_FEATURES,
+) -> dict:
+    """Find the k most similar strictly-past trading days for any given trading date."""
+    df = mkt.sort_values("date").copy()
+    feats = [c for c in features if c in df.columns]
+    past = df[(df["date"] < target_date) & df[feats].notna().all(axis=1) & df["up_next"].notna()].copy()
+    today = df[df["date"] == target_date]
+    if today.empty or len(past) < k:
+        return {"n_twins": 0, "up_pct": None, "big_drop_5d_pct": None, "worst_date": None, "worst_next_ret": None, "twins": pd.DataFrame()}
+
+    imp = SimpleImputer(strategy="median").fit(past[feats])
+    scaler = StandardScaler().fit(imp.transform(past[feats]))
+    X_past = scaler.transform(imp.transform(past[feats]))
+    X_today = scaler.transform(imp.transform(today[feats]))
+
+    nn = NearestNeighbors(n_neighbors=k).fit(X_past)
+    dists, idx = nn.kneighbors(X_today)
+    twins = past.iloc[idx[0]].copy()
+    twins["distance"] = dists[0]
+
+    worst_row = twins.sort_values("next_ret").iloc[0]
+    return {
+        "n_twins": k,
+        "up_count": int(twins["up_next"].sum()),
+        "down_count": int(k - twins["up_next"].sum()),
+        "up_pct": round(float(twins["up_next"].mean() * 100), 1),
+        "big_drop_5d_pct": round(float(twins["big_drop_5d"].fillna(0).mean() * 100), 1),
+        "worst_date": str(worst_row["date"].date()),
+        "worst_next_ret_pct": round(float(worst_row["next_ret"] * 100), 2),
+        "twins": twins[["date", "ret", "vol5", "regime", "next_ret", "up_next", "distance"]],
+    }
+
+
+def run_m7_knn() -> dict:
+    """Tune KNN k on Validation (5, 11, 21, 31), evaluate on Test, and extract Twin Days."""
+    mkt = pd.read_csv(PROCESSED_DIR / "features_market.csv", parse_dates=["date"]).sort_values("date")
+    feats = [c for c in KNN_FEATURES if c in mkt.columns]
+    df = mkt.dropna(subset=["up_next"]).copy()
+    df["up_next"] = df["up_next"].astype(int)
+
+    train, val, test = chronological_split(df)
+    k_rows = []
+    best_k, best_val_f1, best_pipe = 21, -1.0, None
+    for k in (5, 11, 21, 31):
+        pipe = Pipeline([
+            ("imputer", SimpleImputer(strategy="median")),
+            ("scaler", StandardScaler()),
+            ("knn", KNeighborsClassifier(n_neighbors=k)),
+        ])
+        pipe.fit(train[feats], train["up_next"])
+        va_rep = classification_report_dict(val["up_next"], pipe.predict(val[feats]))
+        te_rep = classification_report_dict(test["up_next"], pipe.predict(test[feats]))
+        k_rows.append({
+            "k": k,
+            "val_accuracy": round(va_rep["accuracy"], 4),
+            "val_macro_f1": round(va_rep["macro_f1"], 4),
+            "test_accuracy": round(te_rep["accuracy"], 4),
+            "test_macro_f1": round(te_rep["macro_f1"], 4),
+            "test_cost": te_rep["cost"],
+        })
+        if va_rep["macro_f1"] > best_val_f1:
+            best_val_f1 = va_rep["macro_f1"]
+            best_k = k
+            best_pipe = pipe
+
+    k_df = pd.DataFrame(k_rows)
+    k_df.to_csv(PROCESSED_DIR / "m7_knn_k_selection.csv", index=False)
+
+    # Also compute Twin Days summary for the latest trading day with complete features
+    latest_date = mkt["date"].max()
+    latest_twins = find_twin_days_for_date(mkt, latest_date, k=20, features=feats)
+    if len(latest_twins["twins"]):
+        latest_twins["twins"].to_csv(PROCESSED_DIR / "m7_latest_twin_days.csv", index=False)
+
+    # Evaluate twin-day hit rate on all TEST days (strictly past neighbors per test day)
+    test_dates = test["date"].tolist()
+    twin_preds = []
+    for d in test_dates:
+        res = find_twin_days_for_date(mkt, d, k=20, features=feats)
+        if res["up_pct"] is not None:
+            twin_preds.append({"date": d, "twin_up_prob": res["up_pct"] / 100.0, "twin_pred_up": int(res["up_pct"] >= 50.0)})
+    twin_test_df = pd.DataFrame(twin_preds).merge(test[["date", "up_next"]], on="date", how="inner")
+    twin_test_df.to_csv(PROCESSED_DIR / "m7_twin_test_backtest.csv", index=False)
+
+    print(f"M7 KNN complete (best k={best_k} on Val macro-F1={best_val_f1:.4f}):")
+    print(k_df.to_string(index=False))
+    print(f"\nLatest date ({latest_date.date()}) 20 Twin Days: {latest_twins['up_count']} rose, {latest_twins['down_count']} fell (worst: {latest_twins['worst_date']} at {latest_twins['worst_next_ret_pct']}%)")
+    return {"k_selection": k_df, "best_k": best_k, "latest_twins": latest_twins}
+
+
+if __name__ == "__main__":
+    run_m7_knn()
