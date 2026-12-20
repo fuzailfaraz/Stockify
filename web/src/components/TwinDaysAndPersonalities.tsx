@@ -28,7 +28,9 @@ interface KnnKRow {
 }
 
 interface Props {
-  twinDays: TwinDay[];
+  selectedSymbol: string;
+  twinDaysBySymbol: Record<string, TwinDay[]>;
+  fallbackTwinDays: TwinDay[];
   knnKSelection: KnnKRow[];
   personalities: StockPersonality[];
   onSelectSymbol: (sym: string) => void;
@@ -42,11 +44,14 @@ const PERS_COLORS: Record<string, string> = {
 };
 
 export default function TwinDaysAndPersonalities({
-  twinDays,
+  selectedSymbol,
+  twinDaysBySymbol,
+  fallbackTwinDays,
   knnKSelection,
   personalities,
   onSelectSymbol,
 }: Props) {
+  const twinDays = twinDaysBySymbol[selectedSymbol] ?? fallbackTwinDays;
   // Interactive Diversification Checker (PRD Persona: Bilal holds 3 bank stocks)
   const [basket, setBasket] = useState<string[]>(["HBL", "UBL", "MCB"]);
 
@@ -135,10 +140,10 @@ export default function TwinDaysAndPersonalities({
               </span>
               <h2 className="text-2xl font-bold text-white flex items-center gap-2 mt-1">
                 <GitCompare className="w-6 h-6 text-sky-400" />
-                Historical Twin Days Explorer
+                {selectedSymbol} Historical Twin Days Explorer
               </h2>
               <p className="text-sm text-slate-400 mt-1">
-                The 20 strictly-past sessions most similar to today across returns, 5d volatility, volume, sectors, and mood regime:{" "}
+                The 20 strictly-past <strong className="text-white">{selectedSymbol}</strong> sessions most similar to today across returns, 5d volatility, volume, and mood regime:{" "}
                 <strong className="text-emerald-400">{upCount} rose</strong> vs{" "}
                 <strong className="text-rose-400">{twinDays.length - upCount} fell</strong> the very next day.
               </p>

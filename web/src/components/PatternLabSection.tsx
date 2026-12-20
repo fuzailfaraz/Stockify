@@ -14,6 +14,7 @@ interface FunnelRow {
 }
 
 interface Props {
+  selectedSymbol: string;
   comovement: AssocRule[];
   predictive: AssocRule[];
   misRules: MisRule[];
@@ -23,6 +24,7 @@ interface Props {
 }
 
 export default function PatternLabSection({
+  selectedSymbol,
   comovement,
   predictive,
   misRules,
@@ -81,15 +83,27 @@ export default function PatternLabSection({
         </div>
 
         {tab !== "seq" && (
-          <div className="relative mb-4 max-w-sm">
-            <Search className="w-4 h-4 text-slate-400 absolute left-3 top-2.5" />
-            <input
-              type="text"
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              placeholder="Filter by ticker or sector (e.g. OGDC, HUBC, SecBanks)..."
-              className="w-full bg-black/40 border border-white/10 rounded-xl pl-9 pr-3 py-2 text-xs text-slate-200 placeholder:text-slate-500 focus:outline-none focus:border-emerald-400"
-            />
+          <div className="flex flex-wrap items-center gap-2 mb-4">
+            <div className="relative flex-1 min-w-[240px] max-w-sm">
+              <Search className="w-4 h-4 text-slate-400 absolute left-3 top-2.5" />
+              <input
+                type="text"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                placeholder="Filter by ticker or sector (e.g. OGDC, HUBC, SecBanks)..."
+                className="w-full bg-black/40 border border-white/10 rounded-xl pl-9 pr-3 py-2 text-xs text-slate-200 placeholder:text-slate-500 focus:outline-none focus:border-emerald-400"
+              />
+            </div>
+            <button
+              onClick={() => setQuery((prev) => (prev === selectedSymbol ? "" : selectedSymbol))}
+              className={`px-3 py-2 rounded-xl text-xs font-mono border transition cursor-pointer ${
+                query === selectedSymbol
+                  ? "bg-emerald-500/20 border-emerald-400 text-emerald-300"
+                  : "bg-white/5 border-white/10 text-slate-300 hover:bg-white/10"
+              }`}
+            >
+              {query === selectedSymbol ? `Clear ${selectedSymbol} filter` : `Filter for ${selectedSymbol}`}
+            </button>
           </div>
         )}
 

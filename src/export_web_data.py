@@ -68,9 +68,27 @@ def export_all() -> None:
     m5_ig = pd.read_csv(PROCESSED_DIR / "m5_information_gain.csv")
     m5_rob = pd.read_csv(PROCESSED_DIR / "m5_robustness_windows.csv")
     m6_fc = pd.read_csv(PROCESSED_DIR / "m6_forecast_kse100.csv")
+    m6_fc_stk = pd.read_csv(PROCESSED_DIR / "m6_forecast_stocks.csv")
     m6_anom_eval = pd.read_csv(PROCESSED_DIR / "m6_anomaly_eval.csv")
     m7_k = pd.read_csv(PROCESSED_DIR / "m7_knn_k_selection.csv")
     m7_twins = pd.read_csv(PROCESSED_DIR / "m7_latest_twin_days.csv", parse_dates=["date"])
+    m7_all_twins_p = PROCESSED_DIR / "m7_all_symbols_twin_days.csv"
+    twins_by_symbol = {}
+    if m7_all_twins_p.exists():
+        m7_all = pd.read_csv(m7_all_twins_p, parse_dates=["date"])
+        for sym, grp in m7_all.groupby("symbol"):
+            twins_by_symbol[sym] = _clean_records(grp.drop(columns=["symbol"]))
+    else:
+        twins_by_symbol["KSE100"] = _clean_records(m7_twins)
+
+    stock_forecasts = {
+        r["symbol"]: {
+            "test_mae_yesterday": round(float(r["test_mae_yesterday"]), 2),
+            "test_mae_sma5": round(float(r["test_mae_sma5"]), 2),
+            "test_mae_ema05": round(float(r["test_mae_ema05"]), 2),
+        }
+        for _, r in m6_fc_stk.iterrows()
+    }
 
     # 4. Events & Latest Sector Snapshot / Breadth
     events = pd.read_csv(PROCESSED_DIR / "events.csv", parse_dates=["date"])
@@ -171,9 +189,11 @@ def export_all() -> None:
         "m5_info_gain": _clean_records(m5_ig[m5_ig["target"] == "up_next"].head(15)),
         "m5_robustness": _clean_records(m5_rob),
         "m6_forecast": _clean_records(m6_fc),
+        "m6_stock_forecasts": stock_forecasts,
         "m6_anomaly_eval": _clean_records(m6_anom_eval),
         "m7_knn_k": _clean_records(m7_k),
         "m7_twin_days": _clean_records(m7_twins),
+        "m7_twin_days_by_symbol": twins_by_symbol,
     }
 
     series_bundle = {

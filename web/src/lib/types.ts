@@ -12,6 +12,8 @@ export interface ReportCard {
   direction_prob_up: number;
   trust_tier: "High" | "Medium" | "Low";
   trust_cases: number;
+  trust_hit_rate?: number;
+  trust_baseline?: number;
   why: string;
   twin_days_summary: string;
   abnormal_today: string;

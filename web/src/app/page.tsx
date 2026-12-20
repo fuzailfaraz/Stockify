@@ -44,6 +44,7 @@ export default function HomePage() {
         onToggleRomanUrdu={() => setRomanUrdu((v) => !v)}
         trustScores={trustScores}
         latestDate={summaryData.meta.latest_date}
+        stockForecasts={miningData.m6_stock_forecasts}
       />
 
       <MarketTimelineChart
@@ -54,7 +55,9 @@ export default function HomePage() {
       />
 
       <TwinDaysAndPersonalities
-        twinDays={miningData.m7_twin_days as TwinDay[]}
+        selectedSymbol={selectedSymbol}
+        twinDaysBySymbol={miningData.m7_twin_days_by_symbol as Record<string, TwinDay[]>}
+        fallbackTwinDays={miningData.m7_twin_days as TwinDay[]}
         knnKSelection={miningData.m7_knn_k}
         personalities={personalities}
         onSelectSymbol={(sym) => {
@@ -64,6 +67,7 @@ export default function HomePage() {
       />
 
       <PatternLabSection
+        selectedSymbol={selectedSymbol}
         comovement={miningData.m2_comovement as AssocRule[]}
         predictive={miningData.m2_predictive as AssocRule[]}
         misRules={miningData.m3_mis_rules as MisRule[]}

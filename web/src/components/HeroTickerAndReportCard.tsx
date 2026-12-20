@@ -23,6 +23,7 @@ interface Props {
   onToggleRomanUrdu: () => void;
   trustScores: TrustScore[];
   latestDate: string;
+  stockForecasts?: Record<string, { test_mae_yesterday: number; test_mae_sma5: number; test_mae_ema05: number }>;
 }
 
 const COLOR_STYLES = {
@@ -63,9 +64,11 @@ export default function HeroTickerAndReportCard({
   onToggleRomanUrdu,
   trustScores,
   latestDate,
+  stockForecasts,
 }: Props) {
   const active = cards.find((c) => c.symbol === selectedSymbol) ?? cards[0];
   const st = COLOR_STYLES[active.color] ?? COLOR_STYLES.YELLOW;
+  const stkFc = stockForecasts?.[active.symbol];
   const dirProbPct = Math.round(
     (active.direction_prob_up >= 0.5 ? active.direction_prob_up : 1 - active.direction_prob_up) * 100
   );
@@ -186,19 +189,29 @@ export default function HeroTickerAndReportCard({
               Inspect Index or Stock Report Card
             </label>
             <div className="flex flex-wrap gap-1.5 max-w-md">
-              {["KSE100", "OGDC", "HBL", "UBL", "LUCK", "EFERT", "SYS", "TRG", "HUBC"].map((sym) => (
-                <button
-                  key={sym}
-                  onClick={() => onSelectSymbol(sym)}
-                  className={`px-2.5 py-1 rounded-lg text-xs font-mono transition cursor-pointer ${
-                    selectedSymbol === sym
-                      ? "bg-emerald-500 text-black font-semibold shadow-lg shadow-emerald-500/25"
-                      : "bg-white/5 text-slate-300 hover:bg-white/10"
-                  }`}
-                >
-                  {sym}
-                </button>
-              ))}
+              {["KSE100", "PSO", "OGDC", "UBL", "NESTLE", "MEBL", "LUCK", "EFERT", "TRG"].map((sym) => {
+                const c = cards.find((x) => x.symbol === sym);
+                const dotCls =
+                  c?.color === "GREEN"
+                    ? "bg-emerald-400"
+                    : c?.color === "RED"
+                    ? "bg-rose-400"
+                    : "bg-amber-400";
+                return (
+                  <button
+                    key={sym}
+                    onClick={() => onSelectSymbol(sym)}
+                    className={`px-2.5 py-1 rounded-lg text-xs font-mono transition cursor-pointer flex items-center gap-1.5 ${
+                      selectedSymbol === sym
+                        ? "bg-emerald-500 text-black font-semibold shadow-lg shadow-emerald-500/25"
+                        : "bg-white/5 text-slate-300 hover:bg-white/10"
+                    }`}
+                  >
+                    <span className={`w-1.5 h-1.5 rounded-full ${selectedSymbol === sym ? "bg-black" : dotCls}`} />
+                    {sym}
+                  </button>
+                );
+              })}
               <select
                 value={selectedSymbol}
                 onChange={(e) => onSelectSymbol(e.target.value)}
@@ -363,8 +376,11 @@ export default function HeroTickerAndReportCard({
                     <div className="pt-2 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-400 font-mono">
                       <span>{active.disclaimer}</span>
                       <span>
-                        Top M2 Rule Trust: {trustScores[2]?.tier} ({Math.round((trustScores[2]?.hit_rate ?? 0) * 100)}% vs{" "}
-                        {Math.round((trustScores[2]?.baseline_rate ?? 0) * 100)}% base)
+                        {active.symbol} Tree Test Hit:{" "}
+                        {active.trust_hit_rate !== undefined
+                          ? `${(active.trust_hit_rate * 100).toFixed(1)}% vs ${((active.trust_baseline ?? 0.5) * 100).toFixed(1)}% base`
+                          : `${trustScores[0]?.tier}`}
+                        {stkFc ? ` · Yest MAE: PKR ${stkFc.test_mae_yesterday}` : ""}
                       </span>
                     </div>
                   </div>
