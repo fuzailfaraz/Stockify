@@ -9,6 +9,7 @@ from src.m5_models import run_m5_models
 from src.m6_forecast_anomaly import run_m6_forecast_anomaly
 from src.m7_knn import run_m7_knn
 from src.m9_report_card import run_m9_report_card
+from src.diversification import compute_252d_correlation_and_vol
 
 
 def main() -> None:
@@ -30,6 +31,8 @@ def main() -> None:
     run_m7_knn()
     print("\n" + "=" * 60 + "\n[M9] TRUST SCORE & REPORT CARD\n" + "=" * 60)
     run_m9_report_card()
+    print("\n" + "=" * 60 + "\n[CORR] 252D DIVERSIFICATION MATRIX\n" + "=" * 60)
+    compute_252d_correlation_and_vol()
 
 
 if __name__ == "__main__":

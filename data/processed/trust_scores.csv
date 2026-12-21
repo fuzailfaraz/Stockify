@@ -1,4 +1,4 @@
-signal,tier,hit_rate,baseline_rate,edge,n_cases
-Direction Model (Decision Tree d=3),Low,0.5215,0.5133,0.0082,489
-Historical Twin Days (KNN k=20),Low,0.5133,0.5133,0.0,489
-Top Predictive Association Rule (M2),High,0.4043,0.2776,0.1267,47
+signal,tier,hit_rate,baseline_rate,edge,n_cases,ci_low,ci_high
+Direction Model (Decision Tree d=3),Low,0.5051,0.5133,-0.0082,489,0.4609,0.5492
+Historical Twin Days (KNN k=11),Low,0.5112,0.5133,-0.002,489,0.467,0.5553
+Top Predictive Association Rule (M2),High,0.4043,0.2776,0.1267,47,0.2764,0.5466

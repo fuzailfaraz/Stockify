@@ -1,13 +1,13 @@
-window,model,n,accuracy,macro_f1,cost
-2018-2021 (Pre-Crisis),Majority Baseline,991,0.5035,0.3349,492
-2018-2021 (Pre-Crisis),Decision Tree (d=3),991,0.6075,0.5911,983
-2018-2021 (Pre-Crisis),"AdaBoost (40, lr=0.5)",991,0.5903,0.5853,710
-2022-2023 (IMF/Political Crisis),Majority Baseline,494,0.5607,0.3593,217
-2022-2023 (IMF/Political Crisis),Decision Tree (d=3),494,0.5506,0.5337,598
-2022-2023 (IMF/Political Crisis),"AdaBoost (40, lr=0.5)",494,0.6073,0.5891,344
-2024 (Validation),Majority Baseline,246,0.5976,0.374,99
-2024 (Validation),Decision Tree (d=3),246,0.4715,0.4715,308
-2024 (Validation),"AdaBoost (40, lr=0.5)",246,0.5813,0.488,149
-2025-2026 (Test),Majority Baseline,489,0.5133,0.3392,238
-2025-2026 (Test),Decision Tree (d=3),489,0.5276,0.5199,537
-2025-2026 (Test),"AdaBoost (40, lr=0.5)",489,0.5419,0.5332,394
+window,model,n,accuracy,ci_low,ci_high,macro_f1,cost
+2018-2021 (Pre-Crisis),Majority Baseline,991,0.5035,0.4724,0.5346,0.3349,492
+2018-2021 (Pre-Crisis),Decision Tree (d=3),991,0.6075,0.5767,0.6374,0.5925,389
+2018-2021 (Pre-Crisis),"AdaBoost (40, lr=0.5)",991,0.5923,0.5614,0.6225,0.5879,404
+2022-2023 (IMF/Political Crisis),Majority Baseline,494,0.5607,0.5167,0.6039,0.3593,217
+2022-2023 (IMF/Political Crisis),Decision Tree (d=3),494,0.5567,0.5126,0.5999,0.5411,219
+2022-2023 (IMF/Political Crisis),"AdaBoost (40, lr=0.5)",494,0.6073,0.5636,0.6494,0.5891,194
+2024 (Validation),Majority Baseline,246,0.5976,0.5352,0.6569,0.374,99
+2024 (Validation),Decision Tree (d=3),246,0.4756,0.4141,0.5379,0.4756,129
+2024 (Validation),"AdaBoost (40, lr=0.5)",246,0.5854,0.5229,0.6452,0.4908,102
+2025-2026 (Test),Majority Baseline,489,0.5133,0.4691,0.5573,0.3392,238
+2025-2026 (Test),Decision Tree (d=3),489,0.5297,0.4854,0.5735,0.5227,230
+2025-2026 (Test),"AdaBoost (40, lr=0.5)",489,0.5399,0.4956,0.5836,0.5324,225

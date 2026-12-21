@@ -12,16 +12,18 @@ def ensure_dirs() -> None:
 
 
 def load_raw_prices(raw_dir: Path = RAW_DIR) -> pd.DataFrame:
-    """Combine all raw stock and index CSVs into one standardized long DataFrame."""
+    """Combine all raw PSX stock and index CSVs into one standardized long DataFrame."""
+    psx_dir = raw_dir / "psx"
+    source_dir = psx_dir if psx_dir.exists() else raw_dir
     frames = []
     valid_symbols = set(TICKER_SECTORS.keys()) | {INDEX_SYMBOL}
-    for f in sorted(raw_dir.glob("*.csv")):
+    for f in sorted(source_dir.glob("*.csv")):
         if f.stem not in valid_symbols:
             continue
         df = pd.read_csv(f)
         df.columns = [str(c).strip().lower().replace(" ", "_") for c in df.columns]
         if "date" not in df.columns:
-            # Handle unnamed index column if exported by yfinance without name
+            # Handle unnamed index column if exported without name
             first_col = df.columns[0]
             df = df.rename(columns={first_col: "date"})
         df["date"] = pd.to_datetime(df["date"], errors="coerce")
@@ -30,7 +32,7 @@ def load_raw_prices(raw_dir: Path = RAW_DIR) -> pd.DataFrame:
         frames.append(df)
 
     if not frames:
-        raise FileNotFoundError(f"No matching raw ticker CSVs found in {raw_dir}")
+        raise FileNotFoundError(f"No matching raw ticker CSVs found in {source_dir}")
 
     all_px = pd.concat(frames, ignore_index=True)
     if "adj_close" not in all_px.columns and "close" in all_px.columns:

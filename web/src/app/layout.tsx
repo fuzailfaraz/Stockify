@@ -1,22 +1,22 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import "./motion.css";
 
 export const metadata: Metadata = {
-  title: "Stockify — Explainable PSX Risk & Direction Observatory",
+  title: "Stockify — PSX Market Observatory",
   description:
-    "Interactive, explainable stock risk and direction guide for the Pakistan Stock Exchange (PSX) powered by Association Rules, MIS Rare-Pattern Mining, Sequences, Decision Trees, KNN Twin Days, and K-Means.",
+    "Explore risk, direction, price history and model evidence for the KSE100 and 20 Pakistan Stock Exchange companies.",
+  icons: { icon: "/mark.svg" },
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
-    <html lang="en" className="dark">
-      <body className="min-h-screen bg-[#05080c] text-slate-100 antialiased font-sans selection:bg-emerald-500/30 selection:text-emerald-200">
-        {children}
-      </body>
+    <html lang="en">
+      <body className="antialiased">{children}</body>
     </html>
   );
 }

@@ -1,0 +1,62 @@
+name: Daily PSX Data Update & Validate
+
+on:
+  schedule:
+    # Run Mon-Fri at 13:30 UTC (18:30 PKT, after PSX market close & settlement)
+    - cron: "30 13 * * 1-5"
+  workflow_dispatch:
+
+jobs:
+  update-and-verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt pytest
+
+      - name: Fetch latest PSX / macro data
+        run: python -m src.collect_data
+
+      - name: Preprocess and run price checks
+        run: |
+          python -m src.preprocess
+          pytest -v tests/test_price_data.py
+
+      - name: Run mining pipeline, tests, and web export
+        run: |
+          python -m src.run_all
+          pytest -v
+          python -m src.export_web_data
+          python web/scripts/candles.py
+          python web/scripts/history.py
+
+      - name: Set up Node.js and verify Next.js build
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Build static site
+        working-directory: web
+        run: |
+          npm ci --legacy-peer-deps
+          npm run typecheck
+          npm run build
+
+      - name: Commit updated data and exports (only if all checks pass)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/ cleaning_log.md reports/ web/src/data/ web/public/history/
+          if git diff --cached --quiet; then
+            echo "No new trading data (holiday or already up to date). Skipping commit."
+          else
+            git commit -m "chore: daily PSX data update and validation"
+            git push
+          fi

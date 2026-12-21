@@ -83,6 +83,9 @@ def _evaluate_task(mkt: pd.DataFrame, features: list[str], target: str) -> tuple
         )
 
     tscv = get_ts_cv(n_splits=5)
+    use_crash_cost = target == "big_drop_5d"
+    va_base = float(max(y_va.mean(), 1.0 - y_va.mean())) if len(y_va) else 0.5
+    te_base = float(max(y_te.mean(), 1.0 - y_te.mean())) if len(y_te) else 0.5
     results = []
     fitted = {}
     for name, est in models.items():
@@ -93,16 +96,24 @@ def _evaluate_task(mkt: pd.DataFrame, features: list[str], target: str) -> tuple
         ])
         cv_f1 = float(cross_val_score(pipe, X_tr, y_tr, cv=tscv, scoring="f1_macro").mean())
         pipe.fit(X_tr, y_tr)
-        va_rep = classification_report_dict(y_va, pipe.predict(X_va))
-        te_rep = classification_report_dict(y_te, pipe.predict(X_te))
+        va_rep = classification_report_dict(y_va, pipe.predict(X_va), include_crash_cost=use_crash_cost)
+        te_rep = classification_report_dict(y_te, pipe.predict(X_te), include_crash_cost=use_crash_cost)
         results.append({
             "target": target,
             "model": name,
             "cv_train_macro_f1": round(cv_f1, 4),
             "val_macro_f1": round(va_rep["macro_f1"], 4),
             "val_acc": round(va_rep["accuracy"], 4),
+            "val_baseline": round(va_base, 4),
+            "val_n_days": va_rep["n_days"],
+            "val_ci_low": va_rep["ci_low"],
+            "val_ci_high": va_rep["ci_high"],
             "test_macro_f1": round(te_rep["macro_f1"], 4),
             "test_acc": round(te_rep["accuracy"], 4),
+            "test_baseline": round(te_base, 4),
+            "test_n_days": te_rep["n_days"],
+            "test_ci_low": te_rep["ci_low"],
+            "test_ci_high": te_rep["ci_high"],
             "test_prec_1": round(te_rep["precision_1"], 4),
             "test_recall_1": round(te_rep["recall_1"], 4),
             "test_tp": te_rep["tp"],
@@ -115,6 +126,66 @@ def _evaluate_task(mkt: pd.DataFrame, features: list[str], target: str) -> tuple
 
     res_df = pd.DataFrame(results).sort_values("val_macro_f1", ascending=False).reset_index(drop=True)
     return res_df, fitted
+
+
+def _walk_forward_and_calibration(mkt: pd.DataFrame, features: list[str], target: str) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Expanding-window yearly walk-forward evaluation + 5-bin probability calibration."""
+    df = mkt.dropna(subset=[target]).sort_values("date").copy()
+    df[target] = df[target].astype(int)
+    df["year"] = df["date"].dt.year
+    years = sorted(df["year"].unique())
+
+    wf_rows = []
+    cal_probs, cal_true = [], []
+    use_crash_cost = target == "big_drop_5d"
+
+    for yr in years:
+        tr = df[df["year"] < yr]
+        te = df[df["year"] == yr]
+        if len(tr) < 250 or len(te) < 30:
+            continue
+        pipe = Pipeline([
+            ("imputer", SimpleImputer(strategy="median")),
+            ("scaler", StandardScaler()),
+            ("model", DecisionTreeClassifier(max_depth=3, min_samples_leaf=30, random_state=RANDOM_STATE)),
+        ])
+        pipe.fit(tr[features], tr[target])
+        preds = pipe.predict(te[features])
+        probs = pipe.predict_proba(te[features])[:, 1]
+        rep = classification_report_dict(te[target], preds, include_crash_cost=use_crash_cost)
+        maj_base = float(max(te[target].mean(), 1.0 - te[target].mean()))
+        wf_rows.append({
+            "target": target,
+            "test_year": int(yr),
+            "train_days": len(tr),
+            "n_days": rep["n_days"],
+            "accuracy": round(rep["accuracy"], 4),
+            "baseline": round(maj_base, 4),
+            "ci_low": rep["ci_low"],
+            "ci_high": rep["ci_high"],
+            "macro_f1": round(rep["macro_f1"], 4),
+        })
+        cal_probs.extend(probs.tolist())
+        cal_true.extend(te[target].tolist())
+
+    cal_rows = []
+    if cal_probs:
+        cal_df = pd.DataFrame({"prob": cal_probs, "y": cal_true})
+        brier = float(np.mean((cal_df["prob"] - cal_df["y"]) ** 2))
+        cal_df["bin"] = pd.cut(cal_df["prob"], bins=[0.0, 0.2, 0.4, 0.6, 0.8, 1.0], include_lowest=True)
+        for b, grp in cal_df.groupby("bin", observed=False):
+            if len(grp) == 0:
+                continue
+            cal_rows.append({
+                "target": target,
+                "prob_bin": str(b),
+                "n_days": len(grp),
+                "mean_pred_prob": round(float(grp["prob"].mean()), 4),
+                "observed_rate": round(float(grp["y"].mean()), 4),
+                "brier_score": round(brier, 4),
+            })
+
+    return pd.DataFrame(wf_rows), pd.DataFrame(cal_rows)
 
 
 def run_m5_models() -> dict:
@@ -131,11 +202,16 @@ def run_m5_models() -> dict:
     ig_all = pd.concat([ig_up, ig_bd], ignore_index=True)
     ig_all.to_csv(PROCESSED_DIR / "m5_information_gain.csv", index=False)
 
-    # 2. Compare models on up_next and big_drop_5d
+    # 2. Compare models on up_next and big_drop_5d + walk-forward & calibration
     res_up, fitted_up = _evaluate_task(mkt, features, "up_next")
     res_bd, fitted_bd = _evaluate_task(mkt, features, "big_drop_5d")
     comp_all = pd.concat([res_up, res_bd], ignore_index=True)
     comp_all.to_csv(PROCESSED_DIR / "m5_model_comparison.csv", index=False)
+
+    wf_up, cal_up = _walk_forward_and_calibration(mkt, features, "up_next")
+    wf_bd, cal_bd = _walk_forward_and_calibration(mkt, features, "big_drop_5d")
+    pd.concat([wf_up, wf_bd], ignore_index=True).to_csv(PROCESSED_DIR / "m5_walk_forward.csv", index=False)
+    pd.concat([cal_up, cal_bd], ignore_index=True).to_csv(PROCESSED_DIR / "m5_calibration.csv", index=False)
 
     # Plot depth-3 Decision Tree for up_next and compare root with top IG feature
     tree_pipe = fitted_up["Decision Tree (d=3)"]
@@ -161,12 +237,14 @@ def run_m5_models() -> dict:
     rob_rows = []
     for w_name, sub in windows:
         for m_name in ("Majority Baseline", "Decision Tree (d=3)", "AdaBoost (40, lr=0.5)"):
-            rep = classification_report_dict(sub["up_next"], fitted_up[m_name].predict(sub[features]))
+            rep = classification_report_dict(sub["up_next"], fitted_up[m_name].predict(sub[features]), include_crash_cost=False)
             rob_rows.append({
                 "window": w_name,
                 "model": m_name,
                 "n": len(sub),
                 "accuracy": round(rep["accuracy"], 4),
+                "ci_low": rep["ci_low"],
+                "ci_high": rep["ci_high"],
                 "macro_f1": round(rep["macro_f1"], 4),
                 "cost": rep["cost"],
             })

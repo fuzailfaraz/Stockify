@@ -76,13 +76,16 @@ def run_m7_knn() -> dict:
             ("knn", KNeighborsClassifier(n_neighbors=k)),
         ])
         pipe.fit(train[feats], train["up_next"])
-        va_rep = classification_report_dict(val["up_next"], pipe.predict(val[feats]))
-        te_rep = classification_report_dict(test["up_next"], pipe.predict(test[feats]))
+        va_rep = classification_report_dict(val["up_next"], pipe.predict(val[feats]), include_crash_cost=False)
+        te_rep = classification_report_dict(test["up_next"], pipe.predict(test[feats]), include_crash_cost=False)
         k_rows.append({
             "k": k,
             "val_accuracy": round(va_rep["accuracy"], 4),
             "val_macro_f1": round(va_rep["macro_f1"], 4),
             "test_accuracy": round(te_rep["accuracy"], 4),
+            "test_n_days": te_rep["n_days"],
+            "test_ci_low": te_rep["ci_low"],
+            "test_ci_high": te_rep["ci_high"],
             "test_macro_f1": round(te_rep["macro_f1"], 4),
             "test_cost": te_rep["cost"],
         })
@@ -94,11 +97,11 @@ def run_m7_knn() -> dict:
     k_df.to_csv(PROCESSED_DIR / "m7_knn_k_selection.csv", index=False)
 
     latest_date = mkt["date"].max()
-    latest_twins = find_twin_days_for_date(mkt, latest_date, k=20, features=feats)
+    latest_twins = find_twin_days_for_date(mkt, latest_date, k=best_k, features=feats)
     if len(latest_twins["twins"]):
         latest_twins["twins"].to_csv(PROCESSED_DIR / "m7_latest_twin_days.csv", index=False)
 
-    # Compute 20 Twin Days for EVERY symbol (KSE100 + 20 stocks)
+    # Compute best_k Twin Days for EVERY symbol (KSE100 + 20 stocks)
     all_twins_frames = []
     if len(latest_twins["twins"]):
         t_k = latest_twins["twins"].copy()
@@ -108,7 +111,7 @@ def run_m7_knn() -> dict:
     for sym, grp in stk.groupby("symbol"):
         s_feats = [c for c in STOCK_KNN_FEATURES if c in grp.columns]
         sym_latest = grp["date"].max()
-        s_res = find_twin_days_for_date(grp, sym_latest, k=20, features=s_feats)
+        s_res = find_twin_days_for_date(grp, sym_latest, k=best_k, features=s_feats)
         if len(s_res["twins"]):
             t_s = s_res["twins"].copy()
             t_s.insert(0, "symbol", sym)
@@ -122,7 +125,7 @@ def run_m7_knn() -> dict:
     # Test-period twin-day backtest for KSE100
     twin_preds = []
     for d in test["date"].tolist():
-        res = find_twin_days_for_date(mkt, d, k=20, features=feats)
+        res = find_twin_days_for_date(mkt, d, k=best_k, features=feats)
         if res["up_pct"] is not None:
             twin_preds.append({"date": d, "twin_up_prob": res["up_pct"] / 100.0, "twin_pred_up": int(res["up_pct"] >= 50.0)})
     twin_test_df = pd.DataFrame(twin_preds).merge(test[["date", "up_next"]], on="date", how="inner")

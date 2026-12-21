@@ -1,85 +1,92 @@
-antecedent,consequent,k,min_mis,support,confidence,lift,train_cases,lab7_strict_70,test_support,test_confidence,test_lift,test_cases
-SecBanks_BigDrop + SecCement_BigDrop,KSE100_BigDrop,3,0.015,0.0155,1.0,25.1525,23,True,0.0286,1.0,22.2727,14
-SecBanks_BigDrop + SecTech_BigDrop,KSE100_BigDrop,3,0.015,0.0155,1.0,25.1525,23,True,0.0224,0.8462,18.8462,13
-KSE100_BigDrop + OGDC_BigDrop,SecOilExp_BigDrop,3,0.015,0.0168,0.8929,23.2456,28,True,0.0265,0.9286,22.75,14
-SecBanks_BigDrop,KSE100_BigDrop,2,0.015,0.0182,0.9,22.6373,30,True,0.0286,0.8235,18.3422,17
-HUBC_BigDrop + SecCement_BigDrop,KSE100_BigDrop,3,0.015,0.0195,0.8788,22.1037,33,True,0.0327,0.9412,20.9626,17
-HUBC_BigDrop + SecTech_BigDrop,KSE100_BigDrop,3,0.015,0.0182,0.871,21.9071,31,True,0.0286,0.9333,20.7879,15
-SecOilExp_BigDrop + HUBC_BigDrop,KSE100_BigDrop,3,0.015,0.0155,0.8519,21.4262,27,True,0.0265,0.9286,20.6818,14
-SecOilExp_BigDrop + SecCement_BigDrop,KSE100_BigDrop,3,0.015,0.0189,0.8235,20.7139,34,True,0.0327,1.0,22.2727,16
-OGDC_BigDrop + SecCement_BigDrop,SecOilExp_BigDrop,3,0.015,0.0155,0.7931,20.6485,29,True,0.0265,0.8667,21.2333,15
-KSE100_BigDrop + PPL_BigDrop,SecOilExp_BigDrop,3,0.015,0.0155,0.7667,19.9602,30,True,0.0327,0.8,19.6,20
-OGDC_BigDrop + PPL_BigDrop,SecOilExp_BigDrop,3,0.015,0.0236,0.7609,19.8093,46,True,0.0286,0.7368,18.0526,19
-SecOilExp_BigDrop + SecTech_BigDrop,KSE100_BigDrop,3,0.015,0.0155,0.7667,19.2836,30,True,0.0286,1.0,22.2727,14
-FFC_BigDrop + SecCement_BigDrop,KSE100_BigDrop,3,0.015,0.0175,0.7647,19.2343,34,True,0.0245,0.9231,20.5594,13
-PPL_BigDrop + SecCement_BigDrop,KSE100_BigDrop,3,0.015,0.0162,0.75,18.8644,32,True,0.0408,0.9524,21.2121,21
-PPL_BigDrop + Regime_Panic,SecOilExp_BigDrop,3,0.015,0.0155,0.7187,18.7127,32,True,0.0245,0.6316,15.4737,19
-PPL_BigDrop + SecCement_BigDrop,SecOilExp_BigDrop,3,0.015,0.0155,0.7187,18.7127,32,True,0.0327,0.7619,18.6667,21
-HUBC_BigDrop + PPL_BigDrop,KSE100_BigDrop,3,0.015,0.0155,0.7419,18.6616,31,True,0.0306,0.8824,19.6524,17
-HBL_BigDrop + SecCement_BigDrop,KSE100_BigDrop,3,0.015,0.0155,0.7187,18.0784,32,True,0.0265,0.9286,20.6818,14
-SecOilExp_BigDrop + OGDC_BigDrop,PPL_BigDrop,3,0.015,0.0236,0.875,17.3133,40,True,0.0286,1.0,15.8065,14
-SecOilExp_BigDrop + PPL_BigDrop,OGDC_BigDrop,3,0.015,0.0236,0.8333,16.4889,42,True,0.0286,0.8235,16.1412,17
-SecOilExp_BigDrop + Regime_Panic,PPL_BigDrop,3,0.015,0.0155,0.7931,15.6929,29,True,0.0245,0.9231,14.5906,13
-KSE100_BigDrop + PPL_BigDrop,HUBC_BigDrop,3,0.015,0.0155,0.7667,15.1698,30,True,0.0306,0.75,14.1346,20
-KSE100_BigDrop + SecOilExp_BigDrop,OGDC_BigDrop,3,0.015,0.0168,0.7576,14.9899,33,True,0.0265,0.8125,15.925,16
-SecOilExp_BigDrop,PPL_BigDrop,2,0.015,0.0283,0.7368,14.5796,57,True,0.0347,0.85,13.4355,20
-SecOilExp_BigDrop,OGDC_BigDrop,2,0.015,0.027,0.7018,13.8854,57,True,0.0286,0.7,13.72,20
-SYS_BigDrop + TRG_BigDrop,SecTech_BigDrop,3,0.0177,0.0216,0.9697,12.1952,33,True,0.0163,1.0,12.5641,8
-KSE100_BigDrop + TRG_BigDrop,SecTech_BigDrop,3,0.015,0.0182,0.9643,12.1271,28,True,0.0224,1.0,12.5641,11
-KSE100_BigDrop + SYS_BigDrop,SecTech_BigDrop,3,0.015,0.0162,0.9231,11.6089,26,True,0.0224,0.9167,11.5171,12
-TRG_BigDrop + SecCement_BigDrop,SecTech_BigDrop,3,0.0177,0.0249,0.9024,11.3493,41,True,0.0224,1.0,12.5641,11
-KSE100_BigDrop + SecBanks_BigDrop,SecTech_BigDrop,3,0.015,0.0155,0.8519,10.7131,27,True,0.0224,0.7857,9.8718,14
-HUBC_BigDrop + SecCement_BigDrop,SecTech_BigDrop,3,0.0177,0.0189,0.8485,10.6708,33,True,0.0286,0.8235,10.3469,17
-LUCK_BigDrop + SecTech_BigDrop,SecCement_BigDrop,3,0.0177,0.0249,0.9737,10.3953,38,True,0.0306,0.9375,14.8185,16
-KSE100_BigDrop + LUCK_BigDrop,SecCement_BigDrop,3,0.015,0.0216,0.9697,10.3527,33,True,0.0327,1.0,15.8065,16
-SYS_BigDrop + SecCement_BigDrop,SecTech_BigDrop,3,0.0177,0.0236,0.814,10.2365,43,True,0.0245,0.9231,11.5976,13
-KSE100_BigDrop + PPL_BigDrop,SecTech_BigDrop,3,0.015,0.0162,0.8,10.061,30,True,0.0347,0.85,10.6795,20
-KSE100_BigDrop + HUBC_BigDrop,SecTech_BigDrop,3,0.015,0.0182,0.7941,9.987,34,True,0.0286,0.875,10.9936,16
-KSE100_BigDrop + TRG_BigDrop,SecCement_BigDrop,3,0.015,0.0175,0.9286,9.9137,28,True,0.0224,1.0,15.8065,11
-HUBC_BigDrop + SecTech_BigDrop,SecCement_BigDrop,3,0.0177,0.0189,0.9032,9.6431,31,True,0.0286,0.9333,14.7527,15
-SecBanks_BigDrop,SecTech_BigDrop,2,0.015,0.0155,0.7667,9.6418,30,True,0.0265,0.7647,9.6078,17
-KSE100_BigDrop + FFC_BigDrop,SecCement_BigDrop,3,0.015,0.0175,0.8966,9.5718,29,True,0.0245,1.0,15.8065,12
-TRG_BigDrop,SecTech_BigDrop,2,0.0177,0.0384,0.76,9.558,75,True,0.0327,0.7619,9.5726,21
-KSE100_BigDrop + SecCement_BigDrop,SecTech_BigDrop,3,0.015,0.0256,0.76,9.558,50,True,0.0388,0.8636,10.8508,22
-KSE100_BigDrop + LUCK_BigDrop,SecTech_BigDrop,3,0.015,0.0168,0.7576,9.5275,33,True,0.0286,0.875,10.9936,16
-KSE100_BigDrop + HBL_BigDrop,SecCement_BigDrop,3,0.015,0.0155,0.8846,9.4444,26,True,0.0265,1.0,15.8065,13
-KSE100_BigDrop + Regime_Panic,SecCement_BigDrop,3,0.015,0.0155,0.8846,9.4444,26,True,0.0347,1.0,15.8065,17
-KSE100_BigDrop + SYS_BigDrop,SecCement_BigDrop,3,0.015,0.0155,0.8846,9.4444,26,True,0.0245,1.0,15.8065,12
-KSE100_BigDrop,SecTech_BigDrop,2,0.015,0.0296,0.7458,9.3789,59,True,0.0388,0.8636,10.8508,22
-SecOilExp_BigDrop + SecCement_BigDrop,SecTech_BigDrop,3,0.015,0.0168,0.7353,9.2473,34,True,0.0286,0.875,10.9936,16
-KSE100_BigDrop + SecTech_BigDrop,SecCement_BigDrop,3,0.015,0.0256,0.8636,9.2204,44,True,0.0388,1.0,15.8065,19
-KSE100_BigDrop + HUBC_BigDrop,SecCement_BigDrop,3,0.015,0.0195,0.8529,9.1062,34,True,0.0327,1.0,15.8065,16
-KSE100_BigDrop + SecBanks_BigDrop,SecCement_BigDrop,3,0.015,0.0155,0.8519,9.0946,27,True,0.0286,1.0,15.8065,14
-KSE100_BigDrop + SecOilExp_BigDrop,SecCement_BigDrop,3,0.015,0.0189,0.8485,9.0586,33,True,0.0327,1.0,15.8065,16
-KSE100_BigDrop,SecCement_BigDrop,2,0.015,0.0337,0.8475,9.0477,59,True,0.0449,1.0,15.8065,22
-SecOilExp_BigDrop + SecTech_BigDrop,SecCement_BigDrop,3,0.015,0.0168,0.8333,8.8969,30,True,0.0286,1.0,15.8065,14
-KSE100_BigDrop + PPL_BigDrop,SecCement_BigDrop,3,0.015,0.0162,0.8,8.541,30,True,0.0408,1.0,15.8065,20
-SecBanks_BigDrop,SecCement_BigDrop,2,0.015,0.0155,0.7667,8.1851,30,True,0.0286,0.8235,13.0171,17
-LUCK_BigDrop,SecCement_BigDrop,2,0.0177,0.0371,0.7333,7.8293,75,True,0.0367,0.75,11.8548,24
-SYS_BigDrop + SecTech_BigDrop,SecCement_BigDrop,3,0.0177,0.0236,0.7,7.4734,50,True,0.0245,1.0,15.8065,12
-LUCK_BigDrop + SecTech_BigDrop,KSE100_BigDrop,3,0.015,0.0168,0.6579,16.5477,38,False,0.0286,0.875,19.4886,16
-TRG_BigDrop + SecCement_BigDrop,KSE100_BigDrop,3,0.015,0.0175,0.6341,15.9504,41,False,0.0224,1.0,22.2727,11
-SecOilExp_BigDrop + OGDC_BigDrop,KSE100_BigDrop,3,0.015,0.0168,0.625,15.7203,40,False,0.0265,0.9286,20.6818,14
-PPL_BigDrop + SecTech_BigDrop,KSE100_BigDrop,3,0.015,0.0162,0.6154,15.4785,39,False,0.0347,0.8947,19.9282,19
-LUCK_BigDrop + SecCement_BigDrop,KSE100_BigDrop,3,0.015,0.0216,0.5818,14.6342,55,False,0.0327,0.8889,19.798,18
-SecOilExp_BigDrop,KSE100_BigDrop,2,0.015,0.0222,0.5789,14.562,57,False,0.0327,0.8,17.8182,20
-SecOilExp_BigDrop + PPL_BigDrop,KSE100_BigDrop,3,0.015,0.0155,0.5476,13.774,42,False,0.0327,0.9412,20.9626,17
-SecTech_BigDrop + SecCement_BigDrop,KSE100_BigDrop,3,0.015,0.0256,0.5429,13.6542,70,False,0.0388,0.9048,20.1515,21
-SYS_BigDrop + SecCement_BigDrop,KSE100_BigDrop,3,0.015,0.0155,0.5349,13.4537,43,False,0.0245,0.9231,20.5594,13
-Regime_Panic + SecCement_BigDrop,KSE100_BigDrop,3,0.015,0.0155,0.4894,12.3087,47,False,0.0347,0.7727,17.2107,22
-SYS_BigDrop + SecTech_BigDrop,KSE100_BigDrop,3,0.015,0.0162,0.48,12.0732,50,False,0.0224,0.9167,20.4167,12
-TRG_BigDrop + SecTech_BigDrop,KSE100_BigDrop,3,0.015,0.0182,0.4737,11.9144,57,False,0.0224,0.6875,15.3125,16
-HUBC_BigDrop,KSE100_BigDrop,2,0.015,0.0229,0.4533,11.4025,75,False,0.0327,0.6154,13.7063,26
-LUCK_BigDrop,KSE100_BigDrop,2,0.015,0.0222,0.44,11.0671,75,False,0.0327,0.6667,14.8485,24
-PPL_BigDrop,KSE100_BigDrop,2,0.015,0.0202,0.4,10.061,75,False,0.0408,0.6452,14.3695,31
-FFC_BigDrop,KSE100_BigDrop,2,0.015,0.0195,0.3867,9.7256,75,False,0.0245,0.5,11.1364,24
-OGDC_BigDrop,KSE100_BigDrop,2,0.015,0.0189,0.3733,9.3903,75,False,0.0286,0.56,12.4727,25
-TRG_BigDrop,KSE100_BigDrop,2,0.015,0.0189,0.3733,9.3903,75,False,0.0224,0.5238,11.6667,21
-SecTech_BigDrop,KSE100_BigDrop,2,0.015,0.0296,0.3729,9.3789,118,False,0.0388,0.4872,10.8508,39
-SecCement_BigDrop,KSE100_BigDrop,2,0.015,0.0337,0.3597,9.0477,139,False,0.0449,0.7097,15.8065,31
-HBL_BigDrop,KSE100_BigDrop,2,0.015,0.0175,0.3467,8.7195,75,False,0.0265,0.5909,13.1612,22
-SYS_BigDrop,KSE100_BigDrop,2,0.015,0.0175,0.3467,8.7195,75,False,0.0245,0.6,13.3636,20
-UBL_BigDrop,KSE100_BigDrop,2,0.015,0.0162,0.32,8.0488,75,False,0.0245,0.4138,9.2163,29
-SecOilExp_BigDrop,T_Next5d_BigDrop,2,0.015,0.0162,0.4211,2.5195,57,False,0.0143,0.35,1.927,20
-FFC_BigDrop,T_Next5d_BigDrop,2,0.0177,0.0195,0.3867,2.3138,75,False,0.0184,0.375,2.0646,24
-HUBC_BigDrop,T_Next5d_BigDrop,2,0.0177,0.0182,0.36,2.1542,75,False,0.0224,0.4231,2.3293,26
+rule_group,antecedent,consequent,k,min_mis,support,confidence,lift,train_cases,lab7_strict_70,test_support,test_confidence,test_lift,test_cases
+These often fall together,SecBanks_BigDrop + SecCement_BigDrop,KSE100_BigDrop,3,0.015,0.0155,1.0,25.1525,23,True,0.0286,1.0,22.2727,14
+These often fall together,SecBanks_BigDrop + SecTech_BigDrop,KSE100_BigDrop,3,0.015,0.0155,1.0,25.1525,23,True,0.0224,0.8462,18.8462,13
+These often fall together,SecOilExp_BigDrop + FFC_BigDrop,KSE100_BigDrop,3,0.015,0.0155,0.9583,24.1045,24,True,0.0184,1.0,22.2727,9
+These often fall together,KSE100_BigDrop + OGDC_BigDrop,SecOilExp_BigDrop,3,0.015,0.0168,0.8929,23.2456,28,True,0.0265,0.9286,22.75,14
+These often fall together,SecBanks_BigDrop,KSE100_BigDrop,2,0.015,0.0182,0.9,22.6373,30,True,0.0286,0.8235,18.3422,17
+These often fall together,FFC_BigDrop + HUBC_BigDrop,KSE100_BigDrop,3,0.015,0.0155,0.8846,22.2503,26,True,0.0184,0.9,20.0455,10
+These often fall together,HUBC_BigDrop + SecCement_BigDrop,KSE100_BigDrop,3,0.015,0.0195,0.8788,22.1037,33,True,0.0327,0.9412,20.9626,17
+These often fall together,HUBC_BigDrop + SecTech_BigDrop,KSE100_BigDrop,3,0.015,0.0182,0.871,21.9071,31,True,0.0286,0.9333,20.7879,15
+These often fall together,SecOilExp_BigDrop + HUBC_BigDrop,KSE100_BigDrop,3,0.015,0.0155,0.8519,21.4262,27,True,0.0265,0.9286,20.6818,14
+These often fall together,SecOilExp_BigDrop + SecCement_BigDrop,KSE100_BigDrop,3,0.015,0.0189,0.8235,20.7139,34,True,0.0327,1.0,22.2727,16
+These often fall together,OGDC_BigDrop + SecCement_BigDrop,SecOilExp_BigDrop,3,0.015,0.0155,0.7931,20.6485,29,True,0.0265,0.8667,21.2333,15
+These often fall together,FFC_BigDrop + SecCement_BigDrop,KSE100_BigDrop,3,0.015,0.0175,0.8125,20.4364,32,True,0.0245,0.9231,20.5594,13
+These often fall together,KSE100_BigDrop + PPL_BigDrop,SecOilExp_BigDrop,3,0.015,0.0162,0.7742,20.1562,31,True,0.0327,0.8,19.6,20
+These often fall together,KSE100_BigDrop + FFC_BigDrop,SecOilExp_BigDrop,3,0.015,0.0155,0.7667,19.9602,30,True,0.0184,0.75,18.375,12
+These often fall together,OGDC_BigDrop + PPL_BigDrop,SecOilExp_BigDrop,3,0.015,0.0236,0.7609,19.8093,46,True,0.0286,0.7778,19.0556,18
+These often fall together,HUBC_BigDrop + PPL_BigDrop,KSE100_BigDrop,3,0.015,0.0162,0.7742,19.4729,31,True,0.0306,0.8824,19.6524,17
+These often fall together,PPL_BigDrop + SecCement_BigDrop,KSE100_BigDrop,3,0.015,0.0162,0.7742,19.4729,31,True,0.0408,0.9524,21.2121,21
+These often fall together,SecOilExp_BigDrop + SecTech_BigDrop,KSE100_BigDrop,3,0.015,0.0155,0.7667,19.2836,30,True,0.0286,1.0,22.2727,14
+These often fall together,PPL_BigDrop + Regime_Panic,SecOilExp_BigDrop,3,0.015,0.0155,0.7187,18.7127,32,True,0.0245,0.6,14.7,20
+These often fall together,HBL_BigDrop + SecCement_BigDrop,KSE100_BigDrop,3,0.015,0.0155,0.7419,18.6616,31,True,0.0265,0.9286,20.6818,14
+These often fall together,SecOilExp_BigDrop + OGDC_BigDrop,PPL_BigDrop,3,0.015,0.0236,0.875,17.3133,40,True,0.0286,1.0,15.8065,14
+These often fall together,SecOilExp_BigDrop + PPL_BigDrop,OGDC_BigDrop,3,0.015,0.0236,0.8537,16.8911,41,True,0.0286,0.8235,17.5448,17
+These often fall together,KSE100_BigDrop + OGDC_BigDrop,PPL_BigDrop,3,0.015,0.0155,0.8214,16.2533,28,True,0.0265,0.9286,14.6774,14
+These often fall together,SecOilExp_BigDrop + Regime_Panic,PPL_BigDrop,3,0.015,0.0155,0.7931,15.6929,29,True,0.0245,0.9231,14.5906,13
+These often fall together,KSE100_BigDrop + PPL_BigDrop,HUBC_BigDrop,3,0.015,0.0162,0.7742,15.3187,31,True,0.0306,0.75,14.1346,20
+These often fall together,KSE100_BigDrop + FFC_BigDrop,HUBC_BigDrop,3,0.015,0.0155,0.7667,15.1698,30,True,0.0184,0.75,14.1346,12
+These often fall together,KSE100_BigDrop + SecOilExp_BigDrop,OGDC_BigDrop,3,0.015,0.0168,0.7576,14.9899,33,True,0.0265,0.8125,17.3098,16
+These often fall together,KSE100_BigDrop + PPL_BigDrop,OGDC_BigDrop,3,0.015,0.0155,0.7419,14.6804,31,True,0.0265,0.65,13.8478,20
+These often fall together,KSE100_BigDrop + SecOilExp_BigDrop,PPL_BigDrop,3,0.015,0.0162,0.7273,14.3903,33,True,0.0327,1.0,15.8065,16
+These often fall together,SecOilExp_BigDrop,PPL_BigDrop,2,0.015,0.0276,0.7193,14.2325,57,True,0.0347,0.85,13.4355,20
+These often fall together,KSE100_BigDrop + HUBC_BigDrop,PPL_BigDrop,3,0.015,0.0162,0.7059,13.9671,34,True,0.0306,0.9375,14.8185,16
+These often fall together,SecOilExp_BigDrop,OGDC_BigDrop,2,0.015,0.027,0.7018,13.8854,57,True,0.0286,0.7,14.913,20
+These often fall together,SYS_BigDrop + TRG_BigDrop,SecTech_BigDrop,3,0.0177,0.0216,0.9697,12.1952,33,True,0.0163,1.0,12.5641,8
+These often fall together,KSE100_BigDrop + TRG_BigDrop,SecTech_BigDrop,3,0.015,0.0182,0.9643,12.1271,28,True,0.0224,1.0,12.5641,11
+These often fall together,TRG_BigDrop + SecCement_BigDrop,SecTech_BigDrop,3,0.0177,0.0249,0.9024,11.3493,41,True,0.0224,1.0,12.5641,11
+These often fall together,KSE100_BigDrop + SYS_BigDrop,SecTech_BigDrop,3,0.015,0.0162,0.8889,11.1789,27,True,0.0224,0.9167,11.5171,12
+These often fall together,KSE100_BigDrop + SecBanks_BigDrop,SecTech_BigDrop,3,0.015,0.0155,0.8519,10.7131,27,True,0.0224,0.7857,9.8718,14
+These often fall together,HUBC_BigDrop + SecCement_BigDrop,SecTech_BigDrop,3,0.0177,0.0189,0.8485,10.6708,33,True,0.0286,0.8235,10.3469,17
+These often fall together,SYS_BigDrop + SecCement_BigDrop,SecTech_BigDrop,3,0.0177,0.0229,0.8293,10.4291,41,True,0.0245,0.9231,11.5976,13
+These often fall together,LUCK_BigDrop + SecTech_BigDrop,SecCement_BigDrop,3,0.0177,0.0243,0.973,10.3877,37,True,0.0306,1.0,15.8065,15
+These often fall together,KSE100_BigDrop + LUCK_BigDrop,SecCement_BigDrop,3,0.015,0.0222,0.9706,10.3623,34,True,0.0327,1.0,15.8065,16
+These often fall together,KSE100_BigDrop + HUBC_BigDrop,SecTech_BigDrop,3,0.015,0.0182,0.7941,9.987,34,True,0.0286,0.875,10.9936,16
+These often fall together,KSE100_BigDrop + TRG_BigDrop,SecCement_BigDrop,3,0.015,0.0175,0.9286,9.9137,28,True,0.0224,1.0,15.8065,11
+These often fall together,KSE100_BigDrop + PPL_BigDrop,SecTech_BigDrop,3,0.015,0.0162,0.7742,9.7365,31,True,0.0347,0.85,10.6795,20
+These often fall together,HUBC_BigDrop + SecTech_BigDrop,SecCement_BigDrop,3,0.0177,0.0189,0.9032,9.6431,31,True,0.0286,0.9333,14.7527,15
+These often fall together,SecBanks_BigDrop,SecTech_BigDrop,2,0.015,0.0155,0.7667,9.6418,30,True,0.0265,0.7647,9.6078,17
+These often fall together,TRG_BigDrop,SecTech_BigDrop,2,0.0177,0.0384,0.76,9.558,75,True,0.0306,0.75,9.4231,20
+These often fall together,KSE100_BigDrop + SecCement_BigDrop,SecTech_BigDrop,3,0.015,0.0256,0.76,9.558,50,True,0.0388,0.8636,10.8508,22
+These often fall together,KSE100_BigDrop + Regime_Panic,SecCement_BigDrop,3,0.015,0.0155,0.8846,9.4444,26,True,0.0347,1.0,15.8065,17
+These often fall together,KSE100_BigDrop,SecTech_BigDrop,2,0.015,0.0296,0.7458,9.3789,59,True,0.0388,0.8636,10.8508,22
+These often fall together,KSE100_BigDrop + FFC_BigDrop,SecCement_BigDrop,3,0.015,0.0175,0.8667,9.2528,30,True,0.0245,1.0,15.8065,12
+These often fall together,KSE100_BigDrop + LUCK_BigDrop,SecTech_BigDrop,3,0.015,0.0168,0.7353,9.2473,34,True,0.0286,0.875,10.9936,16
+These often fall together,SecOilExp_BigDrop + SecCement_BigDrop,SecTech_BigDrop,3,0.015,0.0168,0.7353,9.2473,34,True,0.0286,0.875,10.9936,16
+These often fall together,KSE100_BigDrop + SecTech_BigDrop,SecCement_BigDrop,3,0.015,0.0256,0.8636,9.2204,44,True,0.0388,1.0,15.8065,19
+These often fall together,KSE100_BigDrop + HUBC_BigDrop,SecCement_BigDrop,3,0.015,0.0195,0.8529,9.1062,34,True,0.0327,1.0,15.8065,16
+These often fall together,KSE100_BigDrop + HBL_BigDrop,SecCement_BigDrop,3,0.015,0.0155,0.8519,9.0946,27,True,0.0265,1.0,15.8065,13
+These often fall together,KSE100_BigDrop + SYS_BigDrop,SecCement_BigDrop,3,0.015,0.0155,0.8519,9.0946,27,True,0.0245,1.0,15.8065,12
+These often fall together,KSE100_BigDrop + SecBanks_BigDrop,SecCement_BigDrop,3,0.015,0.0155,0.8519,9.0946,27,True,0.0286,1.0,15.8065,14
+These often fall together,KSE100_BigDrop + SecOilExp_BigDrop,SecCement_BigDrop,3,0.015,0.0189,0.8485,9.0586,33,True,0.0327,1.0,15.8065,16
+These often fall together,KSE100_BigDrop,SecCement_BigDrop,2,0.015,0.0337,0.8475,9.0477,59,True,0.0449,1.0,15.8065,22
+These often fall together,SecOilExp_BigDrop + SecTech_BigDrop,SecCement_BigDrop,3,0.015,0.0168,0.8333,8.8969,30,True,0.0286,1.0,15.8065,14
+These often fall together,KSE100_BigDrop + PPL_BigDrop,SecCement_BigDrop,3,0.015,0.0162,0.7742,8.2655,31,True,0.0408,1.0,15.8065,20
+These often fall together,SecBanks_BigDrop,SecCement_BigDrop,2,0.015,0.0155,0.7667,8.1851,30,True,0.0286,0.8235,13.0171,17
+These often fall together,LUCK_BigDrop,SecCement_BigDrop,2,0.0177,0.0371,0.7333,7.8293,75,True,0.0367,0.8182,12.9326,22
+These often fall together,LUCK_BigDrop + SecTech_BigDrop,KSE100_BigDrop,3,0.015,0.0168,0.6757,16.995,37,False,0.0286,0.9333,20.7879,15
+These often fall together,TRG_BigDrop + SecCement_BigDrop,KSE100_BigDrop,3,0.015,0.0175,0.6341,15.9504,41,False,0.0224,1.0,22.2727,11
+These often fall together,SecOilExp_BigDrop + OGDC_BigDrop,KSE100_BigDrop,3,0.015,0.0168,0.625,15.7203,40,False,0.0265,0.9286,20.6818,14
+These often fall together,PPL_BigDrop + SecTech_BigDrop,KSE100_BigDrop,3,0.015,0.0162,0.6154,15.4785,39,False,0.0347,0.8947,19.9282,19
+These often fall together,LUCK_BigDrop + SecCement_BigDrop,KSE100_BigDrop,3,0.015,0.0222,0.6,15.0915,55,False,0.0327,0.8889,19.798,18
+These often fall together,SecOilExp_BigDrop + PPL_BigDrop,KSE100_BigDrop,3,0.015,0.0162,0.5854,14.7234,41,False,0.0327,0.9412,20.9626,17
+These often fall together,SecOilExp_BigDrop,KSE100_BigDrop,2,0.015,0.0222,0.5789,14.562,57,False,0.0327,0.8,17.8182,20
+These often fall together,SYS_BigDrop + SecCement_BigDrop,KSE100_BigDrop,3,0.015,0.0155,0.561,14.11,41,False,0.0245,0.9231,20.5594,13
+These often fall together,SecTech_BigDrop + SecCement_BigDrop,KSE100_BigDrop,3,0.015,0.0256,0.5429,13.6542,70,False,0.0388,0.9048,20.1515,21
+These often fall together,OGDC_BigDrop + PPL_BigDrop,KSE100_BigDrop,3,0.015,0.0155,0.5,12.5763,46,False,0.0265,0.7222,16.0859,18
+These often fall together,Regime_Panic + SecCement_BigDrop,KSE100_BigDrop,3,0.015,0.0155,0.4894,12.3087,47,False,0.0347,0.7727,17.2107,22
+These often fall together,SYS_BigDrop + SecTech_BigDrop,KSE100_BigDrop,3,0.015,0.0162,0.48,12.0732,50,False,0.0224,0.9167,20.4167,12
+These often fall together,TRG_BigDrop + SecTech_BigDrop,KSE100_BigDrop,3,0.015,0.0182,0.4737,11.9144,57,False,0.0224,0.7333,16.3333,15
+These often fall together,HUBC_BigDrop,KSE100_BigDrop,2,0.015,0.0229,0.4533,11.4025,75,False,0.0327,0.6154,13.7063,26
+These often fall together,LUCK_BigDrop,KSE100_BigDrop,2,0.015,0.0229,0.4533,11.4025,75,False,0.0327,0.7273,16.1983,22
+These often fall together,PPL_BigDrop,KSE100_BigDrop,2,0.015,0.0209,0.4133,10.3964,75,False,0.0408,0.6452,14.3695,31
+These often fall together,FFC_BigDrop,KSE100_BigDrop,2,0.015,0.0202,0.4,10.061,75,False,0.0245,0.5455,12.1488,22
+These often fall together,OGDC_BigDrop,KSE100_BigDrop,2,0.015,0.0189,0.3733,9.3903,75,False,0.0286,0.6087,13.5573,23
+These often fall together,TRG_BigDrop,KSE100_BigDrop,2,0.015,0.0189,0.3733,9.3903,75,False,0.0224,0.55,12.25,20
+These often fall together,SecTech_BigDrop,KSE100_BigDrop,2,0.015,0.0296,0.3729,9.3789,118,False,0.0388,0.4872,10.8508,39
+These often fall together,HBL_BigDrop,KSE100_BigDrop,2,0.015,0.0182,0.36,9.0549,75,False,0.0265,0.619,13.7879,21
+These often fall together,SYS_BigDrop,KSE100_BigDrop,2,0.015,0.0182,0.36,9.0549,75,False,0.0245,0.6316,14.067,19
+These often fall together,SecCement_BigDrop,KSE100_BigDrop,2,0.015,0.0337,0.3597,9.0477,139,False,0.0449,0.7097,15.8065,31
+These often fall together,UBL_BigDrop,KSE100_BigDrop,2,0.015,0.0168,0.3333,8.3842,75,False,0.0245,0.4615,10.2797,26
+Warning signs,SecOilExp_BigDrop,T_Next5d_BigDrop,2,0.015,0.0162,0.4211,2.5195,57,False,0.0143,0.35,1.927,20
+Warning signs,FFC_BigDrop,T_Next5d_BigDrop,2,0.0177,0.0195,0.3867,2.3138,75,False,0.0163,0.3636,2.002,22
+Warning signs,HUBC_BigDrop,T_Next5d_BigDrop,2,0.0177,0.0182,0.36,2.1542,75,False,0.0224,0.4231,2.3293,26

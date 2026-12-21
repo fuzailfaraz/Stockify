@@ -3,11 +3,11 @@ Cement,Cement,KSE100_BigDrop,14
 Tech,Tech,KSE100_BigDrop,8
 Cement,Tech,KSE100_BigDrop,5
 Power,Cement,KSE100_BigDrop,4
-Bank,Bank,KSE100_BigDrop,4
 Tech,Cement,KSE100_BigDrop,3
+Bank,Bank,KSE100_BigDrop,3
 Fertilizer,Cement,KSE100_BigDrop,2
+Power,Oil&Gas,KSE100_BigDrop,2
 Power,Tech,KSE100_BigDrop,2
 Bank,Cement,KSE100_BigDrop,2
+Oil&Gas,Tech,KSE100_BigDrop,2
 Bank,Power,KSE100_BigDrop,2
-Tech,Oil&Gas,KSE100_BigDrop,2
-Fertilizer,Tech,KSE100_BigDrop,2

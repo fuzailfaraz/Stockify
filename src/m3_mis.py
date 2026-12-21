@@ -163,6 +163,7 @@ def run_m3_mis() -> dict:
                     test_conf = test_ab / test_a if test_a > 0 else 0.0
                     test_lift = test_conf / test_c if test_c > 0 else 1.0
                     rules.append({
+                        "rule_group": "Warning signs" if con == "T_Next5d_BigDrop" else "These often fall together",
                         "antecedent": " + ".join(ant),
                         "consequent": con,
                         "k": k,

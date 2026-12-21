@@ -1,0 +1,18 @@
+symbol,ex_date,action_type,factor,cash_dividend,source,notes
+MARI,2024-09-16,bonus,9.0,,PSX raw price drop 3536.83->415.90 & Yahoo Finance alignment,800% bonus (9:1 split)
+LUCK,2025-04-28,split,5.0,,PSX raw price drop 1751.45->358.88 & Yahoo Finance alignment,5:1 stock split
+SYS,2025-06-02,split,5.0,,PSX raw price drop 544.10->103.40 & Yahoo Finance alignment,5:1 stock split
+SYS,2022-03-31,bonus,2.0,,PSX raw price drop 717.72->378.87 & Yahoo Finance alignment,100% bonus (2:1)
+SYS,2019-04-18,bonus,1.1,,PSX raw price drop 106.07->93.06 & Yahoo Finance alignment,10% bonus
+UBL,2025-06-23,split,2.0,,PSX raw price drop 524.19->261.81 & Yahoo Finance alignment,2:1 stock split
+COLG,2023-06-14,bonus,2.0,,PSX raw price drop 1988.54->1047.34 & Yahoo Finance alignment,100% bonus (2:1)
+COLG,2023-02-10,bonus,1.45,,PSX raw price drop 1999.98->1464.86 & Yahoo Finance alignment,45% bonus
+COLG,2020-09-21,bonus,1.15,,PSX raw price drop 3402.51->2970.00 & Yahoo Finance alignment,15% bonus
+COLG,2018-09-05,bonus,1.15,,PSX raw price drop 2893.00->2513.87 & Yahoo Finance alignment,15% bonus
+MEBL,2021-09-09,bonus,1.15,,PSX raw price drop 154.63->136.46 & Yahoo Finance alignment,15% bonus
+PPL,2018-10-12,bonus,1.15,,PSX raw price drop 210.01->177.50 & Yahoo Finance alignment,15% bonus
+PPL,2019-10-16,bonus,1.20,,PSX raw price drop 136.26->114.61 & Yahoo Finance alignment,20% bonus
+PSO,2018-10-05,bonus,1.20,,PSX raw price drop 309.60->244.06 & Yahoo Finance alignment,20% bonus
+PSO,2019-10-16,bonus,1.20,,PSX raw price drop 174.87->145.80 & Yahoo Finance alignment,20% bonus
+HUBC,2022-10-11,dividend,,15.50,PSX raw price drop 79.03->64.18 (Stockify cleaning_log),Rs 15.50/share ex-dividend
+ENGROH,2023-05-05,dividend,,15.00,PSX raw price drop 116.78->102.21 (Stockify cleaning_log),Rs 15.00/share ex-dividend

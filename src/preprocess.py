@@ -23,100 +23,60 @@ from src.labeling import (
 
 
 def _fix_corporate_actions_and_glitches(df: pd.DataFrame) -> tuple[pd.DataFrame, list[str]]:
-    """Fix verified split/bonus feed glitches and unadjusted PSX ex-dividend jumps."""
+    """Apply verified split, bonus, and ex-dividend adjustments from data/corporate_actions.csv."""
     out = df.copy()
-    psx_dir = RAW_DIR / "psx"
-    logs: list[str] = []
+    ca_path = RAW_DIR.parent / "corporate_actions.csv"
+    logs: list[str] = [
+        "Loaded official PSX traded OHLCV from `data/raw/psx/*.csv` (eliminating Yahoo stale/holiday-lagged prices)."
+    ]
+    if not ca_path.exists():
+        logs.append("No `data/corporate_actions.csv` found; no adjustments applied.")
+        return out, logs
 
-    def _load_psx(sym: str) -> pd.DataFrame:
-        p = pd.read_csv(psx_dir / f"{sym}.csv", parse_dates=["date"])
-        return p.set_index("date")
+    ca_df = pd.read_csv(ca_path, parse_dates=["ex_date"]).sort_values(["symbol", "ex_date"])
+    for _, row in ca_df.iterrows():
+        sym = str(row["symbol"]).strip()
+        ex_date = row["ex_date"]
+        atype = str(row["action_type"]).strip().lower()
+        mask = (out["symbol"] == sym) & (out["date"] < ex_date)
 
-    # 1. MARI: 800% bonus (9:1 split) on 2024-09-16; Yahoo missed dividing dates < 2024-09-05 by 9
-    mask_mari = (out["symbol"] == "MARI") & (out["date"] < pd.Timestamp("2024-09-05"))
-    for col in ("open", "high", "low", "close", "adj_close"):
-        out.loc[mask_mari, col] = out.loc[mask_mari, col] / 9.0
-    logs.append(f"MARI: Divided {int(mask_mari.sum())} pre-2024-09-05 rows by 9.0 (800% bonus/9:1 split alignment).")
+        if atype in ("split", "bonus") and pd.notna(row["factor"]):
+            factor = float(row["factor"])
+            for col in ("open", "high", "low", "close", "adj_close"):
+                out.loc[mask, col] = out.loc[mask, col] / factor
+            logs.append(f"{sym}: Divided {int(mask.sum())} pre-{ex_date.date()} rows by {factor:g} ({row['notes']}).")
+        elif atype == "dividend" and pd.notna(row["cash_dividend"]):
+            div = float(row["cash_dividend"])
+            pre_rows = out.loc[mask, "close"].dropna()
+            if len(pre_rows):
+                prev_close = float(pre_rows.iloc[-1])
+                adj_factor = max(0.01, (prev_close - div) / prev_close)
+                out.loc[mask, "adj_close"] = out.loc[mask, "adj_close"] * adj_factor
+                logs.append(
+                    f"{sym}: Adjusted pre-{ex_date.date()} adj_close by {adj_factor:.5f} "
+                    f"(prev close {prev_close:.2f}, {row['notes']})."
+                )
 
-    # 2. LUCK: 5:1 stock split effective 2025-04-28; Yahoo feed had 5x glitches starting 2025-02-26
-    psx_luck = _load_psx("LUCK")
-    luck_mask = out["symbol"] == "LUCK"
-    # Divide ALL pre-glitch rows (< 2025-02-26) uniformly by 5.0
-    pre_luck = luck_mask & (out["date"] < pd.Timestamp("2025-02-26"))
-    for col in ("open", "high", "low", "close", "adj_close"):
-        out.loc[pre_luck, col] = out.loc[pre_luck, col] / 5.0
-    # Replace 2025-02-26 .. 2025-04-28 glitch window with official PSX OHLCV (scaled 1/5 before 2025-04-28)
-    for idx, row in out.loc[luck_mask & (out["date"] >= pd.Timestamp("2025-02-26")) & (out["date"] <= pd.Timestamp("2025-04-28"))].iterrows():
-        d = row["date"]
-        if d in psx_luck.index:
-            scale = 0.2 if d < pd.Timestamp("2025-04-28") else 1.0
-            ratio = float(row["adj_close"] / max(row["close"], 1e-9))
-            for c in ("open", "high", "low", "close"):
-                out.at[idx, c] = float(psx_luck.at[d, c]) * scale
-            out.at[idx, "adj_close"] = float(psx_luck.at[d, "close"]) * scale * ratio
-            out.at[idx, "volume"] = float(psx_luck.at[d, "volume"])
-    logs.append("LUCK: Scaled all pre-2025-02-26 rows uniformly by 1/5 and replaced Feb-Apr 2025 Yahoo split-glitch window with split-adjusted PSX OHLCV (5:1 split on 2025-04-28).")
-
-    # 3. SYS: 5:1 stock split effective 2025-06-02; Yahoo feed glitched starting 2025-04-09
-    psx_sys = _load_psx("SYS")
-    sys_mask = out["symbol"] == "SYS"
-    pre_sys = sys_mask & (out["date"] < pd.Timestamp("2025-04-09"))
-    for col in ("open", "high", "low", "close", "adj_close"):
-        out.loc[pre_sys, col] = out.loc[pre_sys, col] / 5.0
-    for idx, row in out.loc[sys_mask & (out["date"] >= pd.Timestamp("2025-04-09")) & (out["date"] <= pd.Timestamp("2025-06-03"))].iterrows():
-        d = row["date"]
-        if d in psx_sys.index:
-            scale = 0.2 if d < pd.Timestamp("2025-06-02") else 1.0
-            ratio = float(row["adj_close"] / max(row["close"], 1e-9))
-            for c in ("open", "high", "low", "close"):
-                out.at[idx, c] = float(psx_sys.at[d, c]) * scale
-            out.at[idx, "adj_close"] = float(psx_sys.at[d, "close"]) * scale * ratio
-            out.at[idx, "volume"] = float(psx_sys.at[d, "volume"])
-    logs.append("SYS: Scaled all pre-2025-04-09 rows uniformly by 1/5 and replaced Apr-Jun 2025 Yahoo split-glitch window with split-adjusted PSX OHLCV (5:1 split on 2025-06-02).")
-
-    # 4. UBL: 2:1 stock split effective 2025-06-23; Yahoo feed oscillated 2x starting 2025-04-28
-    psx_ubl = _load_psx("UBL")
-    ubl_mask = out["symbol"] == "UBL"
-    pre_ubl = ubl_mask & (out["date"] < pd.Timestamp("2025-04-28"))
-    for col in ("open", "high", "low", "close", "adj_close"):
-        out.loc[pre_ubl, col] = out.loc[pre_ubl, col] / 2.0
-    for idx, row in out.loc[ubl_mask & (out["date"] >= pd.Timestamp("2025-04-28")) & (out["date"] <= pd.Timestamp("2025-06-25"))].iterrows():
-        d = row["date"]
-        if d in psx_ubl.index:
-            scale = 0.5 if d < pd.Timestamp("2025-06-23") else 1.0
-            ratio = float(row["adj_close"] / max(row["close"], 1e-9))
-            for c in ("open", "high", "low", "close"):
-                out.at[idx, c] = float(psx_ubl.at[d, c]) * scale
-            out.at[idx, "adj_close"] = float(psx_ubl.at[d, "close"]) * scale * ratio
-            out.at[idx, "volume"] = float(psx_ubl.at[d, "volume"])
-    logs.append("UBL: Scaled all pre-2025-04-28 rows uniformly by 1/2 and replaced Apr-Jun 2025 Yahoo split-glitch window with split-adjusted PSX OHLCV (2:1 split on 2025-06-23).")
-
-    # 5. HUBC (PSX-only): Rs 15.50/share ex-dividend on 2022-10-11 (raw drop 79.03 -> 64.18)
-    hubc_div_mask = (out["symbol"] == "HUBC") & (out["date"] < pd.Timestamp("2022-10-11"))
-    hubc_factor = (79.03 - 15.50) / 79.03
-    out.loc[hubc_div_mask, "adj_close"] = out.loc[hubc_div_mask, "adj_close"] * hubc_factor
-    logs.append(f"HUBC: Adjusted pre-2022-10-11 adj_close by {hubc_factor:.5f} for Rs 15.50/sh ex-dividend.")
-
-    # 6. ENGROH (PSX-only): Rs 15.00/share ex-dividend on 2023-05-05 (raw drop 116.78 -> 102.21)
-    eng_div_mask = (out["symbol"] == "ENGROH") & (out["date"] < pd.Timestamp("2023-05-05"))
-    eng_factor = (116.78 - 15.00) / 116.78
-    out.loc[eng_div_mask, "adj_close"] = out.loc[eng_div_mask, "adj_close"] * eng_factor
-    logs.append(f"ENGROH: Adjusted pre-2023-05-05 adj_close by {eng_factor:.5f} for Rs 15.00/sh ex-dividend.")
-
-    # 7. Sync Yahoo holiday-lagged rows (where Yahoo volume==0 on an active PSX day, e.g. Jan 1)
-    synced = 0
+    # Apply Yahoo Finance total-return (dividend) factor consistently to adj_close where available
+    div_syms = 0
     for sym in TICKER_SECTORS:
-        psx_p = psx_dir / f"{sym}.csv"
-        if not psx_p.exists():
+        yf = RAW_DIR / f"{sym}.csv"
+        if not yf.exists():
             continue
-        psx_df = _load_psx(sym)
-        sym_mask = (out["symbol"] == sym) & (out["volume"].fillna(0) == 0)
-        for idx, row in out.loc[sym_mask].iterrows():
-            d = row["date"]
-            if d in psx_df.index and float(psx_df.at[d, "volume"]) > 0:
-                out.at[idx, "volume"] = float(psx_df.at[d, "volume"])
-                synced += 1
-    logs.append(f"Synced {synced} active PSX trading volumes where Yahoo reported volume=0 on local holiday overlaps.")
+        ydf = pd.read_csv(yf, parse_dates=["date"]).sort_values("date").drop_duplicates("date")
+        ydf.columns = [str(c).strip().lower().replace(" ", "_") for c in ydf.columns]
+        if "adj_close" not in ydf.columns or "close" not in ydf.columns:
+            continue
+        ydf["y_ratio"] = (ydf["adj_close"] / ydf["close"].replace(0, np.nan)).ffill().bfill()
+        last_ratio = float(ydf["y_ratio"].dropna().iloc[-1]) if ydf["y_ratio"].notna().any() else 1.0
+        if last_ratio > 0:
+            ydf["div_factor"] = ydf["y_ratio"] / last_ratio
+            ratio_map = ydf.set_index("date")["div_factor"]
+            sym_mask = out["symbol"] == sym
+            factors = out.loc[sym_mask, "date"].map(ratio_map).ffill().bfill().fillna(1.0)
+            out.loc[sym_mask, "adj_close"] = out.loc[sym_mask, "close"] * factors
+            div_syms += 1
+    logs.append(f"Applied consistent dividend-adjusted total-return factors to `adj_close` for {div_syms} symbols.")
 
     return out, logs
 
