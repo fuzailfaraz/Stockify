@@ -63,10 +63,24 @@ def export_all() -> None:
     m4_3g = pd.read_csv(PROCESSED_DIR / "m4_3grams_ending_bigdrop.csv").head(12)
     m4_sec_seq = pd.read_csv(PROCESSED_DIR / "m4_sector_crash_sequences.csv").head(10)
 
-    # 3. Classification, Forecast, Anomaly, KNN
+    # 3. Classification, Forecast, Anomaly, KNN, Phase 2 Walk-Forward / Calibration / Corr / Track Record
     m5_cmp = pd.read_csv(PROCESSED_DIR / "m5_model_comparison.csv")
     m5_ig = pd.read_csv(PROCESSED_DIR / "m5_information_gain.csv")
     m5_rob = pd.read_csv(PROCESSED_DIR / "m5_robustness_windows.csv")
+    m5_wf_p = PROCESSED_DIR / "m5_walk_forward.csv"
+    m5_wf = pd.read_csv(m5_wf_p) if m5_wf_p.exists() else pd.DataFrame()
+    m5_cal_p = PROCESSED_DIR / "m5_calibration.csv"
+    m5_cal = pd.read_csv(m5_cal_p) if m5_cal_p.exists() else pd.DataFrame()
+    live_tr_p = PROCESSED_DIR / "live_track_record.csv"
+    live_tr = pd.read_csv(live_tr_p) if live_tr_p.exists() else pd.DataFrame()
+    corr_p = PROCESSED_DIR / "stock_corr_252d.csv"
+    corr_matrix = {}
+    if corr_p.exists():
+        cdf = pd.read_csv(corr_p, index_col=0)
+        corr_matrix = {
+            "symbols": list(cdf.columns),
+            "matrix": [[round(float(v), 3) if pd.notna(v) else 0.0 for v in row] for row in cdf.values],
+        }
     m6_fc = pd.read_csv(PROCESSED_DIR / "m6_forecast_kse100.csv")
     m6_fc_stk = pd.read_csv(PROCESSED_DIR / "m6_forecast_stocks.csv")
     m6_anom_eval = pd.read_csv(PROCESSED_DIR / "m6_anomaly_eval.csv")
@@ -188,6 +202,10 @@ def export_all() -> None:
         "m5_comparison": _clean_records(m5_cmp),
         "m5_info_gain": _clean_records(m5_ig[m5_ig["target"] == "up_next"].head(15)),
         "m5_robustness": _clean_records(m5_rob),
+        "m5_walk_forward": _clean_records(m5_wf),
+        "m5_calibration": _clean_records(m5_cal),
+        "live_track_record": _clean_records(live_tr),
+        "stock_corr_252d": corr_matrix,
         "m6_forecast": _clean_records(m6_fc),
         "m6_stock_forecasts": stock_forecasts,
         "m6_anomaly_eval": _clean_records(m6_anom_eval),

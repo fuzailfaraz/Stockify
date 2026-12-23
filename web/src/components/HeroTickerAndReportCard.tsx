@@ -24,6 +24,7 @@ import {
   market,
   recent,
 } from "@/lib/market";
+import { UI_TEXT } from "@/lib/i18n";
 import { usePlayback } from "./Playback";
 import { Sheet, Tabs } from "./Controls";
 import { MarketTerrain3D } from "./Visuals";
@@ -86,14 +87,17 @@ function Dial({
   label,
   tone,
   caption,
+  unavailable = false,
 }: {
   value: number;
   label: string;
   tone: string;
   caption: string;
+  unavailable?: boolean;
 }) {
   const { running } = usePlayback();
-  const turn = 244 * value - 122;
+  const displayVal = unavailable ? 0 : value;
+  const turn = 244 * displayVal - 122;
   const ease = [0.2, 0.8, 0.15, 1] as const;
   return (
     <div className={"dial " + tone}>
@@ -107,7 +111,7 @@ function Dial({
               x2="78"
               y1="5"
               y2={i % 4 === 0 ? 15 : 11}
-              stroke={i / 48 <= value ? "currentColor" : "#484a4f"}
+              stroke={!unavailable && i / 48 <= displayVal ? "currentColor" : "#484a4f"}
               strokeWidth="1.55"
               transform={"rotate(" + ((i * 244) / 48 - 122) + " 78 77)"}
             />
@@ -123,58 +127,81 @@ function Dial({
               strokeDasharray="244 360"
               fill="none"
             />
-            <motion.circle
-              className="dialSweep"
-              cx="78"
-              cy="77"
-              r="56"
-              pathLength="360"
-              stroke="currentColor"
-              strokeWidth="5"
-              strokeDasharray="244 360"
-              initial={false}
-              animate={{ strokeDashoffset: 244 * (1 - value) }}
-              transition={{ duration: running ? 0.9 : 0, ease }}
-              fill="none"
-            />
+            {!unavailable && (
+              <motion.circle
+                className="dialSweep"
+                cx="78"
+                cy="77"
+                r="56"
+                pathLength="360"
+                stroke="currentColor"
+                strokeWidth="5"
+                strokeDasharray="244 360"
+                initial={false}
+                animate={{ strokeDashoffset: 244 * (1 - displayVal) }}
+                transition={{ duration: running ? 0.9 : 0, ease }}
+                fill="none"
+              />
+            )}
           </g>
-          <g
-            className="needle"
-            style={{
-              transformOrigin: "78px 77px",
-              transform: "rotate(" + turn + "deg)",
-            }}
-          >
-            <path d="M78 16 L82 27 H74Z" fill="#fff6db" />
-          </g>
+          {!unavailable && (
+            <g
+              className="needle"
+              style={{
+                transformOrigin: "78px 77px",
+                transform: "rotate(" + turn + "deg)",
+              }}
+            >
+              <path d="M78 16 L82 27 H74Z" fill="#fff6db" />
+            </g>
+          )}
         </svg>
         <strong>
-          <NumberRoll n={value * 100} d={1} />
-          <small>%</small>
+          {unavailable ? (
+            "—"
+          ) : (
+            <>
+              <NumberRoll n={value * 100} d={1} />
+              <small>%</small>
+            </>
+          )}
         </strong>
-        <b>{caption}</b>
       </div>
+      <b className="dialCaption">{caption}</b>
     </div>
   );
 }
 
 export default function HeroTickerAndReportCard(props: Selection) {
-  const { card: c } = props;
-  const [lang, setLang] = useState("EN"),
+  const { card: c, lang = "EN", setLang } = props;
+  const [localLang, setLocalLang] = useState<"EN" | "UR">("EN"),
     [details, show] = useState(false);
-  const ur = lang !== "EN",
-    up = c.direction_prob_up >= 0.5,
+  const activeLang = setLang ? lang : localLang;
+  const ur = activeLang === "UR";
+  const t = UI_TEXT[activeLang];
+  const dirGated = c.direction_call === "No clear signal";
+  const crashGated = c.crash_watch_5d === "No reliable estimate";
+  const up = c.direction_prob_up >= 0.5,
     prob = up ? c.direction_prob_up : 1 - c.direction_prob_up;
   const [adv, dec] = c.sector_breadth.match(/\d+/g) ?? [];
   const Arrow =
     c.ret_pct > 0 ? ArrowUpRight : c.ret_pct < 0 ? ArrowDownRight : ArrowRight;
+  const riskShort = c.color_label.split(" /")[0];
   return (
     <section id="overview">
       <MarketTerrain3D {...props} />
       <article id="report-card">
         <div className="heading">
-          <h2>Report card</h2>
-          <Tabs items={["EN", "Roman Urdu"]} current={lang} change={setLang} />
+          <h2>{t.reportCard}</h2>
+          <Tabs
+            items={["EN", "Roman Urdu"]}
+            current={ur ? "Roman Urdu" : "EN"}
+            change={(v) => {
+              const next = v === "Roman Urdu" ? "UR" : "EN";
+              if (setLang) setLang(next);
+              else setLocalLang(next);
+            }}
+          />
         </div>
         <div className="quote">
           <MiniTrace symbol={c.symbol} />
@@ -183,7 +210,7 @@ export default function HeroTickerAndReportCard(props: Selection) {
             <h1 title={names[c.symbol]}>{c.symbol}</h1>
             <span className={"risk " + c.color}>
               <i className="dot" />
-              {c.color_label.split(" /")[0]}
+              {t.risks[riskShort] ?? riskShort}
             </span>
           </div>
           <div className="quoteLine">
@@ -197,25 +224,28 @@ export default function HeroTickerAndReportCard(props: Selection) {
         <div className="gauges">
           <Dial
             value={prob}
-            tone={up ? "pos" : "neg"}
-            label="Next-day direction"
-            caption={up ? "↑ Up" : "↓ Down"}
+            tone={dirGated ? "YELLOW" : up ? "pos" : "neg"}
+            label={t.nextDayDir}
+            caption={dirGated ? t.noClearSignal : up ? t.directionUp : t.directionDown}
+            unavailable={dirGated}
           />
           <Dial
             value={c.crash_prob_5d}
-            tone={c.crash_prob_5d > 0.5 ? "neg" : "YELLOW"}
-            label="5-day crash watch"
-            caption={c.crash_watch_5d}
+            tone={crashGated ? "YELLOW" : c.crash_prob_5d > 0.5 ? "neg" : "YELLOW"}
+            label={t.crashWatch5d}
+            caption={crashGated ? t.noReliableEstimate : c.crash_watch_5d}
+            unavailable={crashGated}
           />
         </div>
         <div className="facts" key={c.symbol}>
           <div>
             <Activity />
-            Market mood<b>{c.mood_today}</b>
+            {t.marketMood}
+            <b>{t.moods[c.mood_today] ?? c.mood_today}</b>
           </div>
           <div>
             <ChartNoAxesColumn />
-            Sector breadth
+            {t.sectorBreadth}
             <b>
               <span className="pos">{adv} ↑</span>　
               <span className="neg">{dec} ↓</span>
@@ -223,16 +253,16 @@ export default function HeroTickerAndReportCard(props: Selection) {
           </div>
           <div>
             <ShieldCheck />
-            Model trust
+            {t.modelTrust}
             <b>
-              {c.trust_tier} · {pct(c.trust_hit_rate ?? 0)} hit
+              {t.tiers[c.trust_tier] ?? c.trust_tier} · {pct(c.trust_hit_rate ?? 0)} {t.hitLabel}
             </b>
           </div>
         </div>
         <AnimatePresence mode="wait" initial={false}>
           <motion.p
             lang={ur ? "ur-Latn" : "en"}
-            key={lang + c.symbol}
+            key={activeLang + c.symbol}
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
@@ -249,13 +279,13 @@ export default function HeroTickerAndReportCard(props: Selection) {
           className="link flex gap-2 items-center"
           onClick={() => show(true)}
         >
-          {ur ? "Signal ki tafseel" : "Signal breakdown"}{" "}
+          {t.signalBreakdown}{" "}
           <ArrowRight size={15} />
         </button>
       </article>
       {details && (
         <Sheet
-          title={c.symbol + " · Signal breakdown"}
+          title={c.symbol + " · " + t.signalBreakdown}
           close={() => show(false)}
         >
           <h3>
@@ -265,16 +295,21 @@ export default function HeroTickerAndReportCard(props: Selection) {
             {ur ? c.roman_urdu : c.direction_call + "."} {c.why}
           </p>
           <p>{c.twin_days_summary}</p>
-          <h3>Model trust · {c.trust_tier}</h3>
+          <h3>{t.modelTrust} · {t.tiers[c.trust_tier] ?? c.trust_tier}</h3>
           <p>
             {pct(c.trust_hit_rate ?? 0, 2)} hit rate against a{" "}
-            {pct(c.trust_baseline ?? 0, 2)} baseline over {c.trust_cases} cases.
-            Estimated probability of a rise is {pct(c.direction_prob_up, 2)}.
+            {pct(c.trust_baseline ?? 0, 2)} baseline over {c.trust_cases} cases.{" "}
+            {dirGated
+              ? "Direction signal gated: did not beat validation baseline."
+              : `Estimated probability of a rise is ${pct(c.direction_prob_up, 2)}.`}
           </p>
           <p>
-            5-day crash watch · {pct(c.crash_prob_5d, 2)} ({c.crash_watch_5d})
+            {t.crashWatch5d} ·{" "}
+            {crashGated
+              ? t.noReliableEstimate
+              : `${pct(c.crash_prob_5d, 2)} (${c.crash_watch_5d})`}
             <br />
-            Unusual volume · {c.abnormal_today}
+            {c.abnormal_today}
             <br />
             {c.sector_breadth}
           </p>

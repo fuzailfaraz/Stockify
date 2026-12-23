@@ -155,9 +155,12 @@ h2,
 .instrument small {
   font-size: 0.7em;
 }
-.instrument b {
-  top: 84%;
-  font: 500 12px "Inter Variable";
+.dialCaption {
+  font: 500 11.5px/1.3 "Inter Variable";
+  color: var(--paper);
+  max-width: 100%;
+  word-break: break-word;
+  margin-top: -4px;
 }
 .plot {
   background: none;

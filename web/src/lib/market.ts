@@ -32,7 +32,14 @@ export const dateLabel = (s: string) =>
     year: "numeric",
     timeZone: "UTC",
   });
-export type Selection = { card: ReportCard; select: (s: string) => void };
+import type { Lang } from "./i18n";
+
+export type Selection = {
+  card: ReportCard;
+  select: (s: string) => void;
+  lang?: Lang;
+  setLang?: (l: Lang) => void;
+};
 const returns = market.flatMap((p) => (p.ret === null ? [] : [p.ret / 100]));
 const mean = returns.reduce((a, b) => a + b, 0) / returns.length;
 const index = {

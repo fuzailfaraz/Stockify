@@ -190,7 +190,7 @@ export default function MarketTimelineChart({
         : "var(--red)";
   const tick = (n: number) =>
     metric === "close" ? price(n, n > 10000 ? 0 : 2) : n.toFixed(1) + "%";
-  const count = W < 550 ? 4 : 8;
+  const count = W < 430 ? 3 : W < 620 ? 4 : 8;
   const index = Math.min(replay ?? data.length - 1, data.length - 1);
   const point = data[index];
   const endX = point ? x(index) : 0;
@@ -343,7 +343,7 @@ export default function MarketTimelineChart({
                     <text
                       y={H - 10}
                       x={x(j)}
-                      textAnchor={i ? "middle" : "start"}
+                      textAnchor={i === 0 ? "start" : i === count - 1 ? "end" : "middle"}
                     >
                       {dateLabel(data[j].date)
                         .split(" ")

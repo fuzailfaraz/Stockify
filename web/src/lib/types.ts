@@ -149,8 +149,16 @@ export interface ModelComparisonRow {
   cv_train_macro_f1: number;
   val_macro_f1: number;
   val_acc: number;
+  val_baseline?: number;
+  val_n_days?: number;
+  val_ci_low?: number;
+  val_ci_high?: number;
   test_macro_f1: number;
   test_acc: number;
+  test_baseline?: number;
+  test_n_days?: number;
+  test_ci_low?: number;
+  test_ci_high?: number;
   test_prec_1: number;
   test_recall_1: number;
   test_tp: number;
@@ -158,4 +166,40 @@ export interface ModelComparisonRow {
   test_fn: number;
   test_tn: number;
   test_cost: number;
+}
+
+export interface WalkForwardRow {
+  target: string;
+  test_year: number;
+  train_days: number;
+  n_days: number;
+  accuracy: number;
+  baseline: number;
+  ci_low: number;
+  ci_high: number;
+  macro_f1: number;
+}
+
+export interface CalibrationRow {
+  target: string;
+  prob_bin: string;
+  n_days: number;
+  mean_pred_prob: number;
+  observed_rate: number;
+  brier_score: number;
+}
+
+export interface LiveTrackRow {
+  total_logged: number;
+  scored_rows: number;
+  scored_with_signal: number;
+  accuracy: number | null;
+  baseline: number | null;
+  ci_low: number | null;
+  ci_high: number | null;
+}
+
+export interface StockCorrMatrix {
+  symbols: string[];
+  matrix: number[][];
 }

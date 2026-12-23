@@ -2,6 +2,7 @@ import { RuleFlow } from "./AnalyticsVisuals";
 import { useState } from "react";
 import { ArrowRight } from "lucide-react";
 import { mining, pct, Selection } from "@/lib/market";
+import { formatRuleToken, UI_TEXT, type Lang } from "@/lib/i18n";
 import { Reveal, Tabs } from "./Controls";
 
 function Sequences() {
@@ -91,7 +92,11 @@ function Sequences() {
     </>
   );
 }
-export default function PatternLabSection({ card }: Pick<Selection, "card">) {
+export default function PatternLabSection({
+  card,
+  lang = "EN",
+}: Pick<Selection, "card"> & { lang?: Lang }) {
+  const t = UI_TEXT[lang];
   const [tab, change] = useState("Crash warnings"),
     [q, search] = useState("");
   const [only, limit] = useState(false),
@@ -102,9 +107,15 @@ export default function PatternLabSection({ card }: Pick<Selection, "card">) {
           ...r,
           from: r.antecedent,
           to: r.consequent,
+          group: (r as { rule_group?: string }).rule_group,
         }))
       : (tab === "Next day" ? mining.m2_predictive : mining.m2_comovement).map(
-          (r) => ({ ...r, from: r.antecedents_str, to: r.consequents_str }),
+          (r) => ({
+            ...r,
+            from: r.antecedents_str,
+            to: r.consequents_str,
+            group: tab === "Next day" ? "Warning signs" : "These often fall together",
+          }),
         );
   const match = (r: (typeof rules)[number]) =>
     (r.from + " " + r.to).includes(card.symbol + "_");
@@ -113,14 +124,16 @@ export default function PatternLabSection({ card }: Pick<Selection, "card">) {
     .filter(
       (r) =>
         (!only || match(r)) &&
-        (r.from + " " + r.to).toLowerCase().includes(q.trim().toLowerCase()),
+        (r.from + " " + r.to + " " + formatRuleToken(r.from) + " " + formatRuleToken(r.to))
+          .toLowerCase()
+          .includes(q.trim().toLowerCase()),
     )
     .sort((a, b) => Number(match(b)) - Number(match(a)));
   return (
     <Reveal id="patterns">
       <div className="blockSection">
         <div className="heading">
-          <h2>Pattern Lab</h2>
+          <h2>{t.patternLab}</h2>
           <Tabs
             items={["Crash warnings", "Co-movement", "Next day", "Sequences"]}
             current={tab}
@@ -137,9 +150,9 @@ export default function PatternLabSection({ card }: Pick<Selection, "card">) {
           <>
             <p className="note">
               {tab === "Crash warnings"
-                ? "M3 · Rare-event rules use item-specific minimum support. These are associations, not predictions of future crashes."
+                ? "M3 · Same-day associations are labelled 'These often fall together'; only 5-day look-ahead rules are 'Warning signs'."
                 : tab === "Next day"
-                  ? "M2 · Y indicates the prior session and T indicates the following session."
+                  ? "M2 · Prior session signals followed by next-day KSE100 outcomes."
                   : "M2 · Signals that occurred in the same session."}{" "}
               {relevant} rules mention {card.symbol}
               {relevant ? ", shown first." : ". Showing the full market."}
@@ -172,9 +185,16 @@ export default function PatternLabSection({ card }: Pick<Selection, "card">) {
                 const confidence = test ? r.test_confidence : r.confidence;
                 return (
                   <div className="rule" key={i}>
-                    <strong>{r.from.replaceAll("_", " ")}</strong>
+                    <div>
+                      {r.group && (
+                        <div className="text-[11px] text-[#9ea3ae] mb-1">
+                          {r.group}
+                        </div>
+                      )}
+                      <strong>{formatRuleToken(r.from)}</strong>
+                    </div>
                     <ArrowRight />
-                    <strong>{r.to.replaceAll("_", " ")}</strong>
+                    <strong>{formatRuleToken(r.to)}</strong>
                     <div>
                       <div className="meter">
                         <i style={{ width: pct(confidence) }} />

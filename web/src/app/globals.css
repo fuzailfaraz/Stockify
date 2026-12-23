@@ -1059,7 +1059,8 @@ td:first-child,
     padding-right: 13px;
   }
   .help {
-    display: none;
+    display: flex;
+    margin-left: 6px;
   }
   nav a {
     font-size: 12px;
@@ -1131,6 +1132,14 @@ td:first-child,
   }
 }
 @media (max-width: 740px) {
+  .blockSection,
+  #timeline .expandInner {
+    padding: 18px var(--pad);
+  }
+  .rules {
+    padding-left: 2px;
+    padding-right: 2px;
+  }
   :root {
     --pad: 18px;
     --bar: 57px;
