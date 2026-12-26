@@ -1,14 +1,14 @@
-# Stockify Report Card (2026-12-18)
+# Stockify Report Card (2026-12-24)
 
 ## KSE100, tomorrow: **YELLOW (Caution)**
 
 - **Mood today:** Calm
-- **Direction:** No clear signal (Trust: Low, 489 test cases)
-- **Why:** Tree path (910 training days): ema_gap=-0.98% (<= +1.13%); sec_ret_Bank=-0.01% (> -1.39%); vol20=0.01 (<= 0.02).
-- **Twin days:** 4 of 11 similar past days rose next day (worst: 2021-04-16 at -0.87%)
-- **Abnormal today:** Price: normal | Volume: 0.53x normal
+- **Direction:** No clear signal (Trust: Low, 493 test cases)
+- **Why:** Tree path (910 training days): ema_gap=-0.98% (<= +1.13%); sec_ret_Bank=-0.39% (> -1.39%); vol20=0.01 (<= 0.02).
+- **Twin days:** 5 of 11 similar past days rose next day (worst: 2020-09-25 at -2.3%)
+- **Abnormal today:** Price: normal | Volume: 0.79x normal
 - **Crash watch (5 days):** No reliable estimate
-- **Sector breadth:** Market-wide: 38 up / 27 down
+- **Sector breadth:** Market-wide: 0 up / 0 down
 - **Roman Urdu:** *Kal market mein thori ehtiyat ki zaroorat hai — signals mile-jule hain.*
 - *Educational only, not financial advice.*
 
@@ -16,24 +16,24 @@
 
 | symbol | sector | personality | close | ret_pct | color | direction_call | crash_watch_5d | sector_breadth |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| KSE100 | Index | Market Index | 169085.76 | 0.11 | YELLOW | No clear signal | No reliable estimate | Market-wide: 38 up / 27 down |
-| COLG | Others | Balanced | 1290.82 | 0.22 | YELLOW | No clear signal | No reliable estimate | Others: 5 up / 1 down |
-| DGKC | Cement | Wild | 195.82 | 0.08 | YELLOW | No clear signal | No reliable estimate | Cement: 5 up / 5 down |
-| EFERT | Fertilizer | Steady | 225.07 | 0.99 | YELLOW | No clear signal | No reliable estimate | Fertilizer: 2 up / 1 down |
-| ENGROH | Fertilizer | Aggressive | 302.37 | 0.12 | RED | No clear signal | High | Fertilizer: 2 up / 1 down |
-| FFC | Fertilizer | Steady | 577.02 | -0.08 | YELLOW | No clear signal | No reliable estimate | Fertilizer: 2 up / 1 down |
-| HBL | Bank | Aggressive | 288.52 | 0.42 | RED | No clear signal | High | Banks: 8 up / 5 down |
-| HUBC | Power | Aggressive | 208.05 | -0.02 | RED | No clear signal | High | Power: 2 up / 3 down |
-| LUCK | Cement | Aggressive | 409.71 | -0.12 | RED | No clear signal | High | Cement: 5 up / 5 down |
-| MARI | Oil&Gas | Aggressive | 675.5 | -1.15 | YELLOW | No clear signal | No reliable estimate | Oil&Gas: 3 up / 1 down |
-| MCB | Bank | Steady | 383.57 | -0.45 | YELLOW | No clear signal | No reliable estimate | Banks: 8 up / 5 down |
-| MEBL | Bank | Steady | 539.21 | -0.2 | RED | No clear signal | High | Banks: 8 up / 5 down |
-| MLCF | Cement | Wild | 100.45 | -0.21 | RED | No clear signal | High | Cement: 5 up / 5 down |
-| NESTLE | Others | Balanced | 7174.29 | 1.09 | YELLOW | No clear signal | No reliable estimate | Others: 5 up / 1 down |
-| OGDC | Oil&Gas | Aggressive | 283.01 | 0.91 | RED | No clear signal | High | Oil&Gas: 3 up / 1 down |
-| PAKT | Others | Balanced | 1575.0 | 0.24 | RED | No clear signal | High | Others: 5 up / 1 down |
-| PPL | Oil&Gas | Aggressive | 203.07 | 1.18 | RED | No clear signal | High | Oil&Gas: 3 up / 1 down |
-| PSO | Oil&Gas | Aggressive | 347.21 | -0.68 | RED | No clear signal | High | Oil&Gas: 3 up / 1 down |
-| SYS | Tech | Steady | 116.79 | -0.17 | RED | No clear signal | High | Tech: 2 up / 2 down |
-| TRG | Tech | Wild | 54.05 | 0.11 | YELLOW | No clear signal | No reliable estimate | Tech: 2 up / 2 down |
-| UBL | Bank | Aggressive | 302.27 | 0.18 | RED | No clear signal | High | Banks: 8 up / 5 down |
+| KSE100 | Index | Market Index | 167226.66 | -0.15 | YELLOW | No clear signal | No reliable estimate | Market-wide: 0 up / 0 down |
+| COLG | Others | Balanced | 1304.25 | 1.57 | YELLOW | No clear signal | No reliable estimate | Market-wide: 0 up / 0 down |
+| DGKC | Cement | Wild | 191.02 | -0.44 | YELLOW | No clear signal | No reliable estimate | Market-wide: 0 up / 0 down |
+| EFERT | Fertilizer | Steady | 224.02 | 0.67 | YELLOW | No clear signal | No reliable estimate | Market-wide: 0 up / 0 down |
+| ENGROH | Fertilizer | Aggressive | 296.91 | 0.27 | RED | No clear signal | High | Market-wide: 0 up / 0 down |
+| FFC | Fertilizer | Steady | 575.4 | 0.03 | YELLOW | No clear signal | No reliable estimate | Market-wide: 0 up / 0 down |
+| HBL | Bank | Aggressive | 286.36 | 0.08 | RED | No clear signal | High | Market-wide: 0 up / 0 down |
+| HUBC | Power | Aggressive | 207.3 | -0.22 | RED | No clear signal | High | Market-wide: 0 up / 0 down |
+| LUCK | Cement | Aggressive | 402.33 | -0.76 | RED | No clear signal | High | Market-wide: 0 up / 0 down |
+| MARI | Oil&Gas | Aggressive | 672.22 | -0.44 | YELLOW | No clear signal | No reliable estimate | Market-wide: 0 up / 0 down |
+| MCB | Bank | Steady | 384.93 | 0.08 | YELLOW | No clear signal | No reliable estimate | Market-wide: 0 up / 0 down |
+| MEBL | Bank | Steady | 535.67 | -0.58 | RED | No clear signal | High | Market-wide: 0 up / 0 down |
+| MLCF | Cement | Wild | 98.24 | 0.26 | RED | No clear signal | High | Market-wide: 0 up / 0 down |
+| NESTLE | Others | Balanced | 7114.68 | -0.16 | YELLOW | No clear signal | No reliable estimate | Market-wide: 0 up / 0 down |
+| OGDC | Oil&Gas | Aggressive | 279.12 | 0.73 | RED | No clear signal | High | Market-wide: 0 up / 0 down |
+| PAKT | Others | Balanced | 1575.47 | -0.07 | RED | No clear signal | High | Market-wide: 0 up / 0 down |
+| PPL | Oil&Gas | Aggressive | 199.51 | -0.15 | RED | No clear signal | High | Market-wide: 0 up / 0 down |
+| PSO | Oil&Gas | Aggressive | 342.24 | -0.26 | RED | No clear signal | High | Market-wide: 0 up / 0 down |
+| SYS | Tech | Steady | 114.04 | -0.16 | RED | No clear signal | High | Market-wide: 0 up / 0 down |
+| TRG | Tech | Wild | 53.51 | -1.07 | YELLOW | No clear signal | No reliable estimate | Market-wide: 0 up / 0 down |
+| UBL | Bank | Aggressive | 294.69 | -1.15 | RED | No clear signal | High | Market-wide: 0 up / 0 down |

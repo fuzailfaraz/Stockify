@@ -215,87 +215,49 @@ P20PIB190939,,BILLS AND BONDS,20 Year PIB Fixed - Mat.19-Sep-39,False,True,False
 P20PIB300828,,BILLS AND BONDS,20 Year PIB Fixed - Mat.30-Aug-28,False,True,False
 P20PIB311026,,BILLS AND BONDS,20 Year PIB Fixed - Mat.31-Oct-26,False,True,False
 PFSLTFC,,BILLS AND BONDS,Parwaz Green Bond TFC,False,True,False
-PK01TB011026,,BILLS AND BONDS,1-Month Treasury Bill Mat - 01-Oct-26,False,True,False
-PK01TB030926,,BILLS AND BONDS,1-Month Treasury Bills - 03-Sep-26,False,True,False
-PK01TB060826,,BILLS AND BONDS,1 Month Treasury Bill Mat - 06-Aug-26,False,True,False
 PK01TB070127,,BILLS AND BONDS,1-Month Treasury Bill Mat - 07-Jan-27,False,True,False
-PK01TB101226,,BILLS AND BONDS,1-Month Treasury Bill Mat - 10-Dec-26,False,True,False
-PK01TB121126,,BILLS AND BONDS,1-Month Treasury Bills - 12-Nov-26,False,True,False
-PK01TB170926,,BILLS AND BONDS,1-Month Treasury Bills- 17-Sep-26,False,True,False
-PK01TB200826,,BILLS AND BONDS,1 Month Treasury Bill Mat - 20-Aug-26,False,True,False
-PK01TB241226,,BILLS AND BONDS,1-Month Treasury Bill Mat 24-Nov-26,False,True,False
-PK01TB261126,,BILLS AND BONDS,1-Month Treasury Bill Mat - 26-Nov-26,False,True,False
-PK01TB291026,,BILLS AND BONDS,1 Month Treasury Bills - 29-Oct-26,False,True,False
-PK03TB011026,,BILLS AND BONDS,3 Month Treasury Bill Mat 01-Oct-26,False,True,False
-PK03TB030926,,BILLS AND BONDS,3 Month Treasury Bill Mat - 03-Sep-26,False,True,False
+PK01TB241226,,BILLS AND BONDS,1-Month Treasury Bill Mat 24-Dec-26,False,True,False
 PK03TB040227,,BILLS AND BONDS,3-Month Treasury Bill Mat - 04-Feb-27,False,True,False
 PK03TB040327,,BILLS AND BONDS,3-Month Treasury Bill Mat - 04-Mar-27,False,True,False
-PK03TB060826,,BILLS AND BONDS,3 Month Treasury Bill Mat - 06-Aug-26,False,True,False
 PK03TB070127,,BILLS AND BONDS,3-Month Treasury Bills - 07-Jan-27,False,True,False
-PK03TB101226,,BILLS AND BONDS,3-Month Treasury Bills - 10-Dec-26,False,True,False
-PK03TB121126,,BILLS AND BONDS,3-Month Treasury Bills- 12-Nov-26,False,True,False
-PK03TB151026,,BILLS AND BONDS,3 Month Treasury Bill Mat - 15-Oct-26,False,True,False
-PK03TB170926,,BILLS AND BONDS,3 MOnth Treasury Bill - Mat - 17-Sep-26,False,True,False
 PK03TB180227,,BILLS AND BONDS,3-Month Treasury Bill Mat - 18-Feb-27,False,True,False
-PK03TB200826,,BILLS AND BONDS,3 Month Treasury Bill Mat - 20-Aug-26,False,True,False
 PK03TB210127,,BILLS AND BONDS,-Month Treasury Bill Mat - 21-Jan-27,False,True,False
 PK03TB241226,,BILLS AND BONDS,3 Month Treasury Bills - 24-Dec-26,False,True,False
-PK03TB261126,,BILLS AND BONDS,3-Month Treasury Bill Mat - 04-Sep-26,False,True,False
-PK03TB291026,,BILLS AND BONDS,3-Month Treasury Bills - 29-Oct-26,False,True,False
-PK06TB010427,,BILLS AND BONDS,6 Month Treasury Bills - 1-Apr-26,False,True,False
-PK06TB011026,,BILLS AND BONDS,6-Month Treasury Bills Mat 1-Oct-26,False,True,False
-PK06TB030926,,BILLS AND BONDS,6 Month Treasury Bills mat - 03-Sep-26,False,True,False
+PK06TB010427,,BILLS AND BONDS,6 Month Treasury Bills - 1-Apr-27,False,True,False
 PK06TB040227,,BILLS AND BONDS,6-Month Treasury Bills - 04-Feb-27,False,True,False
 PK06TB040327,,BILLS AND BONDS,6-Month Treasury Bill Mat - 04-Mar-27,False,True,False
-PK06TB060826,,BILLS AND BONDS,6 Months Treasury Bills Mat - 06-Aug-26,False,True,False
 PK06TB070127,,BILLS AND BONDS,6 Month Treasury Bill Mat 07-Jan-27,False,True,False
 PK06TB100627,,BILLS AND BONDS,6-Month Treasury Bill Mat - 10-Jun-27,False,True,False
-PK06TB101226,,BILLS AND BONDS,6 Month Treasury Bill Mat - 10-Dec-26,False,True,False
-PK06TB121126,,BILLS AND BONDS,6 Month Treasury Bill Mat - 12-Nov-26,False,True,False
 PK06TB130527,,BILLS AND BONDS,6-Month Treasury Bill Mat - 13-May-27,False,True,False
 PK06TB150427,,BILLS AND BONDS,6-Month Treasury Bills - 15-Apr-27,False,True,False
-PK06TB151026,,BILLS AND BONDS,6-Month Treasury Bills - 15-Oct-26,False,True,False
 PK06TB180227,,BILLS AND BONDS,6-Month Treasury Bills- 18-Feb-27,False,True,False
 PK06TB180327,,BILLS AND BONDS,6-Month Treasury Bills - 18-Mar-27,False,True,False
-PK06TB200826,,BILLS AND BONDS,6 Month Treasury Bills Mat - 20-Aug-26,False,True,False
 PK06TB241226,,BILLS AND BONDS,6 Month Treasury Bill - Mat - 24-Dec-26,False,True,False
-PK06TB261126,,BILLS AND BONDS,6 Month Treasury Bill Mat - 26-Nov-26,False,True,False
 PK06TB270527,,BILLS AND BONDS,6-Month Treasury Bill Mat - 27-May-27,False,True,False
 PK06TB290427,,BILLS AND BONDS,6-Month Treasury Bill Mat - 29-Apr-27,False,True,False
-PK06TB291026,,BILLS AND BONDS,6 Month Treasury Bills Mat - 29-Oct-26,False,True,False
 PK12TB010427,,BILLS AND BONDS,12-Month Treasury Bills Mat 1-Apr-27,False,True,False
-PK12TB011026,,BILLS AND BONDS,12-Month Treasury Bill Mat - 01-10-26,False,True,False
 PK12TB020927,,BILLS AND BONDS,12-Month Treasury Bill Mat - 02-Sep-27,False,True,False
-PK12TB030926,,BILLS AND BONDS,12 Month Treasury Bills -03-Sep-26,False,True,False
 PK12TB040227,,BILLS AND BONDS,12 Month Treasury Bills Mat - 04-Feb-27,False,True,False
 PK12TB040327,,BILLS AND BONDS,12 Month Treasury Bills Mat - 04-Mar-27,False,True,False
 PK12TB050827,,BILLS AND BONDS,12-Month Treasury Bills - 05-Aug-27,False,True,False
-PK12TB060826,,BILLS AND BONDS,12 Month Treasury Bills -06-Aug-26,False,True,False
 PK12TB070127,,BILLS AND BONDS,12 Month Treasury Bills Mat - 07-Jan-27,False,True,False
 PK12TB080727,,BILLS AND BONDS,12 Month Treasury Bill Mat 08-Jul-27,False,True,False
 PK12TB091227,,BILLS AND BONDS,12-Month Treasury Bill Mat - 09-Dec-27,False,True,False
 PK12TB100627,,BILLS AND BONDS,12 Month Treasury Bill Mat - 10-Jun-27,False,True,False
-PK12TB101226,,BILLS AND BONDS,12 Months Treasury Bills Mat - 11-Dec-26,False,True,False
 PK12TB111127,,BILLS AND BONDS,12-Month Treasury Bill Mat - 11-Nov-27,False,True,False
-PK12TB121126,,BILLS AND BONDS,12 Month Treasury Bills Mat - 12-Nov-26,False,True,False
 PK12TB130527,,BILLS AND BONDS,12 Month Treasury Bill Mat - 13-May-27,False,True,False
 PK12TB141027,,BILLS AND BONDS,12-Month Treasury Bills - 14-Oct-27,False,True,False
 PK12TB150427,,BILLS AND BONDS,12 Month Treasury Bills - 15-Apr-27,False,True,False
-PK12TB151026,,BILLS AND BONDS,12 Month Treasury Bills Mat- 15-10-26,False,True,False
 PK12TB160927,,BILLS AND BONDS,12-Month Treasury Bills - 16-Sep-27,False,True,False
-PK12TB170926,,BILLS AND BONDS,12-Month Treasury Bills Mat - 17-09-26,False,True,False
 PK12TB180227,,BILLS AND BONDS,12-Month Treasury Bills- 18-Feb-27,False,True,False
 PK12TB190827,,BILLS AND BONDS,12-Month Treasury Bills- 19-Aug-27,False,True,False
-PK12TB200826,,BILLS AND BONDS,12 Month Treasury Bills Mat -20-Aug-26,False,True,False
 PK12TB210127,,BILLS AND BONDS,12 Month Treasury Bills - 21-Jan-27,False,True,False
 PK12TB220727,,BILLS AND BONDS,12 Month Treasury Bill Mat - 22-Jul-27,False,True,False
 PK12TB240627,,BILLS AND BONDS,12 Month Treasury Bill - Mat - 24-Jun-27,False,True,False
 PK12TB241226,,BILLS AND BONDS,12 Month Treasuy Bills Mat 24-Dec-26,False,True,False
-PK12TB261126,,BILLS AND BONDS,12 Months Treasury Bills Mat - 26-nov-26,False,True,False
 PK12TB270527,,BILLS AND BONDS,12 Month Treasury Bill Mat - 27-May-27,False,True,False
 PK12TB281027,,BILLS AND BONDS,12-Month Treasury Bill Mat - 28-Oct-27,False,True,False
 PK12TB290427,,BILLS AND BONDS,12 Month Treasury Bills Mat - 29-Apr-27,False,True,False
-PK12TB291026,,BILLS AND BONDS,12 Month Treasury Bills Mat - 29-Oct-26,False,True,False
 PK12TB300927,,BILLS AND BONDS,12 Month Treasury Bills - 30-Sep-27,False,True,False
 PREMASTSC,,BILLS AND BONDS,At-Tahur Limited,False,True,False
 SBLTFC,,BILLS AND BONDS,Samba Bank Ltd.(TF,False,True,False
@@ -624,7 +586,7 @@ HASCOL,0821,OIL & GAS MARKETING COMPANIES,Hascol Petroleum Limited,False,False,F
 HASCOLR1,0821,OIL & GAS MARKETING COMPANIES,Hascol Petre(R),False,False,False
 HATM,0829,TEXTILE COMPOSITE,Hamid Textile Mills Limited,False,False,False
 HBL,0807,COMMERCIAL BANKS,Habib Bank Limited,False,False,False
-HBLTETF,0837,EXCHANGE TRADED FUNDS,HBL Total Treasury (ETF),True,False,False
+HBLTETF,0837,EXCHANGE TRADED FUNDS,HBL Total Treasury ETF,True,False,False
 HCAR,0801,AUTOMOBILE ASSEMBLER,Honda Atlas Cars (Pakistan) Limited,False,False,False
 HCL,0828,TECHNOLOGY & COMMUNICATION,Hallmark Company Limited,False,False,False
 HGFA,0806,CLOSE - END MUTUAL FUND,HBL Growth Fund,False,False,False

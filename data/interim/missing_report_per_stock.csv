@@ -1,8 +1,8 @@
 symbol,sector,missing_any_rows,missing_close_rows,missing_pct,no_trade_days
-COLG,Others,338,338,15.218,362
+COLG,Others,338,338,15.191,362
 DGKC,Cement,0,0,0.0,0
 EFERT,Fertilizer,0,0,0.0,0
-ENGROH,Fertilizer,20,20,0.9,20
+ENGROH,Fertilizer,20,20,0.899,20
 FFC,Fertilizer,0,0,0.0,0
 HBL,Bank,0,0,0.0,0
 HUBC,Power,0,0,0.0,0
@@ -10,11 +10,11 @@ KSE100,Index,0,0,0.0,0
 LUCK,Cement,5,5,0.225,5
 MARI,Oil&Gas,0,0,0.0,0
 MCB,Bank,0,0,0.0,0
-MEBL,Bank,12,12,0.54,12
+MEBL,Bank,12,12,0.539,12
 MLCF,Cement,0,0,0.0,0
-NESTLE,Others,439,439,19.766,445
+NESTLE,Others,439,439,19.73,445
 OGDC,Oil&Gas,0,0,0.0,0
-PAKT,Others,520,520,23.413,528
+PAKT,Others,520,520,23.371,528
 PPL,Oil&Gas,0,0,0.0,0
 PSO,Oil&Gas,0,0,0.0,0
 SYS,Tech,7,7,0.315,7

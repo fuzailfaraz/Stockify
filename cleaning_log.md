@@ -1,14 +1,14 @@
 # Cleaning Log (`cleaning_log.md`)
 
 ## 1. Combined Raw Data
-- Rows: **45,300**, Symbols: **21**
+- Rows: **45,384**, Symbols: **21**
 
 ## 2. Master Trading Calendar (KSE-100)
-- Total PSX trading days: **2221** (2018-01-01 to 2026-12-18)
+- Total PSX trading days: **2225** (2018-01-01 to 2026-12-24)
 - Dropped Yahoo non-trading weekday/holiday placeholder rows outside master calendar.
 
 ## 3. Missing Values & No-Trade Days (Lab 1)
-- Unresolved missing closes after 1-2 day forward-fill: **322** (0.690%, target < 1%).
+- Unresolved missing closes after 1-2 day forward-fill: **322** (0.689%, target < 1%).
 - Zero-volume / suspended days flagged with `no_trade = 1` (not dropped, except unresolved gaps in `ENGROH` merger window).
 
 ## 4. Corporate Actions & Data Feed Corrections
@@ -34,4 +34,4 @@
 
 ## 5. Outlier & Return Audit (Lab 12 IQR)
 - Moves > 10.5% remaining after corporate-action fixes: **3** (all verified real PSX moves such as COVID-19 halts, July 2023 IMF surge, Jan 2025 ENGROH merger volatility).
-- Total 1.5x IQR return outliers across all symbols: **3952**; 5.0x IQR extreme outliers: **171** (preserved as real market events).
+- Total 1.5x IQR return outliers across all symbols: **3961**; 5.0x IQR extreme outliers: **171** (preserved as real market events).

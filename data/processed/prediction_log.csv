@@ -1,22 +1,43 @@
 date,symbol,direction_call,direction_prob_up,crash_watch_5d,crash_prob_5d,actual_next_ret,actual_up_next
-2026-12-18,KSE100,No clear signal,0.5,No reliable estimate,0.0,,
-2026-12-18,COLG,No clear signal,0.5,High,0.3869,,
-2026-12-18,DGKC,No clear signal,0.5,No reliable estimate,0.0,,
-2026-12-18,EFERT,No clear signal,0.5,High,0.4528,,
-2026-12-18,ENGROH,No clear signal,0.5,High,0.3771,,
-2026-12-18,FFC,No clear signal,0.5,No reliable estimate,0.0,,
-2026-12-18,HBL,No clear signal,0.5,No reliable estimate,0.0,,
-2026-12-18,HUBC,No clear signal,0.5,High,0.3953,,
-2026-12-18,LUCK,No clear signal,0.5,High,0.4014,,
-2026-12-18,MARI,No clear signal,0.5,No reliable estimate,0.0,,
-2026-12-18,MCB,No clear signal,0.5,No reliable estimate,0.0,,
-2026-12-18,MEBL,No clear signal,0.5,High,0.3902,,
-2026-12-18,MLCF,No clear signal,0.5,High,0.3787,,
-2026-12-18,NESTLE,No clear signal,0.5,No reliable estimate,0.0,,
-2026-12-18,OGDC,No clear signal,0.5,High,0.3594,,
-2026-12-18,PAKT,No clear signal,0.5,High,0.3599,,
-2026-12-18,PPL,No clear signal,0.5,High,0.3442,,
-2026-12-18,PSO,No clear signal,0.5,High,0.3772,,
-2026-12-18,SYS,No clear signal,0.5,No reliable estimate,0.0,,
-2026-12-18,TRG,No clear signal,0.5,No reliable estimate,0.0,,
-2026-12-18,UBL,No clear signal,0.5,High,0.5926,,
+2026-12-18,KSE100,No clear signal,0.5,No reliable estimate,0.0,-0.010718761887458794,0.0
+2026-12-18,COLG,No clear signal,0.5,High,0.3869,-0.014680590632311308,0.0
+2026-12-18,DGKC,No clear signal,0.5,No reliable estimate,0.0,-0.02410376876723519,0.0
+2026-12-18,EFERT,No clear signal,0.5,High,0.4528,-0.011685253476696134,0.0
+2026-12-18,ENGROH,No clear signal,0.5,High,0.3771,-0.01355954625128164,0.0
+2026-12-18,FFC,No clear signal,0.5,No reliable estimate,0.0,-0.0008318602474784997,0.0
+2026-12-18,HBL,No clear signal,0.5,No reliable estimate,0.0,-0.01178427838624696,0.0
+2026-12-18,HUBC,No clear signal,0.5,High,0.3953,-0.006056236481615129,0.0
+2026-12-18,LUCK,No clear signal,0.5,High,0.4014,-0.009982670669497873,0.0
+2026-12-18,MARI,No clear signal,0.5,No reliable estimate,0.0,-0.009356032568467842,0.0
+2026-12-18,MCB,No clear signal,0.5,No reliable estimate,0.0,-0.0016163933571446965,0.0
+2026-12-18,MEBL,No clear signal,0.5,High,0.3902,-0.011887761725487445,0.0
+2026-12-18,MLCF,No clear signal,0.5,High,0.3787,-0.018018914883026427,0.0
+2026-12-18,NESTLE,No clear signal,0.5,No reliable estimate,0.0,-0.0018106321322388652,0.0
+2026-12-18,OGDC,No clear signal,0.5,High,0.3594,-0.025652803787851952,0.0
+2026-12-18,PAKT,No clear signal,0.5,High,0.3599,-0.002666666666666706,0.0
+2026-12-18,PPL,No clear signal,0.5,High,0.3442,-0.034864824937213656,0.0
+2026-12-18,PSO,No clear signal,0.5,High,0.3772,-0.011722012614844068,0.0
+2026-12-18,SYS,No clear signal,0.5,No reliable estimate,0.0,-0.007021149070982169,0.0
+2026-12-18,TRG,No clear signal,0.5,No reliable estimate,0.0,-0.003885291396854673,0.0
+2026-12-18,UBL,No clear signal,0.5,High,0.5926,-0.005591027888973477,0.0
+2026-12-24,KSE100,No clear signal,0.5,No reliable estimate,0.0,,
+2026-12-24,COLG,No clear signal,0.5,No reliable estimate,0.0,,
+2026-12-24,DGKC,No clear signal,0.5,No reliable estimate,0.0,,
+2026-12-24,EFERT,No clear signal,0.5,No reliable estimate,0.0,,
+2026-12-24,ENGROH,No clear signal,0.5,High,0.3909,,
+2026-12-24,FFC,No clear signal,0.5,No reliable estimate,0.0,,
+2026-12-24,HBL,No clear signal,0.5,High,0.3784,,
+2026-12-24,HUBC,No clear signal,0.5,High,0.4017,,
+2026-12-24,LUCK,No clear signal,0.5,High,0.395,,
+2026-12-24,MARI,No clear signal,0.5,No reliable estimate,0.0,,
+2026-12-24,MCB,No clear signal,0.5,No reliable estimate,0.0,,
+2026-12-24,MEBL,No clear signal,0.5,High,0.3868,,
+2026-12-24,MLCF,No clear signal,0.5,High,0.3785,,
+2026-12-24,NESTLE,No clear signal,0.5,No reliable estimate,0.0,,
+2026-12-24,OGDC,No clear signal,0.5,High,0.3591,,
+2026-12-24,PAKT,No clear signal,0.5,High,0.3624,,
+2026-12-24,PPL,No clear signal,0.5,High,0.3578,,
+2026-12-24,PSO,No clear signal,0.5,High,0.401,,
+2026-12-24,SYS,No clear signal,0.5,High,0.3464,,
+2026-12-24,TRG,No clear signal,0.5,No reliable estimate,0.0,,
+2026-12-24,UBL,No clear signal,0.5,High,0.6222,,
