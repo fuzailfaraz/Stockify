@@ -1,5 +1,6 @@
 "use client";
 import data from "@/data/predictions.json";
+import { cards } from "@/lib/market";
 
 export function DmTag({ steps }: { steps: string }) {
   return (
@@ -29,6 +30,36 @@ function Evaluation({ title, s }: { title: string; s: Stats }) {
   );
 }
 
+const lean = (p: number) => (p >= 0.5 ? "▲ Leans up" : "▼ Leans down");
+
+function AllStocks({ symbol }: { symbol: string }) {
+  const groupOf = (s: string) => cards.find((c) => c.symbol === s)?.personality ?? "Other";
+  const groups = Array.from(new Set(data["1"].rows.map((r) => groupOf(r.symbol)))).sort();
+  const show = (h: "1" | "5", s: string) => {
+    const r = data[h].rows.find((x) => x.symbol === s);
+    return r ? `${lean(r.prob_up)} (${(r.prob_up * 100).toFixed(0)}% chance of rise)` : "n/a";
+  };
+  return (
+    <div style={{ marginTop: 24, overflowX: "auto" }}>
+      <h3>All stocks, grouped by K-Means</h3>
+      <p>Stocks in one group have behaved similarly. Each still gets its own prediction. All are low-certainty estimates.</p>
+      {groups.map((g) => (
+        <table key={g} style={{ width: "100%", marginTop: 12, textAlign: "left", tableLayout: "fixed" }}>
+          <caption style={{ textAlign: "left", fontWeight: 700 }}>{g} group</caption>
+          <thead><tr><th>Stock</th><th>Next day</th><th>Next 5 days</th></tr></thead>
+          <tbody>
+            {data["1"].rows.filter((r) => groupOf(r.symbol) === g).map((r) => (
+              <tr key={r.symbol} style={{ fontWeight: r.symbol === symbol ? 700 : 400 }}>
+                <td>{r.symbol}</td><td>{show("1", r.symbol)}</td><td>{show("5", r.symbol)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      ))}
+    </div>
+  );
+}
+
 export default function Predictions({ symbol }: { symbol: string }) {
   return (
     <section id="predictions" style={{ maxWidth: 1100, margin: "0 auto", padding: 16 }}>
@@ -44,7 +75,8 @@ export default function Predictions({ symbol }: { symbol: string }) {
           return (
             <div key={h} style={{ border: "1px solid currentColor", borderRadius: 10, padding: 16 }}>
               <h3>{symbol}: {title}</h3>
-              <p style={{ fontSize: 28 }}>{!reliable ? "No reliable signal" : r.prob_up >= 0.5 ? "▲ Likely up" : "▼ Likely down"}</p>
+              <p style={{ fontSize: 28 }}>{lean(r.prob_up)}</p>
+              <p><strong>Confidence: {!reliable ? "Low. Past tests did not clearly beat a simple guess." : "Moderate. Past tests beat a simple guess."}</strong></p>
               <p>Model’s raw estimate of a rise: {(r.prob_up * 100).toFixed(0)}%</p>
               <p>Past accuracy {(r.accuracy * 100).toFixed(1)}% vs simple guess {(r.baseline * 100).toFixed(1)}% ({r.tests} test days)</p>
               <p>{set.model} · data up to {r.date}</p>
@@ -52,6 +84,7 @@ export default function Predictions({ symbol }: { symbol: string }) {
           );
         })}
       </div>
+      <AllStocks symbol={symbol} />
       <details>
         <summary>How good are these models? (all stocks together)</summary>
         {(["1", "5"] as const).map((h) => (
