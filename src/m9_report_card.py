@@ -212,7 +212,14 @@ def run_m9_report_card() -> dict:
 
     latest_sec = sec_daily[sec_daily["date"] == latest_date]
 
+    # sector_daily is not refreshed daily: count the tracked stocks when it is stale
+    if latest_sec.empty:
+        today = stk[stk["date"] == latest_date]
+        counted = f"{int((today['ret'] > 0).sum())} up / {int((today['ret'] < 0).sum())} down (20 tracked stocks)"
+
     def _sector_breadth_str(sector_label: str) -> str:
+        if latest_sec.empty:
+            return f"Market-wide: {counted}"
         if sector_label == "Index":
             return f"Market-wide: {int(latest_sec['n_adv'].sum())} up / {int(latest_sec['n_dec'].sum())} down"
         psx_sec = SECTOR_TO_PSX_NAME.get(sector_label, "COMMERCIAL BANKS")

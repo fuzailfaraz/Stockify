@@ -35,6 +35,12 @@ const lean = (p: number) => (p >= 0.5 ? "▲ Leans up" : "▼ Leans down");
 function AllStocks({ symbol }: { symbol: string }) {
   const groupOf = (s: string) => cards.find((c) => c.symbol === s)?.personality ?? "Other";
   const groups = Array.from(new Set(data["1"].rows.map((r) => groupOf(r.symbol)))).sort();
+  type Rel = { auc: number; rank: Record<string, number> } | undefined;
+  const rel = (h: "1" | "5") => (data[h] as unknown as { relative?: Rel }).relative;
+  const place = (h: "1" | "5", s: string) => {
+    const n = rel(h)?.rank[s];
+    return n ? `#${n} of ${Object.keys(rel(h)!.rank).length}` : "n/a";
+  };
   const show = (h: "1" | "5", s: string) => {
     const r = data[h].rows.find((x) => x.symbol === s);
     return r ? `${lean(r.prob_up)} (${(r.prob_up * 100).toFixed(0)}% chance of rise)` : "n/a";
@@ -43,14 +49,15 @@ function AllStocks({ symbol }: { symbol: string }) {
     <div style={{ marginTop: 24, overflowX: "auto" }}>
       <h3>All stocks, grouped by K-Means</h3>
       <p>Stocks in one group have behaved similarly. Each still gets its own prediction. All are low-certainty estimates.</p>
+      <p>Strength rank compares stocks with each other (#1 = most likely to do better than the rest, even if all fall). Test ROC-AUC: {rel("1")?.auc ?? "n/a"} next day, {rel("5")?.auc ?? "n/a"} 5 days (0.5 = coin flip).</p>
       {groups.map((g) => (
         <table key={g} style={{ width: "100%", marginTop: 12, textAlign: "left", tableLayout: "fixed" }}>
           <caption style={{ textAlign: "left", fontWeight: 700 }}>{g} group</caption>
-          <thead><tr><th>Stock</th><th>Next day</th><th>Next 5 days</th></tr></thead>
+          <thead><tr><th>Stock</th><th>Next day</th><th>Next 5 days</th><th>Strength rank, next day</th><th>Strength rank, 5 days</th></tr></thead>
           <tbody>
             {data["1"].rows.filter((r) => groupOf(r.symbol) === g).map((r) => (
               <tr key={r.symbol} style={{ fontWeight: r.symbol === symbol ? 700 : 400 }}>
-                <td>{r.symbol}</td><td>{show("1", r.symbol)}</td><td>{show("5", r.symbol)}</td>
+                <td>{r.symbol}</td><td>{show("1", r.symbol)}</td><td>{show("5", r.symbol)}</td><td>{place("1", r.symbol)}</td><td>{place("5", r.symbol)}</td>
               </tr>
             ))}
           </tbody>
@@ -94,7 +101,7 @@ export default function Predictions({ symbol }: { symbol: string }) {
           </div>
         ))}
       </details>
-      <p><a href="/methodology/">Read the methodology</a></p>
+      <p><a href="/methodology/" style={{ textDecoration: "underline" }}>Read the methodology</a></p>
       <p>Educational project, not financial advice.</p>
     </section>
   );
