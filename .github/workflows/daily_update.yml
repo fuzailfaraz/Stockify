@@ -6,6 +6,9 @@ on:
     - cron: "30 13 * * 1-5"
   workflow_dispatch:
 
+permissions:            # NEW: lets the job push the updated data
+  contents: write
+
 jobs:
   update-and-verify:
     runs-on: ubuntu-latest
@@ -22,7 +25,7 @@ jobs:
         run: pip install -r requirements.txt pytest
 
       - name: Fetch latest PSX / macro data
-        run: python -m src.collect_data
+        run: python -m src.collect_data --download   # CHANGED
 
       - name: Preprocess and run price checks
         run: |
